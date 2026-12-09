@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 중화 반응과 중화 적정 (화학 Ⅳ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 Ⅳ 03 중화 반응과 중화 적정. 값은 단원 화면과 칠판 강의 화면(board-03.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학", unit: "Ⅳ 역동적인 화학 반응", part: "03 중화 반응과 중화 적정",
+  std: ["12화학04-03", "12화학04-04"], board: "board-03.html", sheet: "sheet-03.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 4,
+      q: "염산과 수산화 나트륨 수용액의 중화 반응을 나타낸 알짜 이온 반응식은?",
+      opts: ["Na⁺ + Cl⁻ → NaCl", "H⁺ + OH⁻ → H₂O", "HCl + NaOH → NaCl + H₂O", "H₂O → H⁺ + OH⁻"],
+      a: 1, why: "실제로 반응하는 이온은 H⁺와 OH⁻뿐입니다. Na⁺와 Cl⁻는 구경꾼 이온이라 알짜 이온 반응식에 쓰지 않습니다." },
+    { lv: "기본", type: "short", ref: 5, unit: "mL",
+      q: "0.10 M NaOH 수용액 30 mL를 완전히 중화하는 데 필요한 0.15 M 염산의 부피는 몇 mL일까요?",
+      a: ["20", "20.0"], why: "1 × 0.15 × V = 1 × 0.10 × 30 → V = 20 mL입니다." },
+    { lv: "기본", type: "mc", ref: 8,
+      q: "중화 적정에서 표준 용액을 한 방울씩 떨어뜨리고, 넣은 부피를 읽는 기구는?",
+      opts: ["피펫", "부피 플라스크", "뷰렛", "비커"],
+      a: 2, why: "뷰렛은 꼭지로 떨어뜨리는 양을 조절하고 처음과 나중 눈금의 차로 넣은 부피를 읽는 기구입니다." },
+    { lv: "발전", type: "short", ref: 10, unit: "M",
+      q: "농도를 모르는 염산 25 mL에 페놀프탈레인을 넣고 0.20 M NaOH 수용액으로 적정했더니 중화점까지 15 mL가 들었습니다. 염산의 몰 농도는 몇 M일까요?",
+      a: ["0.12"], why: "1 × M × 25 = 1 × 0.20 × 15 = 3.0 mmol → M = 0.12 M입니다." },
+    { lv: "발전", type: "mc", ref: 6,
+      q: "염산에 수산화 나트륨 수용액을 조금씩 넣을 때, 중화점까지 그 수가 줄어드는 이온은?",
+      opts: ["H⁺", "Cl⁻", "Na⁺", "OH⁻"],
+      a: 0, why: "넣은 OH⁻가 H⁺와 만나 물이 되므로 H⁺가 줄어 중화점에서 0이 됩니다. Cl⁻는 일정, Na⁺는 계속 증가, OH⁻는 중화점 뒤부터 늘어납니다." },
+    { lv: "발전", type: "mc", ref: 5,
+      q: "0.10 M H₂SO₄ 수용액 10 mL와 0.10 M NaOH 수용액 20 mL를 섞었습니다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 섞은 용액은 완전히 중화된다.<br>ㄴ. 섞기 전 H₂SO₄가 내놓는 H⁺와 NaOH가 내놓는 OH⁻의 몰수는 같다.<br>ㄷ. 두 용액의 부피가 달라서 완전히 중화되지 않는다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "H⁺: 2 × 0.10 × 10 = 2.0 mmol, OH⁻: 1 × 0.10 × 20 = 2.0 mmol로 같아 완전히 중화됩니다. 중화는 부피가 아니라 몰수로 정해집니다(ㄷ은 틀림)." },
+    { lv: "심화", type: "essay", ref: 11,
+      q: "한 학생이 “중화점에서는 언제나 pH가 7이다”라고 말했습니다. 아세트산 수용액을 수산화 나트륨 수용액으로 적정한 경우를 예로 들어 이 말이 옳은지 판단하고, 중화점의 뜻을 쓰세요.",
+      model: "옳지 않다. 중화점은 산이 내놓는 H⁺와 염기가 내놓는 OH⁻의 몰수가 같아져 완전히 중화된 점이다. 염산과 수산화 나트륨의 중화점은 pH 7이지만, 아세트산과 수산화 나트륨의 중화점에서는 용액이 약한 염기성(pH > 7)을 띤다.",
+      rubric: ["옳지 않다고 판단했다", "중화점을 H⁺와 OH⁻의 몰수가 같아진 점으로 설명했다", "아세트산 + 수산화 나트륨의 중화점이 염기성(pH > 7)임을 예로 들었다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>

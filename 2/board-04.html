@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 분자의 구조와 물질의 성질 (화학 Ⅱ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="뷰렛에서 떨어지는 가는 물줄기가 대전된 막대 쪽으로 휘는 모습">
+      <rect x="770" y="0" width="60" height="90" rx="8" fill="none" stroke="#a5d8ff" stroke-width="5"/>
+      <path d="M800 90 L800 110" stroke="#a5d8ff" stroke-width="6"/>
+      <path d="M800 110 C800 230 840 330 930 500" fill="none" stroke="#74b6ff" stroke-width="9" stroke-linecap="round"/>
+      <rect x="960" y="250" width="380" height="46" rx="23" fill="#ffd43b"/>
+      <text x="1150" y="283" font-size="30" font-weight="900" text-anchor="middle" fill="#3b2f00">+ + + + + +</text>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 휘는 정도는 과장해 그렸습니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅱ 물질의 구조와 성질 · 04</p>
+    <h1>분자의 구조와 물질의 성질</h1>
+    <p class="sub" data-step="1">물줄기는 왜 막대 쪽으로 휠까</p>
+  </div>
+  <aside class="script">
+    <p>Ⅱ단원 마지막 시간입니다. 결합의 극성과 분자 모양을 합쳐 분자 전체의 극성을 정하고, 그것이 물질의 성질로 어떻게 드러나는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="물줄기 실험 예상" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>대전된 막대를 액체 줄기에 가까이 가져가면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ 가는 물줄기</td><td class="v">휜다 / 그대로</td></tr>
+        <tr><td>㉡ 가는 사염화 탄소(CCl₄) 줄기</td><td class="v">휜다 / 그대로</td></tr>
+        <tr><td>㉢ 막대를 (−)로 바꾼 물줄기</td><td class="v">휜다 / 그대로</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>지난 시간에 물은 굽은 형, CCl₄는 정사면체형이었습니다. 이 모양 차이가 결과를 바꿀지 예상해 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>각자 고르게 하고 손을 들어 확인만 합니다.</p>
+    <p>‘C–Cl도 극성 결합이니 CCl₄도 휜다’는 답이 나오면 적어 둡니다. 오늘 이 생각을 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>극성 분자</b><span>분자 전체에 부분 전하가 남는 분자</span></div>
+    <div class="card"><b>무극성 분자</b><span>쌍극자 모멘트의 합이 0인 분자</span></div>
+    <div class="card"><b>분자의 대칭</b><span>모양이 고르게 균형 잡힌 정도</span></div>
+    <div class="card"><b>용해성 · 끓는점</b><span>극성이 드러나는 물질의 성질</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 실험 -->
+<section class="slide" id="s-exp" data-title="물줄기와 대전체" data-part="① 분자의 극성">
+  <p class="kicker">① 실험 · 대전체와 액체 줄기</p>
+  <h2>물은 휘고, 사염화 탄소는 휘지 않는다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="물줄기는 대전된 막대 쪽으로 휘고, 사염화 탄소 줄기는 곧게 떨어지는 비교 그림">
+    <g>
+      <rect x="310" y="0" width="50" height="60" rx="6" fill="#f1f3f5" stroke="#5f6b80" stroke-width="3"/>
+      <path d="M335 60 C335 150 370 220 430 295" fill="none" stroke="#4dabf7" stroke-width="8" stroke-linecap="round"/>
+      <rect x="470" y="130" width="220" height="36" rx="18" fill="#ffd43b"/><text x="580" y="157" font-size="24" font-weight="900" text-anchor="middle" fill="#3b2f00">+ + + +</text>
+      <text x="335" y="290" font-size="28" font-weight="900" text-anchor="end" fill="#1462d8">물</text>
+      <text x="560" y="215" font-size="26" font-weight="900" fill="#d9302c" data-step="1">막대 쪽으로 휨</text>
+    </g>
+    <g data-step="2">
+      <rect x="910" y="0" width="50" height="60" rx="6" fill="#f1f3f5" stroke="#5f6b80" stroke-width="3"/>
+      <path d="M935 60 L935 295" fill="none" stroke="#adb5bd" stroke-width="8" stroke-linecap="round"/>
+      <rect x="1050" y="130" width="220" height="36" rx="18" fill="#ffd43b"/><text x="1160" y="157" font-size="24" font-weight="900" text-anchor="middle" fill="#3b2f00">+ + + +</text>
+      <text x="915" y="290" font-size="28" font-weight="900" text-anchor="end" fill="#495057">CCl₄</text>
+      <text x="1060" y="215" font-size="26" font-weight="900" fill="#495057">곧게 떨어짐</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 휘는 정도는 과장해 그렸습니다</text>
+  </svg>
+  <p data-step="1">가는 물줄기는 대전체 쪽으로 <b class="blank" data-n="1" data-step="1">휜다</b> → 막대를 (−)로 바꿔도 막대 쪽으로 휜다.</p>
+  <p data-step="2">가는 사염화 탄소 줄기는 <b class="blank" data-n="2" data-step="2">휘지 않는다</b>.</p>
+  <aside class="script">
+    <p>뷰렛에서 가는 줄기로 떨어뜨리고 털가죽에 문지른 막대를 가까이 가져갑니다. 사염화 탄소는 독성이 있어 교실에서 쓰지 말고 영상으로 보여 줍니다.</p>
+    <p data-at="1">빈칸 1번, 휜다. 첫 추리 ㉠과 ㉢의 답입니다. (+)든 (−)든 끌려옵니다.</p>
+    <p data-at="2">빈칸 2번, 휘지 않는다. ㉡의 답이에요. 왜 다를까요?</p>
+  </aside>
+</section>
+
+<!-- 5 까닭 -->
+<section class="slide soft" id="s-why" data-title="왜 휠까" data-part="① 분자의 극성">
+  <p class="kicker">① 실험이 알려 주는 것</p>
+  <h2>물 분자는 한쪽이 (−), 반대쪽이 (+)</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="물 분자들이 산소 쪽 델타 마이너스를 양전하 막대 쪽으로 향하도록 돌아 있는 그림">
+    <rect x="980" y="20" width="44" height="230" rx="22" fill="#ffd43b"/>
+    <g font-size="28" font-weight="900" fill="#3b2f00" text-anchor="middle"><text x="1002" y="70">+</text><text x="1002" y="130">+</text><text x="1002" y="190">+</text><text x="1002" y="240">+</text></g>
+    <g>
+      <circle cx="760" cy="60" r="26" fill="#e03131"/><circle cx="722" cy="36" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/><circle cx="722" cy="84" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/>
+      <circle cx="840" cy="135" r="26" fill="#e03131"/><circle cx="802" cy="111" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/><circle cx="802" cy="159" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/>
+      <circle cx="760" cy="210" r="26" fill="#e03131"/><circle cx="722" cy="186" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/><circle cx="722" cy="234" r="15" fill="#e9ecef" stroke="#868e96" stroke-width="2"/>
+    </g>
+    <g font-size="26" font-weight="900"><text x="880" y="105" fill="#1462d8">δ−</text><text x="650" y="145" fill="#d9302c">δ+</text></g>
+    <g data-step="2">
+      <circle cx="300" cy="135" r="28" fill="#495057"/>
+      <circle cx="300" cy="55" r="26" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/><circle cx="225" cy="175" r="26" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/><circle cx="375" cy="175" r="26" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/><circle cx="300" cy="215" r="22" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity=".7"/>
+      <text x="300" y="258" font-size="22" font-weight="900" text-anchor="middle" fill="#5f6b80">CCl₄: 어느 쪽도 치우치지 않음</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 빨강 O · 흰색 H · 초록 Cl</text>
+  </svg>
+  <p data-step="1">분자 전체로 한쪽에 δ−, 반대쪽에 δ+가 남는 분자 → <b class="blank" data-n="3" data-step="1">극성 분자</b> (대전체 쪽으로 반대 부호가 돌아가 끌린다)</p>
+  <p data-step="2">분자 전체로 부분 전하가 치우치지 않는 분자 → <b class="blank" data-n="4" data-step="2">무극성 분자</b> (CCl₄)</p>
+  <aside class="script">
+    <p>(+) 막대를 가까이 하면 물 분자는 δ−인 산소 쪽을 막대로 돌립니다. (−) 막대면 δ+인 수소 쪽을 돌리니 어느 쪽이든 끌려옵니다.</p>
+    <p data-at="1">빈칸 3번, 극성 분자.</p>
+    <p data-at="2">빈칸 4번, 무극성 분자. 무극성 분자에도 전자는 당연히 있습니다. 치우침이 분자 전체로 상쇄될 뿐이에요.</p>
+  </aside>
+</section>
+
+<!-- 6 판단 방법 -->
+<section class="slide" id="s-judge" data-title="분자의 극성 판단" data-part="② 극성 판단하기">
+  <p class="kicker">② 분자의 극성을 판단하는 순서</p>
+  <h2>결합의 극성 + 분자의 모양</h2>
+  <div class="cols">
+    <div class="card"><h3>1단계 · 결합의 극성</h3><p>같은 원자끼리만 결합(H₂, O₂, Cl₂) → 극성 결합이 없으므로 무극성 분자</p></div>
+    <div class="card yel" data-step="1"><h3>2단계 · 분자의 <b class="blank" data-n="5" data-step="1">모양</b></h3><p>극성 결합이 있으면 모양을 보고 각 결합의 쌍극자 모멘트를 더한다.</p></div>
+  </div>
+  <div class="card blue mt2" data-step="2"><p style="margin:0">쌍극자 모멘트의 합이 <b class="blank" data-n="6" data-step="2">0</b>이면 무극성 분자, 0이 아니면 극성 분자</p></div>
+  <aside class="script">
+    <p>결합 하나하나의 극성과 분자 전체의 극성은 다릅니다. 순서대로 봅니다.</p>
+    <p data-at="1">빈칸 5번, 모양. 지난 시간에 배운 분자 모양이 여기서 쓰입니다.</p>
+    <p data-at="2">빈칸 6번, 0. 쌍극자 모멘트는 방향이 있는 화살표라서 줄다리기처럼 더합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 CO2 vs H2O -->
+<section class="slide soft" id="s-vec" data-title="CO₂와 H₂O 화살표 합" data-part="② 극성 판단하기">
+  <p class="kicker">② 쌍극자 모멘트 더하기</p>
+  <h2>CO₂는 상쇄, H₂O는 남는다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="CO2는 두 쌍극자 화살표가 정반대라 합이 0, H2O는 두 화살표가 위쪽으로 더해져 합이 남는 그림">
+    <defs>
+      <marker id="v7-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker>
+      <marker id="v7-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7048e8"/></marker>
+    </defs>
+    <g>
+      <line x1="300" y1="160" x2="600" y2="160" stroke="#495057" stroke-width="7"/>
+      <circle cx="450" cy="160" r="34" fill="#495057"/><text x="450" y="171" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">C</text>
+      <circle cx="300" cy="160" r="38" fill="#e03131"/><text x="300" y="171" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">O</text>
+      <circle cx="600" cy="160" r="38" fill="#e03131"/><text x="600" y="171" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">O</text>
+      <line x1="430" y1="95" x2="320" y2="95" stroke="#d9302c" stroke-width="6" marker-end="url(#v7-r)"/><line x1="420" y1="80" x2="420" y2="110" stroke="#d9302c" stroke-width="5"/>
+      <line x1="470" y1="95" x2="580" y2="95" stroke="#d9302c" stroke-width="6" marker-end="url(#v7-r)"/><line x1="480" y1="80" x2="480" y2="110" stroke="#d9302c" stroke-width="5"/>
+      <text x="450" y="312" font-size="28" font-weight="900" text-anchor="middle" fill="#161b28" data-step="1">CO₂ 직선형 · 합 = 0</text>
+    </g>
+    <g data-step="2">
+      <line x1="1000" y1="110" x2="900" y2="200" stroke="#495057" stroke-width="7"/><line x1="1000" y1="110" x2="1100" y2="200" stroke="#495057" stroke-width="7"/>
+      <circle cx="1000" cy="110" r="38" fill="#e03131"/><text x="1000" y="121" font-size="30" font-weight="900" text-anchor="middle" fill="#fff">O</text>
+      <circle cx="900" cy="200" r="24" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="900" y="209" font-size="24" font-weight="900" text-anchor="middle">H</text>
+      <circle cx="1100" cy="200" r="24" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="1100" y="209" font-size="24" font-weight="900" text-anchor="middle">H</text>
+      <line x1="865" y1="160" x2="940" y2="92" stroke="#d9302c" stroke-width="6" marker-end="url(#v7-r)"/>
+      <line x1="1135" y1="160" x2="1060" y2="92" stroke="#d9302c" stroke-width="6" marker-end="url(#v7-r)"/>
+      <line x1="1000" y1="275" x2="1000" y2="165" stroke="#7048e8" stroke-width="9" marker-end="url(#v7-p)"/>
+      <text x="1000" y="312" font-size="28" font-weight="900" text-anchor="middle" fill="#7048e8">H₂O 굽은 형 · 합 ≠ 0</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 빨간 화살표 = 결합의 쌍극자 · 보라 = 합</text>
+  </svg>
+  <p data-step="1">CO₂: C=O는 극성 결합이지만 직선형이라 두 쌍극자가 <b class="blank" data-n="7" data-step="1">상쇄</b>되어 무극성 분자</p>
+  <p class="c-mute" data-step="2">H₂O: 굽은 형이라 두 쌍극자의 합이 O 쪽으로 남아 극성 분자</p>
+  <aside class="script">
+    <p>CO₂의 두 화살표는 크기가 같고 방향이 정반대입니다.</p>
+    <p data-at="1">빈칸 7번, 상쇄. 줄다리기에서 양쪽 힘이 같으면 줄이 움직이지 않는 것과 같아요.</p>
+    <p data-at="2">H₂O는 두 화살표가 꺾여 있어서 위쪽 성분이 더해집니다. 극성 결합만 보고 극성 분자라고 하면 CO₂에서 틀립니다.</p>
+  </aside>
+</section>
+
+<!-- 8 대칭 -->
+<section class="slide" id="s-sym" data-title="대칭과 분자의 극성" data-part="② 극성 판단하기">
+  <p class="kicker">② 모양으로 분류하기</p>
+  <h2>대칭이면 무극성, 치우치면 극성</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>분자</b></td><td><b>모양</b></td><td class="v">분자의 극성</td></tr>
+        <tr><td>CO₂</td><td>직선형</td><td class="v">무극성</td></tr>
+        <tr><td>BF₃</td><td>평면 삼각형</td><td class="v">무극성</td></tr>
+        <tr><td>CH₄ · CCl₄</td><td>정사면체형</td><td class="v">무극성</td></tr>
+        <tr><td>H₂O</td><td>굽은 형</td><td class="v">극성</td></tr>
+        <tr><td>NH₃</td><td>삼각뿔형</td><td class="v"><b class="blank" data-n="9" data-step="2">극성</b></td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>규칙</h3>
+      <p>극성 결합이 있어도 모양이 <b class="blank" data-n="8" data-step="1">대칭</b>이면 쌍극자가 상쇄되어 무극성 분자가 된다.</p>
+      <p class="mt c-mute">표의 분자는 모두 극성 결합을 가지고 있다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>표의 다섯 분자는 모두 극성 결합이 있습니다. 차이는 모양뿐입니다.</p>
+    <p data-at="1">빈칸 8번, 대칭. 중심 원자에 같은 원자가 고르게 붙고 비공유 전자쌍이 없으면 대칭입니다.</p>
+    <p data-at="2">빈칸 9번, 극성. NH₃는 비공유 전자쌍 때문에 삼각뿔형이라 치우칩니다.</p>
+  </aside>
+</section>
+
+<!-- 9 용해성 -->
+<section class="slide soft" id="s-sol" data-title="용해성" data-part="③ 극성과 물질의 성질">
+  <p class="kicker">③ 성질 1 · 무엇에 녹을까</p>
+  <h2>비슷한 것끼리 잘 섞인다</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>섞는 것</b></td><td class="v">결과</td></tr>
+        <tr><td>물 + 에탄올</td><td class="v">고르게 섞인다</td></tr>
+        <tr><td>물 + 식용유</td><td class="v">층이 나뉜다</td></tr>
+        <tr><td>아이오딘(I₂) + 물</td><td class="v">거의 녹지 않는다</td></tr>
+        <tr><td>아이오딘(I₂) + 헥세인</td><td class="v">잘 녹는다(보라색)</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>규칙</h3>
+      <p>극성 물질은 <b class="blank" data-n="10" data-step="1">극성</b> 용매(물)에,</p>
+      <p data-step="2">무극성 물질은 <b class="blank" data-n="11" data-step="2">무극성</b> 용매(헥세인)에 잘 녹는다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>물은 극성 분자, 식용유·아이오딘·헥세인은 무극성 물질입니다.</p>
+    <p data-at="1">빈칸 10번, 극성. 에탄올은 극성이 있어 물과 잘 섞입니다.</p>
+    <p data-at="2">빈칸 11번, 무극성. 무극성인 아이오딘은 물보다 헥세인에 잘 녹습니다. 기름때를 물만으로 씻기 어려운 까닭도 같아요.</p>
+  </aside>
+</section>
+
+<!-- 10 끓는점 -->
+<section class="slide" id="s-bp" data-title="끓는점" data-part="③ 극성과 물질의 성질">
+  <p class="kicker">③ 성질 2 · 끓는점</p>
+  <h2>분자량이 비슷하면 극성 분자가 더 늦게 끓는다</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>물질</b></td><td><b>분자량</b></td><td><b>극성</b></td><td class="v">끓는점</td></tr>
+        <tr><td>N₂</td><td>28</td><td>무극성</td><td class="v">−196 ℃</td></tr>
+        <tr><td>CO</td><td>28</td><td>극성</td><td class="v">−192 ℃</td></tr>
+        <tr><td>F₂</td><td>38</td><td>무극성</td><td class="v">−188 ℃</td></tr>
+        <tr><td>HCl</td><td>36.5</td><td>극성</td><td class="v">−85 ℃</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>규칙</h3>
+      <p>분자량이 비슷하면 극성 분자의 끓는점이 <b class="blank" data-n="12" data-step="1">높다</b>.</p>
+      <p class="mt" data-step="2">극성 분자 사이에는 δ+와 δ−가 끌어당기는 <b class="blank" data-n="13" data-step="2">인력</b>이 더 커서, 떼어 내는 데 에너지가 더 든다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>분자량이 거의 같은 짝끼리 비교합니다. 끓는다는 것은 분자들이 서로 떨어져 기체가 되는 것입니다.</p>
+    <p data-at="1">빈칸 12번, 높다.</p>
+    <p data-at="2">빈칸 13번, 인력. 분자 사이의 힘은 다음 공부에서 더 자세히 다룹니다. 여기서는 극성이 클수록 서로 더 잘 붙든다는 것까지만 잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — CCl₄" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>“CCl₄는 C–Cl 극성 결합이 있으니 극성 분자다.” 맞을까?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 맞다. 극성 결합이 있으면 극성 분자이다</div>
+      <div class="opt right" data-step="1">㉡ 틀리다. 정사면체형으로 대칭이라 쌍극자 모멘트의 합이 0이다</div>
+      <div class="opt wrong" data-step="1">㉢ 틀리다. 무극성 분자에는 전자가 없기 때문이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉢처럼 무극성 분자에 전자가 없다고 생각하는 학생이 있으면, 전자는 있지만 고르게 퍼져 있다고 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">물줄기는 대전체 쪽으로 휘고 CCl₄ 줄기는 휘지 않는다 → 물은 극성 분자, CCl₄는 무극성 분자.</li>
+    <li data-k="2" data-step="1">분자의 극성은 결합의 극성과 분자의 모양을 함께 보고, 쌍극자 모멘트의 합이 0이면 무극성이다.</li>
+    <li data-k="3" data-step="2">CO₂·BF₃·CH₄는 대칭이라 무극성, H₂O·NH₃는 극성 분자이다.</li>
+    <li data-k="4" data-step="3">극성은 극성끼리, 무극성은 무극성끼리 잘 녹고, 분자량이 비슷하면 극성 분자의 끓는점이 높다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">부제 질문 ‘물줄기는 왜 막대 쪽으로 휠까’에 학생이 답하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 극성 분자는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">CO₂</div>
+        <div class="opt right" data-step="1">NH₃</div>
+        <div class="opt wrong" data-step="1">CH₄</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 아이오딘(I₂)이 더 잘 녹는 용매는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">물</div>
+        <div class="opt right" data-step="2">헥세인</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: NH₃만 삼각뿔형이라 치우칩니다.</p>
+    <p data-at="2">2번: 무극성인 I₂는 무극성 용매인 헥세인에 잘 녹습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 (10분)</h3><p>풍선을 머리카락에 문질러 수도꼭지의 가는 물줄기에 가까이 가져가 보세요. 풍선이 (−)로 대전되었다면 물 분자의 어느 쪽이 풍선을 향하는지 그림으로 설명해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 단원 · Ⅲ 화학 평형</h3><p>Ⅱ단원은 여기까지입니다. 다음 단원에서는 정반응과 역반응이 모두 일어나는 가역 반응과 화학 평형을 공부합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>답: (−) 풍선에는 δ+인 수소 쪽이 향하도록 물 분자가 돌아 끌려옵니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

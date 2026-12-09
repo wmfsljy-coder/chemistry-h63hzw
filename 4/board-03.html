@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 중화 반응과 중화 적정 (화학 Ⅳ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 42px; font-weight: 900; text-align: center; margin: 26px 0 10px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 28px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 22px; text-align: center; }
+  .calc th { background: var(--soft); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="뷰렛에서 떨어진 염기 용액으로 삼각 플라스크 속 용액이 붉게 변하는 적정 장치">
+      <rect x="785" y="20" width="30" height="300" rx="6" fill="#74c0fc" fill-opacity=".35" stroke="#ced4da" stroke-width="4"/>
+      <rect x="770" y="300" width="60" height="16" rx="4" fill="#868e96"/>
+      <path d="M795 320 L805 320 L802 350 L798 350 Z" fill="#ced4da"/>
+      <circle cx="800" cy="372" r="7" fill="#74c0fc"/>
+      <path d="M770 400 L770 430 L690 500 L910 500 L830 430 L830 400 Z" fill="#f783ac" fill-opacity=".45" stroke="#ced4da" stroke-width="4"/>
+      <g fill="#ced4da" font-size="22" font-weight="800"><text x="840" y="120">뷰렛</text><text x="920" y="480">삼각 플라스크</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅳ 역동적인 화학 반응 · 03</p>
+    <h1>중화 반응과 중화 적정</h1>
+    <p class="sub" data-step="1">부피가 아니라 ‘몰수’를 맞춘다</p>
+  </div>
+  <aside class="script">
+    <p>몰 농도와 pH를 배웠으니 이제 산과 염기를 섞어 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제의 ‘몰수’가 오늘 계산의 열쇠입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="같은 부피면 중화될까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>염산 10 mL에 NaOH 수용액 10 mL를 넣으면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>염산 10 mL가 든 비커에 수산화 나트륨 수용액 10 mL를 부었습니다.</p>
+      <p class="mt">산과 염기를 <b>같은 부피</b>만큼 섞었으니, 이 용액은 산성도 염기성도 아닌 상태가 되었을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 부피가 같으니 언제나 중화된다</div>
+        <div class="opt">㉡ 농도에 따라 다르다</div>
+        <div class="opt">㉢ 섞어도 반응하지 않는다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>답은 말하지 않습니다. 농도가 문제에 없다는 점을 눈치채는 학생이 있는지 봅니다.</p>
+    <p data-at="1">㉠을 고른 학생의 까닭을 칠판에 적어 둡니다. 오늘 이 생각을 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>중화 반응</b><span>산의 H⁺와 염기의 OH⁻가 만나 물이 되는 반응</span></div>
+    <div class="card"><b>구경꾼 이온</b><span>반응에 참여하지 않고 남는 이온</span></div>
+    <div class="card"><b>중화 적정</b><span>농도를 모르는 산·염기의 농도를 찾는 실험</span></div>
+    <div class="card"><b>지시약·중화점</b><span>색 변화로 찾는, 완전히 중화된 지점</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 입자 모형 -->
+<section class="slide" id="s-model" data-title="H⁺와 OH⁻가 만나면" data-part="① 중화 반응">
+  <p class="kicker">① 중화 반응 · 입자 모형</p>
+  <h2>염산과 수산화 나트륨 수용액을 섞으면</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="H+와 OH-가 만나 물 분자가 되고 Na+와 Cl-는 그대로 남는다">
+      <defs><marker id="md-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <g font-size="22" font-weight="900" text-anchor="middle">
+        <rect x="60" y="40" width="300" height="170" rx="14" fill="#fff5f5" stroke="#e03131" stroke-width="3"/>
+        <circle cx="150" cy="110" r="32" fill="#ff8787"/><text x="150" y="118" fill="#fff">H⁺</text>
+        <circle cx="270" cy="150" r="32" fill="#69db7c"/><text x="270" y="158" fill="#fff">Cl⁻</text>
+        <text x="210" y="240" fill="#c92a2a" font-size="22">염산 (HCl)</text>
+        <text x="410" y="135" font-size="40" fill="#343a40">+</text>
+        <rect x="460" y="40" width="300" height="170" rx="14" fill="#e7f5ff" stroke="#1971c2" stroke-width="3"/>
+        <circle cx="550" cy="150" r="32" fill="#ffa94d"/><text x="550" y="158" fill="#fff">Na⁺</text>
+        <circle cx="670" cy="110" r="32" fill="#4dabf7"/><text x="670" y="118" fill="#fff">OH⁻</text>
+        <text x="610" y="240" fill="#1864ab" font-size="22">수산화 나트륨 수용액</text>
+        <path d="M790 125 L880 125" stroke="#495057" stroke-width="6" marker-end="url(#md-ar)"/>
+      </g>
+      <g data-step="1" font-size="22" font-weight="900" text-anchor="middle">
+        <rect x="910" y="40" width="430" height="170" rx="14" fill="#f8f9fa" stroke="#495057" stroke-width="3"/>
+        <g stroke="#495057" stroke-width="2"><circle cx="985" cy="140" r="16" fill="#f1f3f5"/><circle cx="1055" cy="140" r="16" fill="#f1f3f5"/><circle cx="1020" cy="115" r="28" fill="#ff8787"/></g>
+        <text x="1020" y="195" fill="#343a40">H₂O</text>
+        <circle cx="1160" cy="100" r="32" fill="#ffa94d"/><text x="1160" y="108" fill="#fff">Na⁺</text>
+        <circle cx="1270" cy="150" r="32" fill="#69db7c"/><text x="1270" y="158" fill="#fff">Cl⁻</text>
+        <text x="1215" y="240" fill="#495057" font-size="20">그대로 남는 이온</text>
+      </g>
+    </svg>
+  </div>
+  <p class="center" data-step="1">산의 H⁺와 염기의 OH⁻가 만나 물이 생기는 반응 → <b class="blank" data-n="1" data-step="1">중화 반응</b></p>
+  <p class="big center" data-step="2">알짜 이온 반응식: <b class="blank" data-n="2" data-step="2">H⁺ + OH⁻ → H₂O</b></p>
+  <p class="center" data-step="3">반응하지 않고 그대로 남는 Na⁺, Cl⁻ → <b class="blank" data-n="3" data-step="3">구경꾼 이온</b></p>
+  <aside class="script">
+    <p>수용액 속에서는 HCl과 NaOH 모두 이온으로 나뉘어 있습니다.</p>
+    <p data-at="1">빈칸 1번, 중화 반응. 실제로 바뀐 것은 H⁺와 OH⁻뿐입니다.</p>
+    <p data-at="2">빈칸 2번, 실제로 반응한 이온만 쓴 식이 알짜 이온 반응식입니다. 어떤 산과 염기든 이 식은 같습니다.</p>
+    <p data-at="3">빈칸 3번, 구경꾼 이온. 물을 증발시키면 Na⁺와 Cl⁻가 염인 NaCl로 남습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 양적 관계 -->
+<section class="slide soft" id="s-ratio" data-title="몰수를 맞춘다" data-part="① 중화 반응">
+  <p class="kicker">① 중화 반응 · 양적 관계</p>
+  <h2>H⁺와 OH⁻는 몇 대 몇으로 반응할까?</h2>
+  <p class="big center">H⁺ : OH⁻ = <b class="blank" data-n="4" data-step="1">1 : 1</b> (몰수비) → 두 몰수가 같을 때 완전히 중화된다</p>
+  <p class="fx" data-step="2"><b class="blank" data-n="5" data-step="2">nMV = n′M′V′</b></p>
+  <p class="center" data-step="2">n, n′: 산·염기 1 mol이 내놓는 H⁺·OH⁻의 몰수(가수) &nbsp; M: 몰 농도 &nbsp; V: 부피</p>
+  <div class="card mt2" data-step="3"><p class="big" style="margin:0">H₂SO₄는 H⁺를 2개 내놓는 2가 산 → 0.10 M H₂SO₄ 10 mL: 2 × 0.10 × 10 = 1 × 0.10 × V′ &nbsp;→&nbsp; 0.10 M NaOH <b class="blank" data-n="6" data-step="3">20</b> mL</p></div>
+  <aside class="script">
+    <p>알짜 이온 반응식의 계수를 보게 합니다.</p>
+    <p data-at="1">빈칸 4번, 1 : 1. 그래서 맞춰야 하는 것은 부피가 아니라 H⁺와 OH⁻의 몰수입니다.</p>
+    <p data-at="2">빈칸 5번. 지난 시간의 ‘몰수 = 몰 농도 × 부피’에 가수 n을 곱한 것입니다. 양쪽 부피 단위만 같으면 mL로 계산해도 됩니다.</p>
+    <p data-at="3">빈칸 6번, 20 mL. 황산은 한 분자가 H⁺를 2개 내놓으므로 같은 농도의 NaOH가 두 배 필요합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 이온 수 그래프 -->
+<section class="slide" id="s-graph" data-title="적가에 따른 이온 수" data-part="① 중화 반응">
+  <p class="kicker">① 중화 반응 · 이온 수의 변화</p>
+  <h2>염산에 NaOH 수용액을 조금씩 넣을 때</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 290" aria-label="NaOH를 넣을수록 H+는 줄어 중화점에서 0, Cl-는 일정, Na+는 계속 증가, OH-는 중화점 뒤부터 증가">
+      <line x1="150" y1="250" x2="1260" y2="250" stroke="#343a40" stroke-width="3"/><line x1="150" y1="250" x2="150" y2="40" stroke="#343a40" stroke-width="3"/>
+      <text x="1260" y="282" font-size="20" font-weight="800" fill="#343a40" text-anchor="end">넣은 NaOH 수용액의 부피 →</text>
+      <text x="140" y="34" font-size="20" font-weight="800" fill="#343a40" text-anchor="start">이온 수</text>
+      <line x1="700" y1="250" x2="700" y2="40" stroke="#868e96" stroke-width="3" stroke-dasharray="8 6"/>
+      <text x="710" y="60" font-size="22" font-weight="900" fill="#495057">중화점</text>
+      <line x1="150" y1="170" x2="1250" y2="170" stroke="#2f9e44" stroke-width="6"/>
+      <text x="400" y="158" font-size="24" font-weight="900" fill="#2f9e44">Cl⁻</text>
+      <g data-step="1"><line x1="150" y1="170" x2="700" y2="250" stroke="#e03131" stroke-width="6"/><text x="400" y="238" font-size="24" font-weight="900" fill="#e03131">H⁺</text></g>
+      <g data-step="2"><line x1="150" y1="250" x2="1250" y2="90" stroke="#f08c00" stroke-width="6"/><text x="1262" y="96" font-size="24" font-weight="900" fill="#f08c00">Na⁺</text></g>
+      <g data-step="3"><line x1="700" y1="250" x2="1250" y2="170" stroke="#1971c2" stroke-width="6" stroke-dasharray="14 8"/><text x="1000" y="236" font-size="24" font-weight="900" fill="#1971c2">OH⁻</text></g>
+    </svg>
+  </div>
+  <p class="big center" data-step="3">처음부터 끝까지 수가 변하지 않는 이온 → <b class="blank" data-n="7" data-step="3">Cl⁻</b></p>
+  <aside class="script">
+    <p>처음 염산에는 H⁺와 Cl⁻가 같은 수만큼 있습니다.</p>
+    <p data-at="1">NaOH를 넣는 만큼 OH⁻가 H⁺와 만나 물이 되므로 H⁺가 줄고, 중화점에서 0이 됩니다.</p>
+    <p data-at="2">Na⁺는 구경꾼 이온이라 넣는 만큼 계속 늘어납니다.</p>
+    <p data-at="3">중화점 이후에는 반응할 H⁺가 없어 OH⁻가 쌓입니다. 빈칸 7번, Cl⁻는 끝까지 그대로입니다. 그래프에서 이온의 종류를 찾는 문제가 자주 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인 -->
+<section class="slide" id="s-check1" data-title="같은 부피를 섞으면" data-part="① 중화 반응">
+  <p class="kicker">① 중화 반응 · 확인</p>
+  <h2>같은 부피로 섞으면 완전히 중화될까?</h2>
+  <p class="big" style="margin-top:0">0.10 M HCl 10 mL + 0.050 M NaOH 10 mL를 섞은 용액은?</p>
+  <div class="opts" style="max-width:1100px">
+    <div class="opt wrong" data-step="1">① 부피가 같으니 완전히 중화되어 중성이다</div>
+    <div class="opt right" data-step="1">② H⁺가 남아 산성이다</div>
+    <div class="opt wrong" data-step="1">③ OH⁻가 남아 염기성이다</div>
+  </div>
+  <p class="why mt" data-step="2">H⁺ 0.10 × 10 = 1.0 mmol, OH⁻ 0.050 × 10 = 0.50 mmol → H⁺ 0.50 mmol이 남습니다. 첫 추리의 답은 ㉡입니다.</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 몰수를 계산하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 첫 추리 ㉠의 생각입니다.</p>
+    <p data-at="2">부피가 같아도 농도가 다르면 몰수가 다릅니다. 완전히 중화하려면 NaOH가 20 mL 필요합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 적정 장치 -->
+<section class="slide soft" id="s-setup" data-title="중화 적정 장치" data-part="② 중화 적정">
+  <p class="kicker">② 중화 적정 · 실험 장치</p>
+  <h2>농도를 모르는 용액의 농도를 찾는 실험</h2>
+  <div class="cols">
+    <div class="art">
+      <svg viewBox="0 0 600 340" aria-label="스탠드에 고정한 뷰렛 아래에 삼각 플라스크가 있다">
+        <rect x="40" y="320" width="250" height="14" fill="#868e96"/><rect x="100" y="20" width="10" height="300" fill="#868e96"/>
+        <rect x="104" y="80" width="110" height="10" fill="#adb5bd"/>
+        <rect x="205" y="20" width="26" height="220" rx="5" fill="#d0ebff" stroke="#495057" stroke-width="3"/>
+        <rect x="208" y="60" width="20" height="178" fill="#74c0fc"/>
+        <rect x="198" y="236" width="40" height="12" rx="3" fill="#495057"/>
+        <path d="M213 248 L223 248 L220 272 L216 272 Z" fill="#495057"/>
+        <path d="M195 270 L195 290 L140 330 L296 330 L241 290 L241 270 Z" fill="#fcc2d7" stroke="#495057" stroke-width="3"/>
+        <g font-size="20" font-weight="800" fill="#343a40"><text x="250" y="80">뷰렛</text><text x="250" y="104" font-size="17" fill="#1971c2">표준 용액 (NaOH)</text>
+          <text x="306" y="272">삼각 플라스크</text><text x="306" y="296" font-size="17" fill="#c92a2a">농도 모르는 HCl + 지시약</text></g>
+      </svg>
+    </div>
+    <div>
+      <p data-step="1">농도를 아는 용액으로 농도를 모르는 산·염기의 농도를 구하는 실험 → <b class="blank" data-n="8" data-step="1">중화 적정</b></p>
+      <p class="mt" data-step="2">농도를 정확히 알고 있는 용액 → <b class="blank" data-n="9" data-step="2">표준 용액</b></p>
+      <ul class="mt" data-step="3">
+        <li>피펫: 미지 용액을 정확한 부피만큼 덜어 삼각 플라스크에 넣는다</li>
+        <li>뷰렛: 표준 용액을 한 방울씩 떨어뜨리고, 넣은 부피를 읽는다</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="script">
+    <p>적정 장치입니다. 뷰렛은 눈금이 위에서 아래로 커지는 것에 주의시킵니다.</p>
+    <p data-at="1">빈칸 8번, 중화 적정.</p>
+    <p data-at="2">빈칸 9번, 표준 용액. 오늘 예에서는 NaOH 수용액입니다.</p>
+    <p data-at="3">피펫으로 부피를 정확히 재고, 뷰렛으로 떨어뜨린 부피를 읽습니다. 처음 눈금과 나중 눈금의 차가 넣은 부피입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 지시약과 중화점 -->
+<section class="slide" id="s-point" data-title="지시약과 중화점" data-part="② 중화 적정">
+  <p class="kicker">② 중화 적정 · 지시약</p>
+  <h2>언제 멈춰야 할까? 색이 알려 준다</h2>
+  <div class="cols">
+    <div class="card"><h3>페놀프탈레인 용액</h3><p>산성·중성에서는 무색, 염기성에서는 붉은색</p>
+      <p class="mt" data-step="1">염산에 NaOH를 떨어뜨리다가 <b>붉은색이 사라지지 않고 남는 순간</b> 멈춘다</p></div>
+    <div class="card yel" data-step="2"><h3>중화점</h3><p>산의 H⁺와 염기의 OH⁻ 몰수가 같아져 완전히 중화된 지점</p>
+      <p class="big mt">→ <b class="blank" data-n="10" data-step="2">중화점</b>에서 넣은 부피를 읽는다</p></div>
+  </div>
+  <aside class="script">
+    <p>지시약은 pH에 따라 색이 바뀌는 물질입니다.</p>
+    <p data-at="1">떨어진 자리만 잠깐 붉어졌다가 흔들면 사라집니다. 흔들어도 붉은색이 남으면 멈춥니다.</p>
+    <p data-at="2">빈칸 10번, 중화점. 이때 뷰렛의 눈금을 읽어 넣은 부피를 구합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 적정 계산 -->
+<section class="slide soft" id="s-calc" data-title="적정 결과로 농도 구하기" data-part="② 중화 적정">
+  <p class="kicker">② 중화 적정 · 계산하기</p>
+  <h2>적정 결과로 NaOH의 농도 구하기</h2>
+  <p class="big center" style="margin-top:0">0.10 M HCl 20 mL를 중화하는 데 NaOH 수용액 25 mL가 들었다</p>
+  <table class="calc">
+    <tr><th>단계</th><th>계산</th></tr>
+    <tr data-step="1"><td>① H⁺의 몰수</td><td>1 × 0.10 M × 20 mL = 2.0 mmol</td></tr>
+    <tr data-step="2"><td>② 중화점 조건</td><td>OH⁻의 몰수도 2.0 mmol = 1 × M′ × 25 mL</td></tr>
+    <tr data-step="3"><td>③ NaOH의 몰 농도</td><td>M′ = 2.0 ÷ 25 = <b class="blank" data-n="11" data-step="3">0.080</b> M</td></tr>
+  </table>
+  <p class="note">mmol(밀리몰) = 1/1000 mol. mL로 계산하면 mmol이 나옵니다.</p>
+  <aside class="script">
+    <p>적정 결과로 미지 농도를 구하는 기본 문제입니다.</p>
+    <p data-at="1">산이 내놓은 H⁺는 2.0 mmol.</p>
+    <p data-at="2">중화점에서는 OH⁻도 같은 몰수가 들어갔습니다.</p>
+    <p data-at="3">빈칸 11번, 0.080 M. 부피가 산보다 많이 들었으니 NaOH가 더 묽다는 것과 맞는지 확인하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 중화점의 pH -->
+<section class="slide" id="s-ph7" data-title="중화점은 늘 pH 7?" data-part="② 중화 적정">
+  <p class="kicker">② 중화 적정 · 생각 바로잡기</p>
+  <h2>중화점에서는 언제나 pH 7일까?</h2>
+  <table class="calc">
+    <tr><th>섞은 산 + 염기</th><th>중화점의 액성 (25 ℃)</th></tr>
+    <tr><td>염산 + 수산화 나트륨</td><td>중성 (pH 7)</td></tr>
+    <tr data-step="1"><td>아세트산(식초) + 수산화 나트륨</td><td>약한 염기성 (pH &gt; 7)</td></tr>
+  </table>
+  <p class="big center" style="margin-top:36px" data-step="2">중화점은 H⁺와 OH⁻의 <b class="blank" data-n="12" data-step="2">몰수</b>가 같아진 점이지, pH가 꼭 7인 점은 아니다</p>
+  <p class="note" data-step="1">까닭은 생긴 염이 물과 반응하기 때문이며, 자세한 내용은 고급 화학에서 다룹니다.</p>
+  <aside class="script">
+    <p>‘중화 = 중성’이라고 생각하기 쉽습니다.</p>
+    <p data-at="1">아세트산 같은 약한 산을 NaOH로 적정하면 중화점에서 용액이 약한 염기성을 띱니다. 그래서 이때는 염기성 쪽에서 색이 바뀌는 페놀프탈레인을 씁니다.</p>
+    <p data-at="2">빈칸 12번, 몰수. 중화점의 정의는 pH가 아니라 몰수입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>부피가 아니라 ‘몰수’를 맞춘다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">산의 H⁺와 염기의 OH⁻가 1 : 1 몰수비로 반응해 물이 생기는 반응이 중화 반응이다.</li>
+    <li data-k="2" data-step="2">알짜 이온 반응식은 H⁺ + OH⁻ → H₂O이고, 반응하지 않는 이온은 구경꾼 이온이다.</li>
+    <li data-k="3" data-step="3">완전히 중화되려면 H⁺와 OH⁻의 몰수가 같아야 한다(nMV = n′M′V′).</li>
+    <li data-k="4" data-step="4">중화 적정은 표준 용액으로 농도를 모르는 산·염기의 농도를 구하는 실험이다.</li>
+    <li data-k="5" data-step="5">뷰렛으로 떨어뜨리며 지시약의 색 변화로 중화점을 찾는다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">중화 반응.</p>
+    <p data-at="2">알짜 이온 반응식과 구경꾼 이온.</p>
+    <p data-at="3">첫 추리의 답, 몰수.</p>
+    <p data-at="4">중화 적정.</p>
+    <p data-at="5">지시약과 중화점.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 0.20 M NaOH 10 mL를 완전히 중화하는 데 필요한 0.10 M HCl의 부피는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 5 mL</div>
+        <div class="opt wrong" data-step="1">㉡ 10 mL</div>
+        <div class="opt right" data-step="1">㉢ 20 mL</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 0.10 M H₂SO₄ 20 mL를 완전히 중화하는 데 필요한 0.20 M NaOH의 부피는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 10 mL</div>
+        <div class="opt right" data-step="2">㉡ 20 mL</div>
+        <div class="opt wrong" data-step="2">㉢ 40 mL</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. 0.20 × 10 = 0.10 × V, V = 20 mL. ㉡은 부피를 같게 맞춘 답입니다.</p>
+    <p data-at="2">2번은 ㉡. 2 × 0.10 × 20 = 1 × 0.20 × V, V = 20 mL. ㉠은 황산의 가수 2를 빠뜨린 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 식초 속 아세트산의 농도 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>시판 식초 속 아세트산(CH₃COOH, 1가 산)의 몰 농도를 0.10 M NaOH 표준 용액으로 찾는 적정 계획을 세워 봅시다. 쓸 기구, 지시약, 순서, 구한 부피로 농도를 계산하는 식을 적고 다른 모둠과 바꿔 검토합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅳ 단원 정리</h3><p>몰 농도, pH, 중화 반응을 하나로 묶어 단원 문제를 풉니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>식초는 진해서 그대로 적정하면 NaOH가 많이 듭니다. 피펫으로 덜어 부피 플라스크로 10배 묽힌 뒤 적정하고, 구한 농도에 10을 곱하는 계획이 나오면 지난 두 시간을 함께 쓴 것입니다. 지시약으로 페놀프탈레인을 고르는 까닭도 묻습니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 전기 음성도와 결합의 극성 (화학 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="수소 원자와 플루오린 원자 사이의 전자구름이 플루오린 쪽으로 치우치고 부분 전하가 표시된 모습">
+      <ellipse cx="860" cy="260" rx="330" ry="150" fill="#74b6ff" opacity=".18"/>
+      <ellipse cx="930" cy="260" rx="230" ry="125" fill="#74b6ff" opacity=".28"/>
+      <circle cx="600" cy="260" r="60" fill="#e9ecef"/><text x="600" y="276" font-size="48" font-weight="900" text-anchor="middle" fill="#161b28">H</text>
+      <circle cx="1000" cy="260" r="100" fill="#b2f2bb"/><text x="1000" y="282" font-size="64" font-weight="900" text-anchor="middle" fill="#161b28">F</text>
+      <g fill="#ffd43b"><circle cx="860" cy="240" r="13"/><circle cx="860" cy="280" r="13"/></g>
+      <text x="600" y="160" font-size="48" font-weight="900" text-anchor="middle" fill="#ff8787">δ+</text>
+      <text x="1000" y="130" font-size="48" font-weight="900" text-anchor="middle" fill="#74b6ff">δ−</text>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 원자 크기와 전자구름은 개념을 보이기 위한 그림입니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅱ 물질의 구조와 성질 · 02</p>
+    <h1>전기 음성도와 결합의 극성</h1>
+    <p class="sub" data-step="1">함께 쓰는 전자쌍, 정말 가운데에 있을까</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 공유 결합은 전자쌍을 함께 쓰는 결합이라고 했습니다. 오늘은 그 전자쌍이 어디에 있는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제 질문을 칠판 한쪽에 적어 두고, 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="전자쌍 줄다리기" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>두 원자가 전자쌍을 두고 줄다리기를 한다면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ H–H (수소 분자)</td><td class="v">전자쌍은 어디에?</td></tr>
+        <tr><td>㉡ H–F (플루오린화 수소)</td><td class="v">전자쌍은 어디에?</td></tr>
+        <tr><td>㉢ Cl–Cl (염소 분자)</td><td class="v">전자쌍은 어디에?</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>각 결합에서 공유 전자쌍이 ‘가운데’, ‘왼쪽 원자 쪽’, ‘오른쪽 원자 쪽’ 가운데 어디에 있을지 고르고 까닭을 써 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>각자 고르게 하고 손을 들어 확인만 합니다. 답은 주지 않습니다.</p>
+    <p>‘공유하니까 늘 가운데’라는 답이 나오면 칠판에 적어 둡니다. 오늘 이 생각을 고칩니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>전기 음성도</b><span>공유 전자쌍을 끌어당기는 상대적 세기</span></div>
+    <div class="card"><b>극성 공유 결합</b><span>전자쌍이 한쪽으로 치우친 공유 결합</span></div>
+    <div class="card"><b>부분 전하</b><span>δ+, δ−로 나타내는 일부의 전하</span></div>
+    <div class="card"><b>쌍극자 모멘트</b><span>결합의 극성 크기를 나타내는 양</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 정의 -->
+<section class="slide" id="s-def" data-title="전기 음성도란" data-part="① 전기 음성도">
+  <p class="kicker">① 전기 음성도란</p>
+  <h2>전자쌍을 끌어당기는 힘을 수로 비교한다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>뜻</h3>
+      <p data-step="1">공유 결합한 원자가 <b class="blank" data-n="1" data-step="1">공유 전자쌍</b>을 끌어당기는 상대적인 세기</p>
+      <p class="mt c-mute">원자가 ‘가진’ 전자의 양이 아니라, 결합 속 전자쌍을 ‘끌어당기는 세기’입니다.</p>
+    </div>
+    <div class="card yel" data-step="2">
+      <h3>기준</h3>
+      <p>폴링은 전기 음성도가 가장 큰 <b class="blank" data-n="2" data-step="2">플루오린</b>(F)을 4.0으로 정하고 다른 원소를 상대적으로 나타냈다.</p>
+      <p class="mt c-mute">상대적인 값이라 단위가 없다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>전기 음성도는 혼자 있는 원자의 성질이 아니라, 결합했을 때 전자쌍을 얼마나 세게 끌어당기는지 비교한 값입니다.</p>
+    <p data-at="1">빈칸 1번, 공유 전자쌍.</p>
+    <p data-at="2">빈칸 2번, 플루오린. 폴링 값으로 F가 4.0입니다. 비교한 값이라 단위가 없어요.</p>
+  </aside>
+</section>
+
+<!-- 5 주기율표 색 지도 -->
+<section class="slide" id="s-table" data-title="전기 음성도의 주기적 변화" data-part="① 전기 음성도">
+  <p class="kicker">① 주기율표에서 본 전기 음성도</p>
+  <h2>오른쪽 위로 갈수록 진해진다</h2>
+  <svg viewBox="0 0 1400 350" width="1400" height="350" aria-label="1~3주기 원소의 전기 음성도 색 지도: 같은 주기에서 오른쪽으로, 같은 족에서 위로 갈수록 값이 크다">
+    <g font-size="20" font-weight="800" fill="#5f6b80" text-anchor="middle"><text x="245" y="22">1족</text><text x="395" y="22">2족</text><text x="545" y="22">13족</text><text x="695" y="22">14족</text><text x="845" y="22">15족</text><text x="995" y="22">16족</text><text x="1145" y="22">17족</text></g>
+    <g font-size="20" font-weight="800" fill="#5f6b80" text-anchor="end"><text x="160" y="80">1주기</text><text x="160" y="180">2주기</text><text x="160" y="280">3주기</text></g>
+    <g fill="#1462d8">
+      <rect x="175" y="35" width="140" height="90" rx="12" fill-opacity=".46"/>
+      <rect x="175" y="135" width="140" height="90" rx="12" fill-opacity=".14"/><rect x="325" y="135" width="140" height="90" rx="12" fill-opacity=".29"/><rect x="475" y="135" width="140" height="90" rx="12" fill-opacity=".43"/><rect x="625" y="135" width="140" height="90" rx="12" fill-opacity=".57"/><rect x="775" y="135" width="140" height="90" rx="12" fill-opacity=".71"/><rect x="925" y="135" width="140" height="90" rx="12" fill-opacity=".86"/><rect x="1075" y="135" width="140" height="90" rx="12" fill-opacity="1"/>
+      <rect x="175" y="235" width="140" height="90" rx="12" fill-opacity=".11"/><rect x="325" y="235" width="140" height="90" rx="12" fill-opacity=".2"/><rect x="475" y="235" width="140" height="90" rx="12" fill-opacity=".29"/><rect x="625" y="235" width="140" height="90" rx="12" fill-opacity=".37"/><rect x="775" y="235" width="140" height="90" rx="12" fill-opacity=".46"/><rect x="925" y="235" width="140" height="90" rx="12" fill-opacity=".57"/><rect x="1075" y="235" width="140" height="90" rx="12" fill-opacity=".71"/>
+    </g>
+    <g font-weight="900" text-anchor="middle">
+      <g fill="#161b28"><text x="245" y="75" font-size="30">H</text><text x="245" y="110" font-size="26">2.1</text>
+        <text x="245" y="175" font-size="30">Li</text><text x="245" y="210" font-size="26">1.0</text><text x="395" y="175" font-size="30">Be</text><text x="395" y="210" font-size="26">1.5</text><text x="545" y="175" font-size="30">B</text><text x="545" y="210" font-size="26">2.0</text>
+        <text x="245" y="275" font-size="30">Na</text><text x="245" y="310" font-size="26">0.9</text><text x="395" y="275" font-size="30">Mg</text><text x="395" y="310" font-size="26">1.2</text><text x="545" y="275" font-size="30">Al</text><text x="545" y="310" font-size="26">1.5</text><text x="695" y="275" font-size="30">Si</text><text x="695" y="310" font-size="26">1.8</text><text x="845" y="275" font-size="30">P</text><text x="845" y="310" font-size="26">2.1</text></g>
+      <g fill="#fff"><text x="695" y="175" font-size="30">C</text><text x="695" y="210" font-size="26">2.5</text><text x="845" y="175" font-size="30">N</text><text x="845" y="210" font-size="26">3.0</text><text x="995" y="175" font-size="30">O</text><text x="995" y="210" font-size="26">3.5</text><text x="1145" y="175" font-size="30">F</text><text x="1145" y="210" font-size="26">4.0</text>
+        <text x="995" y="275" font-size="30">S</text><text x="995" y="310" font-size="26">2.5</text><text x="1145" y="275" font-size="30">Cl</text><text x="1145" y="310" font-size="26">3.0</text></g>
+    </g>
+    <defs><marker id="tb-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker></defs>
+    <g data-step="1"><line x1="1245" y1="160" x2="1340" y2="160" stroke="#d9302c" stroke-width="6" marker-end="url(#tb-arr)"/><text x="1290" y="140" font-size="22" font-weight="900" fill="#d9302c" text-anchor="middle">주기 →</text></g>
+    <g data-step="2"><line x1="1290" y1="200" x2="1290" y2="320" stroke="#d9302c" stroke-width="6" marker-end="url(#tb-arr)"/><text x="1310" y="280" font-size="22" font-weight="900" fill="#d9302c">족 ↓</text></g>
+    <text x="1395" y="345" font-size="17" fill="#8a94a6" text-anchor="end">폴링 값 · 18족은 값을 정하지 않아 뺐습니다</text>
+  </svg>
+  <p data-step="1">같은 주기에서는 오른쪽으로 갈수록 <b class="blank" data-n="3" data-step="1">커지고</b>, 같은 족에서는 아래로 갈수록 <b class="blank" data-n="4" data-step="2">작아진다</b>.</p>
+  <aside class="script">
+    <p>색이 진할수록 전기 음성도가 큽니다. F 4.0, O 3.5, N 3.0, Cl 3.0, C 2.5, H 2.1입니다.</p>
+    <p data-at="1">빈칸 3번, 커지고. 2주기에서 Li 1.0부터 F 4.0까지 커집니다.</p>
+    <p data-at="2">빈칸 4번, 작아진다. F 4.0보다 Cl 3.0이, Li 1.0보다 Na 0.9가 작아요. 그래서 오른쪽 위의 F가 가장 큽니다.</p>
+  </aside>
+</section>
+
+<!-- 6 까닭 -->
+<section class="slide soft" id="s-why" data-title="왜 그렇게 변할까" data-part="① 전기 음성도">
+  <p class="kicker">① 주기적 변화의 까닭</p>
+  <h2>핵이 전자쌍을 얼마나 가까이, 세게 잡느냐</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="같은 주기에서 Li, C, F 순으로 원자가 작아지고, 같은 족에서 F, Cl 순으로 원자가 커지는 크기 비교">
+    <g text-anchor="middle" font-weight="900" font-size="26">
+      <circle cx="170" cy="120" r="95" fill="#e7f5ff" stroke="#1462d8" stroke-width="3"/><text x="170" y="130" fill="#161b28">Li</text>
+      <circle cx="400" cy="120" r="62" fill="#d0ebff" stroke="#1462d8" stroke-width="3"/><text x="400" y="130" fill="#161b28">C</text>
+      <circle cx="580" cy="120" r="44" fill="#74b6ff" stroke="#1462d8" stroke-width="3"/><text x="580" y="130" fill="#161b28">F</text>
+      <text x="375" y="250" font-size="24" fill="#5f6b80">2주기: 오른쪽으로 갈수록 작아진다</text>
+      <circle cx="900" cy="120" r="44" fill="#74b6ff" stroke="#1462d8" stroke-width="3"/><text x="900" y="130" fill="#161b28">F</text>
+      <circle cx="1080" cy="120" r="72" fill="#d0ebff" stroke="#1462d8" stroke-width="3"/><text x="1080" y="130" fill="#161b28">Cl</text>
+      <text x="990" y="250" font-size="24" fill="#5f6b80">17족: 아래로 갈수록 커진다</text>
+    </g>
+    <line x1="760" y1="20" x2="760" y2="230" stroke="#ced4da" stroke-width="3" stroke-dasharray="8 8"/>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원의 크기는 상대 비교용이며 실제 비율이 아닙니다</text>
+  </svg>
+  <div class="cols">
+    <div class="card" data-step="1"><h3>같은 주기 →</h3><p>핵의 양전하가 커지고 <b class="blank" data-n="5" data-step="1">원자 반지름</b>이 작아져 전자쌍을 더 세게 끌어당긴다.</p></div>
+    <div class="card" data-step="2"><h3>같은 족 ↓</h3><p>전자 껍질 수가 늘어 원자 반지름이 커지고, 전자쌍을 끌어당기는 힘이 약해진다.</p></div>
+  </div>
+  <aside class="script">
+    <p>자석으로 쇠구슬을 당길 때 가까울수록, 자석이 셀수록 잘 끌려오죠. 핵과 전자쌍도 같습니다.</p>
+    <p data-at="1">빈칸 5번, 원자 반지름. 핵의 양전하는 커지는데 전자 껍질 수는 같아서 원자가 작아집니다.</p>
+    <p data-at="2">아래로 가면 껍질이 하나씩 늘어 핵과 전자쌍 사이가 멀어집니다.</p>
+  </aside>
+</section>
+
+<!-- 7 H2 vs HF -->
+<section class="slide" id="s-pol" data-title="극성과 무극성 공유 결합" data-part="② 결합의 극성">
+  <p class="kicker">② 공유 전자쌍은 어디에 있을까</p>
+  <h2>같은 원자끼리는 가운데, 다른 원자끼리는 한쪽으로</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="수소 분자는 전자구름이 두 원자 사이에 고르게 퍼져 있고, 플루오린화 수소는 전자구름이 플루오린 쪽으로 치우친 비교 그림">
+    <g>
+      <ellipse cx="350" cy="120" rx="210" ry="90" fill="#74b6ff" opacity=".35"/>
+      <circle cx="260" cy="120" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="260" y="131" font-size="30" font-weight="900" text-anchor="middle">H</text>
+      <circle cx="440" cy="120" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="440" y="131" font-size="30" font-weight="900" text-anchor="middle">H</text>
+      <g fill="#e8590c"><circle cx="350" cy="105" r="10"/><circle cx="350" cy="135" r="10"/></g>
+      <text x="350" y="248" font-size="26" font-weight="900" text-anchor="middle">H₂ · 차이 0</text>
+    </g>
+    <g data-step="2">
+      <ellipse cx="1000" cy="120" rx="250" ry="95" fill="#74b6ff" opacity=".18"/>
+      <ellipse cx="1080" cy="120" rx="170" ry="88" fill="#74b6ff" opacity=".35"/>
+      <circle cx="830" cy="120" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="830" y="131" font-size="30" font-weight="900" text-anchor="middle">H</text>
+      <circle cx="1130" cy="120" r="70" fill="#b2f2bb" stroke="#2f9e44" stroke-width="3"/><text x="1130" y="133" font-size="36" font-weight="900" text-anchor="middle">F</text>
+      <g fill="#e8590c"><circle cx="1030" cy="105" r="10"/><circle cx="1030" cy="135" r="10"/></g>
+      <text x="1000" y="248" font-size="26" font-weight="900" text-anchor="middle">HF · 차이 4.0 − 2.1 = 1.9</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 전자구름은 개념을 보이기 위한 그림 · 주황 = 공유 전자쌍</text>
+  </svg>
+  <p data-step="1">전기 음성도가 같은 원자 사이: 전자쌍이 가운데 → <b class="blank" data-n="6" data-step="1">무극성 공유 결합</b> (H₂, Cl₂, O₂)</p>
+  <p data-step="2">전기 음성도가 다른 원자 사이: 전자쌍이 한쪽으로 치우침 → <b class="blank" data-n="7" data-step="2">극성 공유 결합</b> (HF, HCl, H₂O의 O–H)</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. H–H는 똑같은 원자끼리라 줄다리기가 비깁니다.</p>
+    <p data-at="1">빈칸 6번, 무극성 공유 결합. ㉢ Cl–Cl도 같은 원자라 가운데입니다.</p>
+    <p data-at="2">빈칸 7번, 극성 공유 결합. ㉡ H–F는 전기 음성도가 큰 F 쪽으로 전자쌍이 끌려갑니다.</p>
+  </aside>
+</section>
+
+<!-- 8 부분 전하 -->
+<section class="slide soft" id="s-delta" data-title="부분 전하" data-part="② 결합의 극성">
+  <p class="kicker">② 부분 전하 표시하기</p>
+  <h2>전자쌍이 쏠린 쪽은 조금 (−), 반대쪽은 조금 (+)</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="HF와 HCl에서 수소 쪽에 델타 플러스, 할로젠 쪽에 델타 마이너스를 표시한 그림">
+    <g text-anchor="middle" font-weight="900">
+      <circle cx="260" cy="140" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="260" y="151" font-size="30">H</text>
+      <line x1="305" y1="140" x2="435" y2="140" stroke="#495057" stroke-width="6"/>
+      <circle cx="500" cy="140" r="65" fill="#b2f2bb" stroke="#2f9e44" stroke-width="3"/><text x="500" y="153" font-size="36">F</text>
+      <text x="260" y="60" font-size="38" fill="#d9302c" data-step="2">δ+</text><text x="500" y="50" font-size="38" fill="#1462d8" data-step="1">δ−</text>
+      <circle cx="860" cy="140" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="860" y="151" font-size="30">H</text>
+      <line x1="905" y1="140" x2="1025" y2="140" stroke="#495057" stroke-width="6"/>
+      <circle cx="1100" cy="140" r="75" fill="#d3f9d8" stroke="#2f9e44" stroke-width="3"/><text x="1100" y="153" font-size="36">Cl</text>
+      <text x="860" y="60" font-size="38" fill="#d9302c" data-step="2">δ+</text><text x="1100" y="40" font-size="38" fill="#1462d8" data-step="1">δ−</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="1">전기 음성도가 큰 원자는 부분적인 음전하 <b class="blank" data-n="8" data-step="1">δ−</b>, 작은 원자는 부분적인 양전하 <b class="blank" data-n="9" data-step="2">δ+</b>를 띤다.</p>
+  <p class="c-mute" data-step="2">δ(델타)는 ‘일부’라는 뜻 → 이온처럼 전자를 완전히 주고받은 것이 아니다.</p>
+  <aside class="script">
+    <p>전자쌍이 F 쪽으로 치우치면 F 쪽은 전자가 조금 더 많아집니다.</p>
+    <p data-at="1">빈칸 8번, 델타 마이너스.</p>
+    <p data-at="2">빈칸 9번, 델타 플러스. 1, −1 같은 정수 전하가 아니라 일부의 전하라 델타를 붙입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 쌍극자 모멘트 -->
+<section class="slide" id="s-dip" data-title="쌍극자 모멘트" data-part="③ 극성의 크기">
+  <p class="kicker">③ 극성의 크기를 나타내는 양</p>
+  <h2>전하의 크기 × 떨어진 거리</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="H와 Cl 사이에 거리 r이 표시되고, 십자 꼬리가 H 쪽에 있고 화살표 머리가 Cl 쪽을 향하는 쌍극자 모멘트 화살표">
+    <defs><marker id="dp-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker></defs>
+    <g text-anchor="middle" font-weight="900">
+      <circle cx="480" cy="150" r="45" fill="#e9ecef" stroke="#868e96" stroke-width="3"/><text x="480" y="161" font-size="30">H</text>
+      <line x1="525" y1="150" x2="825" y2="150" stroke="#495057" stroke-width="6"/>
+      <circle cx="900" cy="150" r="75" fill="#d3f9d8" stroke="#2f9e44" stroke-width="3"/><text x="900" y="163" font-size="36">Cl</text>
+      <text x="480" y="85" font-size="34" fill="#d9302c">δ+</text><text x="1010" y="110" font-size="34" fill="#1462d8">δ−</text>
+      <g data-step="1"><line x1="480" y1="258" x2="900" y2="258" stroke="#5f6b80" stroke-width="3"/><line x1="480" y1="246" x2="480" y2="270" stroke="#5f6b80" stroke-width="3"/><line x1="900" y1="246" x2="900" y2="270" stroke="#5f6b80" stroke-width="3"/>
+        <rect x="660" y="242" width="60" height="32" fill="#fff"/><text x="690" y="268" font-size="28" fill="#5f6b80">r</text></g>
+      <g data-step="2"><line x1="500" y1="35" x2="860" y2="35" stroke="#d9302c" stroke-width="6" marker-end="url(#dp-arr)"/><line x1="530" y1="18" x2="530" y2="52" stroke="#d9302c" stroke-width="6"/></g>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="1">결합의 극성 크기 → <b class="blank" data-n="10" data-step="1">쌍극자 모멘트</b> <span class="c-mute">μ = q × r (q: 부분 전하의 크기, r: 두 전하 사이 거리)</span></p>
+  <p data-step="2">화살표(꼬리 +)는 δ+에서 시작해 <b class="blank" data-n="11" data-step="2">전기 음성도가 큰</b> 원자 쪽을 향하게 그린다.</p>
+  <aside class="script">
+    <p>극성이 ‘있다, 없다’를 넘어 얼마나 큰지를 비교하려면 수가 필요합니다.</p>
+    <p data-at="1">빈칸 10번, 쌍극자 모멘트. 부분 전하가 클수록, 거리가 멀수록 커집니다. 무극성 결합은 0입니다.</p>
+    <p data-at="2">빈칸 11번, 전기 음성도가 큰. 꼬리의 십자는 + 쪽이라는 표시예요. 화살표 머리는 전자쌍이 쏠린 쪽입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 HX 비교 -->
+<section class="slide" id="s-hx" data-title="극성 비교 HF~HI" data-part="③ 극성의 크기">
+  <p class="kicker">③ 전기 음성도 차이로 극성 비교</p>
+  <h2>차이가 클수록 전자쌍이 더 많이 치우친다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="HF 1.9, HCl 0.9, HBr 0.7, HI 0.4의 전기 음성도 차이 막대그래프">
+    <g font-size="28" font-weight="900" text-anchor="end" fill="#161b28"><text x="230" y="52">H–F</text><text x="230" y="122">H–Cl</text><text x="230" y="192">H–Br</text><text x="230" y="262">H–I</text></g>
+    <g fill="#5f6b80" font-size="22" font-weight="800"><text x="250" y="20">전기 음성도 차이 (H 2.1 기준)</text></g>
+    <g fill="#1462d8">
+      <rect x="250" y="25" width="760" height="40" rx="8"/>
+      <rect x="250" y="95" width="360" height="40" rx="8" fill-opacity=".75"/>
+      <rect x="250" y="165" width="280" height="40" rx="8" fill-opacity=".6"/>
+      <rect x="250" y="235" width="160" height="40" rx="8" fill-opacity=".45"/>
+    </g>
+    <g font-size="26" font-weight="900" fill="#161b28"><text x="1025" y="54">4.0 − 2.1 = 1.9</text><text x="625" y="124">3.0 − 2.1 = 0.9</text><text x="545" y="194">2.8 − 2.1 = 0.7</text><text x="425" y="264">2.5 − 2.1 = 0.4</text></g>
+    <text x="1395" y="275" font-size="17" fill="#8a94a6" text-anchor="end">폴링 값: Br 2.8, I 2.5</text>
+  </svg>
+  <p data-step="1">결합한 두 원소의 전기 음성도 차이가 클수록 결합의 극성이 <b class="blank" data-n="12" data-step="1">크다</b> → HF &gt; HCl &gt; HBr &gt; HI</p>
+  <aside class="script">
+    <p>같은 17족이라 아래로 갈수록 전기 음성도가 작아지고, H와의 차이도 줄어듭니다.</p>
+    <p data-at="1">빈칸 12번, 크다. 실제로 쌍극자 모멘트도 HF가 가장 크고 HI가 가장 작습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 결합의 연속성 -->
+<section class="slide soft" id="s-range" data-title="무극성에서 이온 결합까지" data-part="③ 극성의 크기">
+  <p class="kicker">③ 차이가 아주 크면</p>
+  <h2>무극성 → 극성 → 이온 결합으로 이어진다</h2>
+  <svg viewBox="0 0 1400 210" width="1400" height="210" aria-label="전기 음성도 차이 0인 H2, 0.9인 HCl, 1.9인 HF, 3.1인 NaF를 한 줄 위에 나타낸 그림">
+    <defs><linearGradient id="rg-g" x1="0" x2="1"><stop offset="0" stop-color="#e7f5ff"/><stop offset="1" stop-color="#1462d8"/></linearGradient></defs>
+    <rect x="100" y="90" width="1200" height="36" rx="18" fill="url(#rg-g)"/>
+    <g font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">
+      <line x1="120" y1="70" x2="120" y2="146" stroke="#161b28" stroke-width="4"/><text x="120" y="55">H₂</text><text x="120" y="180">0</text>
+      <line x1="468" y1="70" x2="468" y2="146" stroke="#161b28" stroke-width="4"/><text x="468" y="55">HCl</text><text x="468" y="180">0.9</text>
+      <line x1="855" y1="70" x2="855" y2="146" stroke="#161b28" stroke-width="4"/><text x="855" y="55">HF</text><text x="855" y="180">1.9</text>
+      <line x1="1320" y1="70" x2="1320" y2="146" stroke="#161b28" stroke-width="4"/><text x="1310" y="55">NaF</text><text x="1310" y="180">3.1</text>
+    </g>
+    <text x="700" y="205" font-size="20" fill="#5f6b80" text-anchor="middle">전기 음성도 차이 →</text>
+  </svg>
+  <p data-step="1">차이가 매우 크면 전자쌍이 거의 한쪽 원자로 넘어가 이온이 된다 → <b class="blank" data-n="13" data-step="1">이온 결합</b> (NaF: 4.0 − 0.9 = 3.1)</p>
+  <p class="c-mute" data-step="2">극성 공유 결합과 이온 결합 사이는 칼로 자르듯 나뉘지 않고 연속적으로 이어진다.</p>
+  <aside class="script">
+    <p>지난 시간의 이온 결합과 오늘의 공유 결합을 한 줄 위에 놓아 봅니다.</p>
+    <p data-at="1">빈칸 13번, 이온 결합. 금속과 비금속처럼 차이가 아주 크면 전자쌍을 나눠 쓴다기보다 넘겨준 것에 가깝습니다.</p>
+    <p data-at="2">경계값을 외우게 하지 않습니다. ‘차이가 클수록 이온성에 가깝다’까지만 잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 전기 음성도의 뜻" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>전기 음성도를 바르게 설명한 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 원자가 가지고 있는 전자의 수</div>
+      <div class="opt right" data-step="1">㉡ 공유 결합에서 원자가 공유 전자쌍을 끌어당기는 상대적인 세기</div>
+      <div class="opt wrong" data-step="1">㉢ 원자에서 전자 1개를 떼어 내는 데 필요한 에너지</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉠은 흔한 오해이고, ㉢은 이온화 에너지라는 다른 양입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">전기 음성도는 공유 전자쌍을 끌어당기는 상대적 세기로, F가 4.0으로 가장 크다.</li>
+    <li data-k="2" data-step="1">같은 주기에서는 오른쪽으로 갈수록, 같은 족에서는 위로 갈수록 크다.</li>
+    <li data-k="3" data-step="2">같은 원자 사이는 무극성 공유 결합, 다른 원자 사이는 극성 공유 결합(δ+, δ−)이다.</li>
+    <li data-k="4" data-step="3">전기 음성도 차이가 클수록 결합의 극성(쌍극자 모멘트)이 크다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리 답: ㉠ 가운데, ㉡ F 쪽, ㉢ 가운데.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 극성이 가장 큰 결합은? (C 2.5, O 3.5, F 4.0, H 2.1)</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">C–H</div>
+        <div class="opt wrong" data-step="1">O–H</div>
+        <div class="opt right" data-step="1">F–H</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. HCl에서 δ−를 띠는 원자는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">H</div>
+        <div class="opt right" data-step="2">Cl</div>
+        <div class="opt wrong" data-step="2">둘 다 띠지 않는다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 차이가 C–H 0.4, O–H 1.4, F–H 1.9라 F–H.</p>
+    <p data-at="2">2번: 전기 음성도가 큰 Cl(3.0)이 δ−입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 (10분)</h3><p>N–H, C–O, O–H 결합의 전기 음성도 차이를 구해 극성이 큰 순서로 늘어놓고, 각 결합에 δ+, δ−와 쌍극자 모멘트 화살표를 그려 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 루이스 전자점식과 분자의 구조</h3><p>이산화 탄소(CO₂)의 C=O 결합은 극성인데, 분자 전체도 극성일까요? 답하려면 분자의 모양을 알아야 합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>답: N–H 0.9, C–O 1.0, O–H 1.4 → O–H &gt; C–O &gt; N–H. 화살표 머리는 N, O, O 쪽입니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

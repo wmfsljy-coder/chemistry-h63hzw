@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 전기 음성도와 결합의 극성 (화학 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-02.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 · Ⅱ 물질의 구조와 성질 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 전기 음성도와 결합의 극성</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 전기 음성도</h2>
+  <ul>
+    <li>공유 결합한 원자가 <b class="blank" data-n="1">공유 전자쌍</b>을 끌어당기는 상대적인 세기(단위 없음)</li>
+    <li>폴링은 가장 큰 <b class="blank" data-n="2">플루오린</b>(F)을 4.0으로 정했다.</li>
+  </ul>
+  <table>
+    <tr><th>원소</th><th>F</th><th>O</th><th>N</th><th>Cl</th><th>C</th><th>H</th><th>Na</th></tr>
+    <tr><td>전기 음성도</td><td>4.0</td><td>3.5</td><td>3.0</td><td>3.0</td><td>2.5</td><td>2.1</td><td>0.9</td></tr>
+  </table>
+  <ul>
+    <li>같은 주기에서는 오른쪽으로 갈수록 <b class="blank" data-n="3">커지고</b>, 같은 족에서는 아래로 갈수록 <b class="blank" data-n="4">작아진다</b>.</li>
+    <li>까닭: 같은 주기에서 오른쪽으로 갈수록 핵의 양전하가 커지고 <b class="blank" data-n="5">원자 반지름</b>이 작아져 전자쌍을 세게 끌어당긴다.</li>
+  </ul>
+
+  <h2>② 결합의 극성</h2>
+  <ul>
+    <li>전기 음성도가 같은 원자 사이(H₂, Cl₂): 전자쌍이 가운데 → <b class="blank" data-n="6">무극성 공유 결합</b></li>
+    <li>전기 음성도가 다른 원자 사이(HF, HCl): 전자쌍이 한쪽으로 치우침 → <b class="blank" data-n="7">극성 공유 결합</b></li>
+    <li>전기 음성도가 큰 원자는 <b class="blank" data-n="8">δ−</b>, 작은 원자는 <b class="blank" data-n="9">δ+</b>의 부분 전하를 띤다.</li>
+  </ul>
+
+  <h2>③ 극성의 크기</h2>
+  <ul>
+    <li>결합의 극성 크기 → <b class="blank" data-n="10">쌍극자 모멘트</b>: <span class="formula">μ = q × r</span> (q 부분 전하의 크기, r 두 전하 사이 거리)</li>
+    <li>화살표는 δ+(꼬리 +)에서 <b class="blank" data-n="11">전기 음성도가 큰</b> 원자 쪽으로 그린다.</li>
+    <li>전기 음성도 차이가 클수록 결합의 극성이 <b class="blank" data-n="12">크다</b>: HF(1.9) &gt; HCl(0.9) &gt; HBr(0.7) &gt; HI(0.4)</li>
+    <li>차이가 매우 크면 전자쌍이 거의 넘어가 <b class="blank" data-n="13">이온 결합</b>이 된다(NaF 3.1).</li>
+  </ul>
+
+  <h2>④ 스스로 확인</h2>
+  <div class="q"><p>1. H–Cl 결합에 δ+, δ−와 쌍극자 모멘트 화살표를 그리고, 그렇게 그린 까닭을 쓰시오. <span class="ans">→ H에 δ+, Cl에 δ−. 화살표는 H(꼬리 +)에서 Cl 쪽으로. Cl(3.0)의 전기 음성도가 H(2.1)보다 커서 공유 전자쌍이 Cl 쪽으로 치우치기 때문이다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-02.html · 화학 Ⅱ 02 전기 음성도와 결합의 극성</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 루이스 전자점식과 분자의 구조 (화학 Ⅱ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="한 점에 묶인 풍선 네 개가 서로 밀어내며 사방으로 퍼진 모습">
+      <ellipse cx="1000" cy="130" rx="110" ry="68" transform="rotate(-90 1000 130)" fill="#ffa8a8" stroke="#ff6b6b" stroke-width="3" /><ellipse cx="1104" cy="310" rx="110" ry="68" transform="rotate(30 1104 310)" fill="#ffa8a8" stroke="#ff6b6b" stroke-width="3" /><ellipse cx="896" cy="310" rx="110" ry="68" transform="rotate(150 896 310)" fill="#ffa8a8" stroke="#ff6b6b" stroke-width="3" /><circle cx="1000" cy="250" r="10" fill="#495057"/><ellipse cx="1000" cy="330" rx="60" ry="100" fill="#a5d8ff" stroke="#4dabf7" stroke-width="3" opacity=".9"/><circle cx="1000" cy="250" r="14" fill="#f1f3f5"/><path d="M1000 264 C990 330 1010 400 995 500" stroke="#ced4da" stroke-width="3" fill="none"/>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 풍선은 전자쌍을 빗댄 그림입니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅱ 물질의 구조와 성질 · 03</p>
+    <h1>루이스 전자점식과 분자의 구조</h1>
+    <p class="sub" data-step="1">물 분자는 왜 꺾여 있을까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 분자 속 전자를 점으로 나타내고, 전자쌍끼리의 반발로 분자 모양을 추론합니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제 질문을 칠판에 적어 두고 끝에 다시 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="물 분자의 모양은" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>물(H₂O) 분자는 어떤 모양일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ 일직선 H–O–H</td><td class="v">?</td></tr>
+        <tr><td>㉡ 꺾인 모양</td><td class="v">?</td></tr>
+        <tr><td>㉢ 정해진 모양이 없다</td><td class="v">?</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>하나를 고르고, 그 모양이 되려면 산소 둘레의 전자들이 어떻게 놓여 있어야 할지 한 문장으로 써 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>각자 고르게 하고 손을 들어 확인만 합니다.</p>
+    <p>‘H₂O는 직선형’, ‘비공유 전자쌍은 모양과 상관없다’는 생각이 나오면 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>루이스 전자점식</b><span>원자가 전자를 점으로 나타낸 식</span></div>
+    <div class="card"><b>비공유 전자쌍</b><span>결합에 참여하지 않는 전자쌍</span></div>
+    <div class="card"><b>전자쌍 반발 이론</b><span>전자쌍은 서로 멀리 떨어지려 한다</span></div>
+    <div class="card"><b>결합각</b><span>중심 원자와 두 원자를 이은 각</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 원자의 루이스 전자점식 -->
+<section class="slide" id="s-dot" data-title="원자의 루이스 전자점식" data-part="① 루이스 전자점식">
+  <p class="kicker">① 루이스 전자점식 · 원자</p>
+  <h2>원소 기호 둘레에 전자를 점으로 찍는다</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="H 점 1개, C 점 4개, N 점 5개, O 점 6개, F 점 7개로 나타낸 루이스 전자점식">
+    <text x="200" y="160" font-size="56" font-weight="900" text-anchor="middle" fill="#161b28">H</text><g fill="#1462d8"><circle cx="246" cy="140" r="7"/></g><text x="450" y="160" font-size="56" font-weight="900" text-anchor="middle" fill="#161b28">C</text><g fill="#1462d8"><circle cx="450" cy="94" r="7"/><circle cx="496" cy="140" r="7"/><circle cx="450" cy="186" r="7"/><circle cx="404" cy="140" r="7"/></g><text x="700" y="160" font-size="56" font-weight="900" text-anchor="middle" fill="#161b28">N</text><g fill="#1462d8"><circle cx="688" cy="94" r="7"/><circle cx="712" cy="94" r="7"/><circle cx="746" cy="140" r="7"/><circle cx="700" cy="186" r="7"/><circle cx="654" cy="140" r="7"/></g><text x="950" y="160" font-size="56" font-weight="900" text-anchor="middle" fill="#161b28">O</text><g fill="#1462d8"><circle cx="938" cy="94" r="7"/><circle cx="962" cy="94" r="7"/><circle cx="996" cy="128" r="7"/><circle cx="996" cy="152" r="7"/><circle cx="950" cy="186" r="7"/><circle cx="904" cy="140" r="7"/></g><text x="1200" y="160" font-size="56" font-weight="900" text-anchor="middle" fill="#161b28">F</text><g fill="#1462d8"><circle cx="1188" cy="94" r="7"/><circle cx="1212" cy="94" r="7"/><circle cx="1246" cy="128" r="7"/><circle cx="1246" cy="152" r="7"/><circle cx="1188" cy="186" r="7"/><circle cx="1212" cy="186" r="7"/><circle cx="1154" cy="140" r="7"/></g><text x="200" y="250" font-size="24" font-weight="800" text-anchor="middle" fill="#5f6b80">원자가 전자 1</text><text x="450" y="250" font-size="24" font-weight="800" text-anchor="middle" fill="#5f6b80">원자가 전자 4</text><text x="700" y="250" font-size="24" font-weight="800" text-anchor="middle" fill="#5f6b80">원자가 전자 5</text><text x="950" y="250" font-size="24" font-weight="800" text-anchor="middle" fill="#5f6b80">원자가 전자 6</text><text x="1200" y="250" font-size="24" font-weight="800" text-anchor="middle" fill="#5f6b80">원자가 전자 7</text>
+  </svg>
+  <p data-step="1">원소 기호 둘레에 <b class="blank" data-n="1" data-step="1">원자가 전자</b>를 점으로 나타낸 식 → 루이스 전자점식</p>
+  <p class="c-mute" data-step="2">네 방향에 하나씩 찍고, 다섯 번째부터 짝을 지어 찍는다.</p>
+  <aside class="script">
+    <p>원자가 전자는 가장 바깥 전자 껍질에서 결합에 관여하는 전자입니다. 2주기 원소는 족 번호의 끝자리와 같아요.</p>
+    <p data-at="1">빈칸 1번, 원자가 전자.</p>
+    <p data-at="2">홀로 있는 점이 결합에 쓰일 수 있는 전자입니다. C는 4개, N은 3개, O는 2개, F는 1개예요.</p>
+  </aside>
+</section>
+
+<!-- 5 물 분자 -->
+<section class="slide soft" id="s-h2o" data-title="물 분자의 전자점식" data-part="① 루이스 전자점식">
+  <p class="kicker">① 루이스 전자점식 · 분자</p>
+  <h2>물 분자: 두 종류의 전자쌍</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="물 분자의 루이스 전자점식: O와 H 사이 공유 전자쌍 2개, O 위아래 비공유 전자쌍 2개">
+    <text x="560" y="173" font-size="64" font-weight="900" text-anchor="middle">H</text><text x="700" y="173" font-size="64" font-weight="900" text-anchor="middle">O</text><text x="840" y="173" font-size="64" font-weight="900" text-anchor="middle">H</text><g fill="#e8590c" data-step="1"><circle cx="628" cy="138" r="8"/><circle cx="628" cy="162" r="8"/><circle cx="772" cy="138" r="8"/><circle cx="772" cy="162" r="8"/></g><g fill="#1462d8" data-step="2"><circle cx="686" cy="96" r="8"/><circle cx="714" cy="96" r="8"/><circle cx="686" cy="204" r="8"/><circle cx="714" cy="204" r="8"/></g><g font-size="24" font-weight="900" data-step="1"><text x="330" y="70" fill="#e8590c">주황 = 공유 전자쌍 2개</text></g><g font-size="24" font-weight="900" data-step="2"><text x="760" y="70" fill="#1462d8">파랑 = 비공유 전자쌍 2개</text></g><text x="700" y="270" font-size="26" font-weight="900" text-anchor="middle" fill="#5f6b80" data-step="3">O 둘레 전자 8개 · 각 H 둘레 전자 2개</text>
+  </svg>
+  <p data-step="1">두 원자가 함께 쓰는 <b class="blank" data-n="2" data-step="1">공유 전자쌍</b>, 결합에 참여하지 않는 <b class="blank" data-n="3" data-step="2">비공유 전자쌍</b></p>
+  <aside class="script">
+    <p>O의 홀전자 2개와 H 두 개의 전자가 짝을 이룹니다.</p>
+    <p data-at="1">빈칸 2번, 공유 전자쌍. 물에는 2개입니다.</p>
+    <p data-at="2">빈칸 3번, 비공유 전자쌍. 산소에 2개 남아 있어요. 고립 전자쌍이라고도 부릅니다.</p>
+    <p data-at="3">세어 보면 O는 8개로 옥텟, H는 2개로 헬륨과 같은 배치입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 다중 결합 -->
+<section class="slide" id="s-multi" data-title="다중 결합" data-part="① 루이스 전자점식">
+  <p class="kicker">① 루이스 전자점식 · 다중 결합</p>
+  <h2>전자쌍을 둘, 셋 함께 쓰기도 한다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="산소 분자는 공유 전자쌍 2개로 2중 결합, 질소 분자는 공유 전자쌍 3개로 3중 결합">
+    <text x="330" y="160" font-size="60" font-weight="900" text-anchor="middle">O</text><text x="530" y="160" font-size="60" font-weight="900" text-anchor="middle">O</text><g fill="#e8590c"><circle cx="420" cy="128" r="7"/><circle cx="420" cy="152" r="7"/><circle cx="440" cy="128" r="7"/><circle cx="440" cy="152" r="7"/></g><g fill="#1462d8"><circle cx="318" cy="92" r="7"/><circle cx="342" cy="92" r="7"/><circle cx="318" cy="188" r="7"/><circle cx="342" cy="188" r="7"/><circle cx="518" cy="92" r="7"/><circle cx="542" cy="92" r="7"/><circle cx="518" cy="188" r="7"/><circle cx="542" cy="188" r="7"/></g><text x="430" y="260" font-size="34" font-weight="900" text-anchor="middle" fill="#161b28">O=O</text><g data-step="2"><text x="930" y="160" font-size="60" font-weight="900" text-anchor="middle">N</text><text x="1130" y="160" font-size="60" font-weight="900" text-anchor="middle">N</text><g fill="#e8590c"><circle cx="1020" cy="118" r="7"/><circle cx="1020" cy="140" r="7"/><circle cx="1020" cy="162" r="7"/><circle cx="1040" cy="118" r="7"/><circle cx="1040" cy="140" r="7"/><circle cx="1040" cy="162" r="7"/></g><g fill="#1462d8"><circle cx="880" cy="128" r="7"/><circle cx="880" cy="152" r="7"/><circle cx="1180" cy="128" r="7"/><circle cx="1180" cy="152" r="7"/></g><text x="1030" y="260" font-size="34" font-weight="900" text-anchor="middle" fill="#161b28">N≡N</text></g>
+  </svg>
+  <p data-step="1">공유 전자쌍 2개 → <b class="blank" data-n="4" data-step="1">2중 결합</b> (O₂), 공유 전자쌍 3개 → 3중 결합 (N₂)</p>
+  <p class="c-mute" data-step="2">공유 전자쌍 1개를 결합선 1개로 그리면 O=O, N≡N처럼 나타낼 수 있다.</p>
+  <aside class="script">
+    <p>O는 홀전자가 2개라서 두 쌍을 함께 써야 둘 다 8개를 채웁니다.</p>
+    <p data-at="1">빈칸 4번, 2중 결합.</p>
+    <p data-at="2">N은 홀전자가 3개라 세 쌍을 함께 씁니다. 3중 결합이에요. 결합선 하나가 공유 전자쌍 하나입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 풍선 -->
+<section class="slide soft" id="s-vsepr" data-title="전자쌍 반발 이론" data-part="② 전자쌍 반발 이론">
+  <p class="kicker">② 풍선 묶음으로 본 전자쌍</p>
+  <h2>전자쌍은 서로 밀어내며 멀리 떨어진다</h2>
+  <svg viewBox="0 0 1400 340" width="1400" height="340" aria-label="풍선 2개는 일직선, 3개는 평면에서 120도, 4개는 입체로 퍼진 모습">
+    <g transform="translate(0 30)"><ellipse cx="308" cy="150" rx="66" ry="40" transform="rotate(0 308 150)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><ellipse cx="152" cy="150" rx="66" ry="40" transform="rotate(180 152 150)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><circle cx="230" cy="150" r="10" fill="#495057"/><ellipse cx="700" cy="72" rx="66" ry="40" transform="rotate(-90 700 72)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><ellipse cx="768" cy="189" rx="66" ry="40" transform="rotate(30 768 189)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><ellipse cx="632" cy="189" rx="66" ry="40" transform="rotate(150 632 189)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><circle cx="700" cy="150" r="10" fill="#495057"/><ellipse cx="1170" cy="72" rx="62" ry="38" transform="rotate(-90 1170 72)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><ellipse cx="1243" cy="177" rx="62" ry="38" transform="rotate(20 1243 177)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><ellipse cx="1097" cy="177" rx="62" ry="38" transform="rotate(160 1097 177)" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" /><circle cx="1170" cy="150" r="10" fill="#495057"/><ellipse cx="1170" cy="215" rx="34" ry="58" fill="#ffd8a8" stroke="#e8590c" stroke-width="3" opacity=".75"/><circle cx="1170" cy="150" r="10" fill="#495057"/><text x="230" y="300" font-size="24" font-weight="900" text-anchor="middle" fill="#5f6b80">풍선 2개</text><text x="700" y="300" font-size="24" font-weight="900" text-anchor="middle" fill="#5f6b80">풍선 3개</text><text x="1170" y="300" font-size="24" font-weight="900" text-anchor="middle" fill="#5f6b80">풍선 4개</text></g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 풍선 4개는 입체로 퍼진 것을 평면에 그렸습니다</text>
+  </svg>
+  <p data-step="1">중심 원자 둘레의 전자쌍들은 서로 반발해 <b class="blank" data-n="5" data-step="1">가능한 한 멀리</b> 떨어지게 배치된다 → 전자쌍 반발 이론</p>
+  <aside class="script">
+    <p>풍선 여러 개를 한 점에 묶으면 저절로 서로 멀어집니다. 전자쌍도 음전하끼리라 서로 밀어냅니다.</p>
+    <p data-at="1">빈칸 5번, 가능한 한 멀리. 이것만 알면 분자 모양을 추론할 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 세 가지 배치 -->
+<section class="slide" id="s-shapes" data-title="전자쌍 수와 배치" data-part="② 전자쌍 반발 이론">
+  <p class="kicker">② 전자쌍 수에 따른 배치</p>
+  <h2>전자쌍 2개 · 3개 · 4개</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="전자쌍 2개 직선형 180도, 3개 평면 삼각형 120도, 4개 사면체형 109.5도 모형">
+    <line x1="110" y1="150" x2="350" y2="150" stroke="#495057" stroke-width="7"/><circle cx="230" cy="150" r="26" fill="#495057" stroke="#495057" stroke-width="3"/><circle cx="110" cy="150" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="350" cy="150" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="230" y="215" font-size="26" font-weight="900" text-anchor="middle" fill="#d9302c">180°</text><line x1="700" y1="150" x2="700" y2="40" stroke="#495057" stroke-width="7"/><line x1="700" y1="150" x2="605" y2="205" stroke="#495057" stroke-width="7"/><line x1="700" y1="150" x2="795" y2="205" stroke="#495057" stroke-width="7"/><circle cx="700" cy="150" r="26" fill="#495057" stroke="#495057" stroke-width="3"/><circle cx="700" cy="40" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="605" cy="205" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="795" cy="205" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="760" y="110" font-size="26" font-weight="900" fill="#d9302c">120°</text><line x1="1170" y1="160" x2="1270" y2="185" stroke="#495057" stroke-width="6" stroke-dasharray="8 7"/><line x1="1170" y1="160" x2="1170" y2="45" stroke="#495057" stroke-width="7"/><line x1="1170" y1="160" x2="1075" y2="205" stroke="#495057" stroke-width="7"/><polygon points="1170,160 1205,245 1225,235" fill="#495057"/><circle cx="1270" cy="185" r="18" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="1170" cy="160" r="26" fill="#495057" stroke="#495057" stroke-width="3"/><circle cx="1170" cy="45" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="1075" cy="205" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="1215" cy="240" r="22" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="1185" y="100" font-size="26" font-weight="900" fill="#d9302c">109.5°</text><g font-size="26" font-weight="900" text-anchor="middle" fill="#161b28"><text x="230" y="295" data-step="1">2개 · 직선형</text><text x="700" y="295" data-step="2">3개 · 평면 삼각형</text><text x="1170" y="295" data-step="3">4개 · 사면체형</text></g>
+    <text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 쐐기는 앞으로, 점선은 뒤로 나온 결합</text>
+  </svg>
+  <p data-step="1">중심 원자의 전자쌍 2개 → <b class="blank" data-n="6" data-step="1">직선형</b>(180°), 3개 → <b class="blank" data-n="7" data-step="2">평면 삼각형</b>(120°), 4개 → <b class="blank" data-n="8" data-step="3">사면체형</b>(109.5°)</p>
+  <aside class="script">
+    <p>중심 원자 둘레 전자쌍 수만 세면 배치가 정해집니다.</p>
+    <p data-at="1">빈칸 6번, 직선형. 둘이 가장 멀려면 정반대, 180°.</p>
+    <p data-at="2">빈칸 7번, 평면 삼각형. 셋이면 한 평면에서 120°씩.</p>
+    <p data-at="3">빈칸 8번, 사면체형. 넷이면 평면 90°보다 입체로 퍼지는 쪽이 더 멀어서 109.5°입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 CO2 BF3 -->
+<section class="slide soft" id="s-co2" data-title="CO₂와 BF₃" data-part="② 전자쌍 반발 이론">
+  <p class="kicker">② 분자에 적용하기</p>
+  <h2>CO₂는 직선형, BF₃는 평면 삼각형</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="이산화 탄소 루이스 전자점식과 직선형 구조, 삼플루오린화 붕소의 평면 삼각형 구조">
+    <text x="300" y="160" font-size="56" font-weight="900" text-anchor="middle">O</text><text x="450" y="160" font-size="56" font-weight="900" text-anchor="middle">C</text><text x="600" y="160" font-size="56" font-weight="900" text-anchor="middle">O</text><g fill="#e8590c"><circle cx="366" cy="128" r="7"/><circle cx="366" cy="152" r="7"/><circle cx="384" cy="128" r="7"/><circle cx="384" cy="152" r="7"/><circle cx="516" cy="128" r="7"/><circle cx="516" cy="152" r="7"/><circle cx="534" cy="128" r="7"/><circle cx="534" cy="152" r="7"/></g><g fill="#1462d8"><circle cx="288" cy="94" r="7"/><circle cx="312" cy="94" r="7"/><circle cx="288" cy="190" r="7"/><circle cx="312" cy="190" r="7"/><circle cx="588" cy="94" r="7"/><circle cx="612" cy="94" r="7"/><circle cx="588" cy="190" r="7"/><circle cx="612" cy="190" r="7"/></g><text x="450" y="250" font-size="30" font-weight="900" text-anchor="middle" fill="#161b28">O=C=O · 직선형 180°</text><g data-step="2"><line x1="1050" y1="150" x2="1050" y2="40" stroke="#495057" stroke-width="7"/><line x1="1050" y1="150" x2="955" y2="205" stroke="#495057" stroke-width="7"/><line x1="1050" y1="150" x2="1145" y2="205" stroke="#495057" stroke-width="7"/><circle cx="1050" cy="150" r="28" fill="#ffe8cc" stroke="#495057" stroke-width="3"/><text x="1050" y="160" font-size="28" font-weight="900" text-anchor="middle" fill="#161b28">B</text><circle cx="1050" cy="40" r="26" fill="#d3f9d8" stroke="#495057" stroke-width="3"/><text x="1050" y="49" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="955" cy="205" r="26" fill="#d3f9d8" stroke="#495057" stroke-width="3"/><text x="955" y="214" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">F</text><circle cx="1145" cy="205" r="26" fill="#d3f9d8" stroke="#495057" stroke-width="3"/><text x="1145" y="214" font-size="24" font-weight="900" text-anchor="middle" fill="#161b28">F</text><text x="1110" y="110" font-size="26" font-weight="900" fill="#d9302c">120°</text><text x="1050" y="270" font-size="30" font-weight="900" text-anchor="middle" fill="#161b28">BF₃ · 평면 삼각형 120°</text></g><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원자 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="1">다중 결합은 전자쌍 배치를 셀 때 <b class="blank" data-n="9" data-step="1">하나</b>로 센다 → CO₂의 C 둘레는 2개 → 직선형</p>
+  <p class="c-mute" data-step="2">BF₃: B 둘레 공유 전자쌍 3개(B는 전자 6개로 옥텟의 예외) → 평면 삼각형 120°</p>
+  <aside class="script">
+    <p>CO₂의 C 둘레에는 전자쌍이 4개 있지만 두 쌍씩 같은 산소를 향합니다.</p>
+    <p data-at="1">빈칸 9번, 하나. 2중 결합 하나를 한 덩어리로 세니 C 둘레는 2개, 그래서 180°입니다.</p>
+    <p data-at="2">B는 원자가 전자가 3개라 공유 전자쌍 3개만 만들고 비공유 전자쌍이 없습니다. 그래서 평면 삼각형.</p>
+  </aside>
+</section>
+
+<!-- 10 CH4 NH3 H2O -->
+<section class="slide" id="s-three" data-title="CH₄ · NH₃ · H₂O" data-part="③ 비공유 전자쌍의 영향">
+  <p class="kicker">③ 전자쌍 4개인 세 분자</p>
+  <h2>배치는 같아도 모양은 다르다</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="메테인 정사면체형 109.5도, 암모니아 삼각뿔형 107도, 물 굽은 형 104.5도 모형">
+    <g><line x1="250" y1="160" x2="345" y2="190" stroke="#495057" stroke-width="6" stroke-dasharray="8 7"/><line x1="250" y1="160" x2="250" y2="55" stroke="#495057" stroke-width="7"/><line x1="250" y1="160" x2="155" y2="205" stroke="#495057" stroke-width="7"/><polygon points="250,160 285,245 305,235" fill="#495057"/><circle cx="345" cy="190" r="18" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="250" cy="160" r="32" fill="#495057" stroke="#495057" stroke-width="3"/><text x="250" y="170" font-size="28" font-weight="900" text-anchor="middle" fill="#fff">C</text><circle cx="250" cy="55" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="250" y="62" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><circle cx="155" cy="205" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="155" y="212" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><circle cx="295" cy="240" r="22" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="295" y="247" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="250" y="300" font-size="26" font-weight="900" text-anchor="middle">CH₄ · 109.5°</text></g><g><ellipse cx="700" cy="92" rx="24" ry="44" transform="rotate(90 700 92)" fill="#d0ebff" stroke="#1462d8" stroke-width="3"/><g fill="#1462d8"><circle cx="700.0" cy="100.0" r="6"/><circle cx="700.0" cy="84.0" r="6"/></g><line x1="700" y1="160" x2="795" y2="190" stroke="#495057" stroke-width="6" stroke-dasharray="8 7"/><line x1="700" y1="160" x2="605" y2="205" stroke="#495057" stroke-width="7"/><polygon points="700,160 735,245 755,235" fill="#495057"/><circle cx="795" cy="190" r="18" fill="#e9ecef" stroke="#495057" stroke-width="3"/><circle cx="700" cy="160" r="32" fill="#4263eb" stroke="#495057" stroke-width="3"/><text x="700" y="170" font-size="28" font-weight="900" text-anchor="middle" fill="#fff">N</text><circle cx="605" cy="205" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="605" y="212" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><circle cx="745" cy="240" r="22" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="745" y="247" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="700" y="300" font-size="26" font-weight="900" text-anchor="middle">NH₃ · 107°</text></g><g><ellipse cx="1110" cy="100" rx="24" ry="44" transform="rotate(55 1110 100)" fill="#d0ebff" stroke="#1462d8" stroke-width="3"/><g fill="#1462d8"><circle cx="1114.5886114908083" cy="106.55321635431193" r="6"/><circle cx="1105.4113885091917" cy="93.44678364568807" r="6"/></g><ellipse cx="1190" cy="100" rx="24" ry="44" transform="rotate(125 1190 100)" fill="#d0ebff" stroke="#1462d8" stroke-width="3"/><g fill="#1462d8"><circle cx="1185.4113885091917" cy="106.55321635431193" r="6"/><circle cx="1194.5886114908083" cy="93.44678364568807" r="6"/></g><line x1="1150" y1="160" x2="1060" y2="220" stroke="#495057" stroke-width="7"/><line x1="1150" y1="160" x2="1240" y2="220" stroke="#495057" stroke-width="7"/><circle cx="1150" cy="160" r="32" fill="#e03131" stroke="#495057" stroke-width="3"/><text x="1150" y="170" font-size="28" font-weight="900" text-anchor="middle" fill="#fff">O</text><circle cx="1060" cy="220" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="1060" y="227" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><circle cx="1240" cy="220" r="20" fill="#e9ecef" stroke="#495057" stroke-width="3"/><text x="1240" y="227" font-size="20" font-weight="900" text-anchor="middle" fill="#161b28">H</text><text x="1150" y="300" font-size="26" font-weight="900" text-anchor="middle">H₂O · 104.5°</text></g><text x="1395" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 파란 풍선 = 비공유 전자쌍 · 쐐기는 앞, 점선은 뒤</text>
+  </svg>
+  <p data-step="1">CH₄ 정사면체형, NH₃ <b class="blank" data-n="10" data-step="1">삼각뿔형</b>, H₂O <b class="blank" data-n="11" data-step="2">굽은 형</b> — 모양은 원자만 보고 부른다.</p>
+  <aside class="script">
+    <p>세 분자 모두 중심 원자 둘레에 전자쌍이 4개라 배치는 사면체형입니다. CH₄는 4개가 모두 공유 전자쌍이라 정사면체형이에요.</p>
+    <p data-at="1">빈칸 10번, 삼각뿔형. NH₃는 비공유 전자쌍 1개가 꼭대기 자리를 차지합니다.</p>
+    <p data-at="2">빈칸 11번, 굽은 형. H₂O는 비공유 전자쌍 2개라 원자만 보면 꺾여 있습니다. 첫 추리 답은 ㉡입니다.</p>
+  </aside>
+</section>
+
+<!-- 11 결합각 -->
+<section class="slide soft" id="s-angle" data-title="결합각이 줄어드는 까닭" data-part="③ 비공유 전자쌍의 영향">
+  <p class="kicker">③ 비공유 전자쌍이 밀어낸다</p>
+  <h2>비공유 전자쌍이 많을수록 결합각이 작다</h2>
+  <div class="cols">
+    <div class="card">
+      <table class="ledger">
+        <tr><td><b>분자</b></td><td><b>비공유 전자쌍</b></td><td class="v">결합각</td></tr>
+        <tr><td>CH₄</td><td>0개</td><td class="v">109.5°</td></tr>
+        <tr><td>NH₃</td><td>1개</td><td class="v">107°</td></tr>
+        <tr><td>H₂O</td><td>2개</td><td class="v">104.5°</td></tr>
+      </table>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>까닭</h3>
+      <p>비공유 전자쌍은 한 원자에만 붙어 넓게 퍼지므로 반발이 공유 전자쌍보다 <b class="blank" data-n="12" data-step="1">크다</b>.</p>
+      <p class="mt" data-step="2">→ 공유 전자쌍끼리 밀려 붙어 결합각이 <b class="blank" data-n="13" data-step="2">작아진다</b>.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>표에서 비공유 전자쌍이 하나 늘 때마다 각이 줄어듭니다.</p>
+    <p data-at="1">빈칸 12번, 크다. 비공유 전자쌍은 핵 하나에만 붙어 있어 더 넓게 퍼집니다.</p>
+    <p data-at="2">빈칸 13번, 작아진다. 비공유 전자쌍이 모양에 영향이 없다는 생각은 틀렸습니다. 보이지 않을 뿐 자리를 차지하고 밀어냅니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 물이 굽은 까닭" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>H₂O가 직선형이 아닌 까닭은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt right" data-step="1">㉠ O 둘레의 비공유 전자쌍 2개까지 전자쌍 4개가 사면체형으로 배치되기 때문이다</div>
+      <div class="opt wrong" data-step="1">㉡ 두 수소 원자가 서로 끌어당기기 때문이다</div>
+      <div class="opt wrong" data-step="1">㉢ 비공유 전자쌍은 모양에 영향이 없어 결합이 아무렇게나 휘기 때문이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉠입니다. 두 H는 모두 δ+라 오히려 서로 밀어냅니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">루이스 전자점식은 원자가 전자를 점으로 나타내며, 분자에는 공유 전자쌍과 비공유 전자쌍이 있다.</li>
+    <li data-k="2" data-step="1">전자쌍은 서로 반발해 가능한 한 멀리 떨어진다: 2개 직선형 180°, 3개 평면 삼각형 120°, 4개 사면체형 109.5°.</li>
+    <li data-k="3" data-step="2">다중 결합은 하나로 센다: CO₂ 직선형, BF₃ 평면 삼각형.</li>
+    <li data-k="4" data-step="3">비공유 전자쌍의 반발이 더 커서 결합각은 CH₄ 109.5° &gt; NH₃ 107° &gt; H₂O 104.5°.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">부제 질문 ‘물 분자는 왜 꺾여 있을까’에 학생이 답하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. BF₃의 결합각은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">109.5°</div>
+        <div class="opt right" data-step="1">120°</div>
+        <div class="opt wrong" data-step="1">180°</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. NH₃ 분자의 모양은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">평면 삼각형</div>
+        <div class="opt right" data-step="2">삼각뿔형</div>
+        <div class="opt wrong" data-step="2">정사면체형</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: B 둘레 공유 전자쌍 3개, 비공유 전자쌍 0개라 평면 삼각형 120°.</p>
+    <p data-at="2">2번: N 둘레 전자쌍 4개 중 1개가 비공유 전자쌍이라 삼각뿔형. 평면 삼각형으로 고른 학생이 많으면 비공유 전자쌍을 셌는지 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 (15분)</h3><p>풍선(또는 스티로폼 공과 이쑤시개)으로 CO₂, BF₃, CH₄, NH₃, H₂O 모형을 만들고, 비공유 전자쌍은 다른 색으로 표시해 결합각을 비교해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 04 분자의 구조와 물질의 성질</h3><p>CO₂와 H₂O는 둘 다 극성 결합이 있는데, 왜 물만 극성 분자일까요? 오늘 배운 모양이 답의 열쇠입니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>풍선은 미리 같은 크기로 불어 두고, 비공유 전자쌍 풍선은 조금 더 크게 불면 결합각이 줄어드는 것을 보여 줄 수 있습니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

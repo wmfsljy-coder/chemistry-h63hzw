@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 물의 자동 이온화와 pH (화학 Ⅳ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 Ⅳ 02 물의 자동 이온화와 pH. 값은 단원 화면과 칠판 강의 화면(board-02.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학", unit: "Ⅳ 역동적인 화학 반응", part: "02 물의 자동 이온화와 pH",
+  std: ["12화학04-01"], board: "board-02.html", sheet: "sheet-02.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 5,
+      q: "25 ℃에서 물의 이온화 상수 K<sub>w</sub> = [H₃O⁺][OH⁻]의 값은?",
+      opts: ["1.0 × 10⁻⁷", "1.0 × 10⁻¹⁴", "7", "14"],
+      a: 1, why: "25 ℃에서 K<sub>w</sub> = 1.0 × 10⁻¹⁴입니다. 1.0 × 10⁻⁷은 순수한 물 속 [H₃O⁺]와 [OH⁻] 각각의 값입니다." },
+    { lv: "기본", type: "short", ref: 8,
+      q: "25 ℃에서 [H₃O⁺] = 1.0 × 10⁻² M인 용액의 pH는 얼마일까요?",
+      a: ["2", "2.0"], why: "pH = −log(1.0 × 10⁻²) = 2입니다." },
+    { lv: "기본", type: "mc", ref: 10,
+      q: "25 ℃에서 염기성 용액에 해당하는 것은?",
+      opts: ["pH 3인 용액", "pH 7인 용액", "[H₃O⁺] > [OH⁻]인 용액", "pH 11인 용액"],
+      a: 3, why: "25 ℃에서 pH가 7보다 크면 염기성이고, 이때 [H₃O⁺] < [OH⁻]입니다." },
+    { lv: "발전", type: "short", ref: 11,
+      q: "25 ℃에서 0.0010 M NaOH 수용액의 pH는 얼마일까요? (NaOH는 모두 이온화한다고 봅니다.)",
+      a: ["11", "11.0"], why: "[OH⁻] = 1.0 × 10⁻³ M → pOH = 3 → pH = 14 − 3 = 11입니다." },
+    { lv: "발전", type: "mc", ref: 9,
+      q: "25 ℃에서 pH 3인 용액 A의 [H₃O⁺]는 pH 6인 용액 B의 몇 배일까요?",
+      opts: ["2배", "3배", "1000배", "1/1000배"],
+      a: 2, why: "pH가 1 작아질 때마다 [H₃O⁺]는 10배이므로 3 차이는 10³ = 1000배입니다." },
+    { lv: "발전", type: "mc", ref: 7,
+      q: "25 ℃에서 0.10 M 염산(HCl이 모두 이온화한다고 봄)에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. [H₃O⁺] = 0.10 M이다.<br>ㄴ. 산성 용액이므로 OH⁻는 존재하지 않는다.<br>ㄷ. pH는 1이다.",
+      opts: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "[H₃O⁺] = 0.10 M이므로 pH = 1입니다. 물의 자동 이온화 평형 때문에 [OH⁻] = 10⁻¹⁴ ÷ 10⁻¹ = 1.0 × 10⁻¹³ M만큼은 존재합니다(ㄴ은 틀림)." },
+    { lv: "심화", type: "essay", ref: 14,
+      q: "37 ℃에서 K<sub>w</sub>는 약 2.4 × 10⁻¹⁴이고 순수한 물의 pH는 약 6.8입니다. 이 물이 산성인지 아닌지 판단하고, 그 까닭을 쓰세요.",
+      model: "산성이 아니라 중성이다. 순수한 물은 자동 이온화로 H₃O⁺와 OH⁻가 1 : 1로 생기므로 [H₃O⁺] = [OH⁻]이다. 온도가 높아져 K<sub>w</sub>가 커지면서 [H₃O⁺]가 1.0 × 10⁻⁷ M보다 커져 pH가 7보다 작아졌을 뿐이며, ‘pH 7 = 중성’은 25 ℃에서만 성립한다.",
+      rubric: ["중성이라고 판단했다", "순수한 물에서는 [H₃O⁺] = [OH⁻]임을 근거로 들었다", "온도에 따라 K<sub>w</sub>가 달라져 pH 7이 중성의 기준이 되는 것은 25 ℃일 때임을 설명했다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>
