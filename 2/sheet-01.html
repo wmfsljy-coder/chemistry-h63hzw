@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 화학 결합의 전기적 성질 (화학 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 · Ⅱ 물질의 구조와 성질 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 화학 결합의 전기적 성질</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 물의 전기 분해</h2>
+  <ul>
+    <li>순수한 물은 전류가 거의 흐르지 않아 <b class="blank" data-n="1">전해질</b>(황산 나트륨)을 조금 넣는다.</li>
+    <li>(−)극에서 <b class="blank" data-n="2">수소</b>, (+)극에서 <b class="blank" data-n="3">산소</b>가 부피비 <b class="blank" data-n="4">2 : 1</b>로 생긴다: <span class="formula">2H₂O → 2H₂ + O₂</span></li>
+    <li>전기 에너지로 결합이 끊어진다 → 화학 결합에 <b class="blank" data-n="5">전자</b>가 관여한다(결합은 전기적 성질을 띤다).</li>
+  </ul>
+
+  <h2>② 염화 나트륨의 전기 전도성</h2>
+  <table>
+    <tr><th>상태</th><th>고체</th><th>용융(녹인 것)</th><th>수용액</th><th>(비교) 설탕물</th></tr>
+    <tr><td>전류</td><td>✗</td><td>○</td><td>○</td><td>✗</td></tr>
+  </table>
+  <ul>
+    <li>고체에서는 이온이 제자리에 묶여 있고, 녹이거나 물에 녹이면 <b class="blank" data-n="6">이온</b>이 움직여 전류가 흐른다.</li>
+    <li>고체를 높은 온도로 녹여 액체로 만든 상태 → <b class="blank" data-n="7">용융</b> (염화 나트륨은 약 801 ℃에서 녹는다)</li>
+    <li>양이온 Na⁺와 음이온 Cl⁻가 전기적 인력으로 이룬 결합 → <b class="blank" data-n="8">이온 결합</b></li>
+  </ul>
+
+  <h2>③ 결합의 종류</h2>
+  <ul>
+    <li><b class="blank" data-n="9">비활성 기체</b>는 가장 바깥 전자 껍질에 전자 8개(헬륨 2개)로 안정하다 → 다른 원자도 전자 8개를 채우려 한다: <b class="blank" data-n="10">옥텟 규칙</b></li>
+    <li>Na(2, 8, 1)는 전자 1개를 잃어 <b class="blank" data-n="11">양이온</b> Na⁺, Cl(2, 8, 7)은 전자 1개를 얻어 <b class="blank" data-n="12">음이온</b> Cl⁻ → 이온 결합</li>
+    <li>물 분자: 산소와 수소가 전자쌍을 함께 써서 이룬 결합 → <b class="blank" data-n="13">공유 결합</b> (O 8개, H 2개)</li>
+  </ul>
+
+  <h2>④ 스스로 확인</h2>
+  <div class="q"><p>1. 용융 염화 나트륨에 전류가 흐른다는 사실이 이온 결합의 증거가 되는 까닭은? <span class="ans">→ 물이 없어도 녹이기만 하면 전류가 흐르므로, 전하를 띤 입자(이온)가 원래 염화 나트륨 안에 있었다는 뜻이기 때문이다.</span></p><div class="write"></div></div>
+
+<div class="foot"><span>칠판 강의 화면: board-01.html · 화학 Ⅱ 01 화학 결합의 전기적 성질</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

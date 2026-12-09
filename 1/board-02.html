@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 물질 양의 단위, 몰 (화학 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="달걀 한 판, 연필 한 다스, 그리고 분자 한 묶음을 나란히 놓은 그림">
+      <g transform="translate(300 230)">
+        <rect x="-150" y="-90" width="300" height="180" rx="16" fill="#c49a6c"/>
+        <g fill="#fff4e6"><circle cx="-100" cy="-45" r="24"/><circle cx="-50" cy="-45" r="24"/><circle cx="0" cy="-45" r="24"/><circle cx="50" cy="-45" r="24"/><circle cx="100" cy="-45" r="24"/><circle cx="-100" cy="10" r="24"/><circle cx="-50" cy="10" r="24"/><circle cx="0" cy="10" r="24"/><circle cx="50" cy="10" r="24"/><circle cx="100" cy="10" r="24"/><circle cx="-100" cy="62" r="24"/><circle cx="-50" cy="62" r="24"/><circle cx="0" cy="62" r="24"/><circle cx="50" cy="62" r="24"/><circle cx="100" cy="62" r="24"/></g>
+        <text x="0" y="140" fill="#ffe8cc" font-size="26" font-weight="800" text-anchor="middle">1판 = 30개</text>
+      </g>
+      <g transform="translate(800 230)" stroke="#ffd43b" stroke-width="16" stroke-linecap="round">
+        <line x1="-80" y1="-80" x2="-80" y2="80"/><line x1="-48" y1="-80" x2="-48" y2="80"/><line x1="-16" y1="-80" x2="-16" y2="80"/><line x1="16" y1="-80" x2="16" y2="80"/><line x1="48" y1="-80" x2="48" y2="80"/><line x1="80" y1="-80" x2="80" y2="80"/>
+      </g>
+      <text x="800" y="370" fill="#fff3bf" font-size="26" font-weight="800" text-anchor="middle">1다스 = 12자루</text>
+      <g transform="translate(1300 230)">
+        <circle cx="0" cy="0" r="110" fill="none" stroke="#74b6ff" stroke-width="4" stroke-dasharray="10 8"/>
+        <g fill="#ff6b6b"><circle cx="-40" cy="-30" r="12"/><circle cx="10" cy="-50" r="12"/><circle cx="50" cy="-10" r="12"/><circle cx="-10" cy="20" r="12"/><circle cx="30" cy="50" r="12"/><circle cx="-55" cy="40" r="12"/></g>
+        <text x="0" y="140" fill="#a5d8ff" font-size="26" font-weight="800" text-anchor="middle">1 mol = ?개</text>
+      </g>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 분자는 실제로 눈에 보이지 않을 만큼 작습니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅰ 화학의 언어 · 02</p>
+    <h1>물질 양의 단위, 몰</h1>
+    <p class="sub" data-step="1">보이지 않는 입자를 어떻게 셀까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 너무 작아 하나하나 셀 수 없는 입자를 묶어 세는 단위, 몰을 배웁니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">달걀은 판으로, 연필은 다스로 셉니다. 입자는 무엇으로 셀까요?</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="1 mol의 질량은?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>탄소 1 mol과 철 1 mol, 어느 쪽이 더 무거울까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>‘몰(mol)’은 물질의 양을 나타내는 단위다.</p>
+      <p class="mt">탄소 1 mol, 물 1 mol, 철 1 mol을 저울에 올리면…</p>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>세 물질 1 mol의 질량은 모두 같을까, 다를까? 그렇게 생각한 까닭은?</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>질문만 던지고 손을 들어 ‘같다’, ‘다르다’를 확인합니다. 답은 주지 않습니다.</p>
+    <p>‘몰은 질량 단위다’, ‘1 mol의 질량은 물질마다 같다’ 같은 생각이 나오면 칠판 한쪽에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>몰(mol)</b><span>입자를 묶어 세는 물질의 양 단위</span></div>
+    <div class="card"><b>아보가드로수</b><span>1 mol에 들어 있는 입자 수</span></div>
+    <div class="card"><b>몰질량</b><span>물질 1 mol의 질량</span></div>
+    <div class="card"><b>단위 바꾸기</b><span>질량 ↔ 몰 ↔ 입자 수</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 묶어 세기 -->
+<section class="slide" id="s-bundle" data-title="묶어서 센다" data-part="① 몰">
+  <p class="kicker">① 많고 작은 것은 묶어서 센다</p>
+  <h2>입자를 세는 묶음 단위</h2>
+  <table class="ledger" style="width:1400px">
+    <tr><td>달걀 1판</td><td class="v">30개</td></tr>
+    <tr><td>연필 1다스</td><td class="v">12자루</td></tr>
+    <tr data-step="1"><td>입자(원자·분자·이온) 1 mol</td><td class="v">6.02 × 10²³ 개</td></tr>
+  </table>
+  <p class="mt" data-step="1">물질의 양을 나타내는 국제단위계(SI) 기본 단위 → <b class="blank" data-n="1" data-step="1">몰</b>(mol)</p>
+  <p data-step="2">1 mol에 들어 있는 입자 수 → <b class="blank" data-n="2" data-step="2">아보가드로수</b></p>
+  <aside class="script">
+    <p>너무 많고 작은 것은 하나씩 세지 않고 묶어서 셉니다.</p>
+    <p data-at="1">빈칸 1번, 몰. 몰은 질량 단위가 아니라 ‘개수 묶음’ 단위입니다. 미터·킬로그램·초처럼 국제단위계의 기본 단위 가운데 하나예요.</p>
+    <p data-at="2">빈칸 2번, 아보가드로수.</p>
+  </aside>
+</section>
+
+<!-- 5 아보가드로수의 크기 -->
+<section class="slide" id="s-big" data-title="얼마나 큰 수일까" data-part="① 몰">
+  <p class="kicker">① 아보가드로수는 얼마나 클까</p>
+  <h2>1초에 하나씩 세면 몇 년?</h2>
+  <p class="formula">아보가드로수 = <b class="blank" data-n="3" data-step="1">6.02 × 10²³</b> &nbsp;<span class="c-mute" style="font-size:26px">(정의값 6.02214076 × 10²³)</span></p>
+  <p class="formula" data-step="2">6.02 × 10²³ 초 ÷ (1년 ≈ 3.15 × 10⁷ 초) ≈ 1.9 × 10¹⁶ 년</p>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" data-step="3" aria-label="우주의 나이와 1몰을 세는 데 걸리는 시간을 로그 눈금으로 비교한 띠">
+    <rect x="60" y="60" width="1280" height="26" rx="13" fill="#e8edf4"/>
+    <rect x="60" y="60" width="764" height="26" rx="13" fill="#1462d8"/>
+    <line x1="1286" y1="36" x2="1286" y2="110" stroke="#d9302c" stroke-width="5"/>
+    <text x="824" y="130" font-size="24" font-weight="900" fill="#1462d8" text-anchor="middle">우주의 나이 약 1.4 × 10¹⁰ 년</text>
+    <text x="1340" y="28" font-size="24" font-weight="900" fill="#d9302c" text-anchor="end">1 mol 세기 약 1.9 × 10¹⁶ 년</text>
+    <text x="60" y="130" font-size="20" fill="#5f6b80">1년</text><text x="1340" y="130" font-size="20" fill="#5f6b80" text-anchor="end">10¹⁷ 년</text>
+    <text x="700" y="165" font-size="20" fill="#5f6b80" text-anchor="middle">⚠ 한 칸 = 10배인 로그 눈금</text>
+  </svg>
+  <aside class="script">
+    <p>아보가드로수는 정의된 값입니다. 계산할 때는 보통 6.02 × 10²³을 씁니다.</p>
+    <p data-at="1">빈칸 3번, 6.02 × 10²³.</p>
+    <p data-at="2">1초에 하나씩 쉬지 않고 센다고 해 봅시다. 지수끼리 빼면 23 − 7 = 16, 앞자리는 6.02 ÷ 3.15 ≈ 1.9입니다.</p>
+    <p data-at="3">우주의 나이보다 백만 배 넘게 깁니다. 그래서 입자는 묶음으로 세야 합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 1 mol의 질량 -->
+<section class="slide" id="s-mass" data-title="1 mol의 질량은 제각각" data-part="② 몰질량">
+  <p class="kicker">② 같은 1 mol, 다른 질량</p>
+  <h2>입자 수는 같아도 질량은 다르다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="탄소 12그램, 물 18그램, 철 56그램을 저울 위 막대로 비교한 그림">
+    <line x1="120" y1="270" x2="1280" y2="270" stroke="#161b28" stroke-width="5"/>
+    <rect x="260" y="222" width="180" height="48" rx="8" fill="#495057"/>
+    <rect x="610" y="198" width="180" height="72" rx="8" fill="#4dabf7"/>
+    <rect x="960" y="46" width="180" height="224" rx="8" fill="#a5a5a5" data-step="1"/>
+    <g font-size="28" font-weight="900" text-anchor="middle" fill="#161b28"><text x="350" y="208">12 g</text><text x="700" y="184">18 g</text><text x="1050" y="34" data-step="1">56 g</text></g>
+    <g font-size="26" font-weight="800" text-anchor="middle" fill="#5f6b80"><text x="350" y="310">탄소(C) 1 mol</text><text x="700" y="310">물(H₂O) 1 mol</text><text x="1050" y="310">철(Fe) 1 mol</text></g>
+    <text x="120" y="30" font-size="18" fill="#8a94a6">⚠ 막대 높이는 질량에 비례 · 모두 입자 6.02 × 10²³ 개</text>
+  </svg>
+  <p data-step="2">물질 1 mol의 질량 → <b class="blank" data-n="4" data-step="2">몰질량</b>, 단위는 <b class="blank" data-n="5" data-step="2">g/mol</b></p>
+  <aside class="script">
+    <p>세 묶음 모두 입자가 6.02 × 10²³ 개씩 들어 있습니다. 입자 하나의 질량이 다르니 묶음의 질량도 다릅니다.</p>
+    <p data-at="1">첫 추리의 답이에요. 1 mol의 질량은 물질마다 다릅니다.</p>
+    <p data-at="2">빈칸 4번, 몰질량. 빈칸 5번, g/mol.</p>
+  </aside>
+</section>
+
+<!-- 7 몰질량 구하기 -->
+<section class="slide" id="s-mm" data-title="몰질량 구하기" data-part="② 몰질량">
+  <p class="kicker">② 몰질량의 수치 = 원자량·분자량(화학식량)</p>
+  <h2>원자량을 더하면 몰질량</h2>
+  <table class="ledger" style="width:1400px">
+    <tr><td>원자량</td><td class="v">H 1 · C 12 · O 16</td></tr>
+    <tr data-step="1"><td>물 H₂O</td><td class="v">1 × 2 + 16 = <b class="blank" data-n="6" data-step="1">18</b> → 18 g/mol</td></tr>
+    <tr data-step="2"><td>이산화 탄소 CO₂</td><td class="v">12 + 16 × 2 = <b class="blank" data-n="7" data-step="2">44</b> → 44 g/mol</td></tr>
+  </table>
+  <p class="mt c-mute" style="font-size:24px">원자량은 탄소(¹²C)를 기준으로 정한 상대적인 질량이라 단위가 없고, 몰질량은 같은 수치에 g/mol을 붙인다.</p>
+  <aside class="script">
+    <p>원자량을 화학식에 맞게 더하면 분자량, 그 수치에 g/mol을 붙이면 몰질량입니다.</p>
+    <p data-at="1">빈칸 6번, 18. 수소 2개와 산소 1개입니다.</p>
+    <p data-at="2">빈칸 7번, 44. 산소가 2개라는 점을 놓치지 않게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 변환 다리 -->
+<section class="slide" id="s-bridge" data-title="단위 바꾸기 다리" data-part="③ 단위 바꾸기">
+  <p class="kicker">③ 질량 ↔ 몰 ↔ 입자 수</p>
+  <h2>몰이 가운데서 다리를 놓는다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="질량, 몰수, 입자 수 상자를 화살표로 잇고 각 화살표에 나누기와 곱하기 연산을 적은 그림">
+    <defs><marker id="br-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1462d8"/></marker>
+      <marker id="br-arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+    <g font-size="32" font-weight="900" text-anchor="middle">
+      <rect x="40" y="100" width="300" height="110" rx="24" fill="#fff4e6"/><text x="190" y="168" fill="#d9480f">질량 (g)</text>
+      <rect x="550" y="100" width="300" height="110" rx="24" fill="#e7f5ff"/><text x="700" y="168" fill="#1864ab">몰수 (mol)</text>
+      <rect x="1060" y="100" width="300" height="110" rx="24" fill="#ebfbee"/><text x="1210" y="168" fill="#2b8a3e">입자 수 (개)</text>
+    </g>
+    <g data-step="1"><line x1="345" y1="130" x2="540" y2="130" stroke="#1462d8" stroke-width="6" marker-end="url(#br-arr)"/><text x="442" y="112" font-size="24" font-weight="900" fill="#1462d8" text-anchor="middle">÷ 몰질량</text>
+      <line x1="540" y1="182" x2="345" y2="182" stroke="#e8590c" stroke-width="6" marker-end="url(#br-arr2)"/><text x="442" y="222" font-size="24" font-weight="900" fill="#e8590c" text-anchor="middle">× 몰질량</text></g>
+    <g data-step="2"><line x1="855" y1="130" x2="1050" y2="130" stroke="#1462d8" stroke-width="6" marker-end="url(#br-arr)"/><text x="952" y="112" font-size="24" font-weight="900" fill="#1462d8" text-anchor="middle">× 6.02 × 10²³</text>
+      <line x1="1050" y1="182" x2="855" y2="182" stroke="#e8590c" stroke-width="6" marker-end="url(#br-arr2)"/><text x="952" y="222" font-size="24" font-weight="900" fill="#e8590c" text-anchor="middle">÷ 6.02 × 10²³</text></g>
+  </svg>
+  <p data-step="1">몰수 = <b class="blank" data-n="8" data-step="1">질량</b> ÷ 몰질량</p>
+  <p data-step="2"><b class="blank" data-n="9" data-step="2">입자 수</b> = 몰수 × 아보가드로수</p>
+  <aside class="script">
+    <p>실험실에서는 저울로 g을 잽니다. 입자 세계는 개수로 이야기하지요. 몰이 그 사이를 잇습니다.</p>
+    <p data-at="1">빈칸 8번, 질량. 몰질량으로 나누면 몰수, 거꾸로 곱하면 질량입니다.</p>
+    <p data-at="2">빈칸 9번, 입자 수. 몰수에 아보가드로수를 곱합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 예제 1 -->
+<section class="slide" id="s-ex1" data-title="예제: 물 36 g" data-part="③ 단위 바꾸기">
+  <p class="kicker">③ 예제 · 물 36 g에는 물 분자가 몇 개 있을까</p>
+  <h2>질량 → 몰 → 입자 수</h2>
+  <p class="formula">몰수 = 36 g ÷ 18 g/mol = <b class="blank" data-n="10" data-step="1">2</b> mol</p>
+  <p class="formula" data-step="2">분자 수 = 2 mol × 6.02 × 10²³ /mol = <b class="blank" data-n="11" data-step="2">1.20 × 10²⁴</b> 개</p>
+  <p class="mt c-mute" data-step="3" style="font-size:24px">12.04 × 10²³ 을 과학적 표기법으로 고치면 1.204 × 10²⁴ ≈ 1.20 × 10²⁴</p>
+  <aside class="script">
+    <p>다리 그림을 보며 차례대로 갑니다.</p>
+    <p data-at="1">빈칸 10번, 2. 물의 몰질량 18로 나눕니다.</p>
+    <p data-at="2">빈칸 11번, 1.20 × 10²⁴.</p>
+    <p data-at="3">6.02 × 2 = 12.04이니 소수점을 한 칸 옮기고 지수를 하나 올립니다.</p>
+  </aside>
+</section>
+
+<!-- 10 예제 2 -->
+<section class="slide" id="s-ex2" data-title="예제: 이산화 탄소 22 g" data-part="③ 단위 바꾸기">
+  <p class="kicker">③ 예제 · 이산화 탄소 22 g</p>
+  <h2>분자 속 원자의 수까지</h2>
+  <p class="formula">몰수 = 22 g ÷ 44 g/mol = <b class="blank" data-n="12" data-step="1">0.5</b> mol &nbsp;→ 분자 0.5 × 6.02 × 10²³ = 3.01 × 10²³ 개</p>
+  <svg viewBox="0 0 1400 170" width="1400" height="170" data-step="2" aria-label="이산화 탄소 분자 하나에 탄소 원자 1개와 산소 원자 2개가 있다는 모형">
+    <g transform="translate(700 85)"><circle cx="0" cy="0" r="40" fill="#495057"/><circle cx="-82" cy="0" r="40" fill="#ff6b6b"/><circle cx="82" cy="0" r="40" fill="#ff6b6b"/></g>
+    <text x="1000" y="80" font-size="24" font-weight="900" fill="#161b28">CO₂ 1개 = C 1개 + O 2개</text>
+    <text x="1390" y="160" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원자 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="2">산소 원자는 분자 수의 2배 → 0.5 mol × 2 = <b class="blank" data-n="13" data-step="2">1</b> mol(6.02 × 10²³ 개)</p>
+  <aside class="script">
+    <p>이번에는 이산화 탄소입니다.</p>
+    <p data-at="1">빈칸 12번, 0.5. 44로 나눕니다.</p>
+    <p data-at="2">빈칸 13번, 1. 분자 수와 원자 수를 구별하게 합니다. 분자 하나에 산소 원자가 2개 들어 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 몰은 무엇의 단위?" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>몰에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 몰은 질량 단위이다</div>
+      <div class="opt wrong" data-step="1">㉡ 어떤 물질이든 1 mol의 질량은 같다</div>
+      <div class="opt right" data-step="1">㉢ 어떤 물질이든 1 mol에는 입자가 6.02 × 10²³ 개 들어 있다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉢입니다. ㉠·㉡은 오늘의 두 가지 오개념입니다. 입자 수가 같고, 질량은 몰질량에 따라 다릅니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">몰(mol)은 물질의 양을 나타내는 SI 기본 단위로, 1 mol에는 입자가 6.02 × 10²³ 개(아보가드로수) 들어 있다.</li>
+    <li data-k="2" data-step="1">몰질량은 물질 1 mol의 질량(g/mol)으로, 수치는 원자량·분자량과 같고 물질마다 다르다.</li>
+    <li data-k="3" data-step="2">몰수 = 질량 ÷ 몰질량, 입자 수 = 몰수 × 아보가드로수.</li>
+    <li data-k="4" data-step="3">분자 수와 그 속 원자 수는 다르다: 화학식의 원자 개수를 곱한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">부제 질문 ‘보이지 않는 입자를 어떻게 셀까’에 이제 답할 수 있는지 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 탄소(C) 36 g은 몇 mol일까?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">1 mol</div>
+        <div class="opt right" data-step="1">3 mol</div>
+        <div class="opt wrong" data-step="1">36 mol</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 물(H₂O) 1 mol과 메테인(CH₄) 1 mol에서 같은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">질량</div>
+        <div class="opt right" data-step="2">분자 수</div>
+        <div class="opt wrong" data-step="2">원자 수</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 36 ÷ 12 = 3 mol.</p>
+    <p data-at="2">2번은 분자 수. 질량은 18 g과 16 g, 원자 수는 3 mol과 5 mol로 다릅니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>교실 속 몰 세기</h2>
+  <div class="cols">
+    <div class="card"><h3>생각해 볼 질문 (짝 활동)</h3><p>물 한 컵(약 180 g)에는 물 분자가 몇 mol, 몇 개 있을까요? 설탕(C₁₂H₂₂O₁₁, 몰질량 342 g/mol) 한 숟가락 약 3.42 g은 몇 mol일까요? 다리 그림을 그려 가며 풀어 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 화학 반응의 양적 관계</h3><p>메테인 16 g이 타면 이산화 탄소가 몇 g 생길까요? 화학 반응식의 계수와 몰로 반응의 양을 계산합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>답: 물 180 g = 10 mol = 6.02 × 10²⁴ 개, 설탕 3.42 g = 0.01 mol. 몰질량을 먼저 구하게 합니다(설탕 12×12 + 1×22 + 16×11 = 342).</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

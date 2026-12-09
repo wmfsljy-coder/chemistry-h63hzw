@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 결합의 전기적 성질 (화학 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="전지에 연결된 물 전기 분해 장치에서 양쪽 관에 기체가 모이는 모습과 소금 결정">
+      <rect x="560" y="330" width="480" height="90" rx="14" fill="#1c7ed6" opacity=".7"/>
+      <rect x="640" y="90" width="80" height="300" rx="12" fill="none" stroke="#a5d8ff" stroke-width="5"/>
+      <rect x="880" y="90" width="80" height="300" rx="12" fill="none" stroke="#a5d8ff" stroke-width="5"/>
+      <rect x="645" y="95" width="70" height="200" fill="#e7f5ff" opacity=".35"/>
+      <rect x="885" y="95" width="70" height="100" fill="#e7f5ff" opacity=".35"/>
+      <g fill="#e7f5ff"><circle cx="680" cy="340" r="6"/><circle cx="670" cy="320" r="5"/><circle cx="690" cy="300" r="4"/><circle cx="920" cy="340" r="6"/><circle cx="930" cy="318" r="4"/></g>
+      <path d="M680 420 L680 470 L760 470 M920 420 L920 470 L840 470" fill="none" stroke="#ffd43b" stroke-width="5"/>
+      <rect x="760" y="450" width="80" height="40" rx="6" fill="#ffd43b"/><text x="800" y="478" fill="#3b2f00" font-size="22" font-weight="900" text-anchor="middle">전지</text>
+      <g transform="translate(250 260)"><g fill="#748ffc"><rect x="-60" y="-60" width="40" height="40"/><rect x="20" y="-60" width="40" height="40"/><rect x="-20" y="-20" width="40" height="40"/><rect x="-60" y="20" width="40" height="40"/><rect x="20" y="20" width="40" height="40"/></g>
+        <g fill="#69db7c"><rect x="-20" y="-60" width="40" height="40"/><rect x="-60" y="-20" width="40" height="40"/><rect x="20" y="-20" width="40" height="40"/><rect x="-20" y="20" width="40" height="40"/></g></g>
+      <text x="250" y="370" fill="#ced4da" font-size="24" font-weight="800" text-anchor="middle">염화 나트륨 결정</text>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 장치와 결정의 크기는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅱ 물질의 구조와 성질 · 01</p>
+    <h1>화학 결합의 전기적 성질</h1>
+    <p class="sub" data-step="1">전기로 물질을 쪼갤 수 있다면, 결합은 무엇으로 되어 있을까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 실험 증거로 화학 결합이 전기적 성질을 띤다는 것을 확인하고, 원자가 왜 결합하는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제 질문을 기억하게 하고, 수업 끝에 다시 묻겠다고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="어느 것에 전류가 흐를까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>전류가 흐르는 것은 어느 것일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <table class="ledger">
+        <tr><td>㉠ 증류수(순수한 물)</td><td class="v">?</td></tr>
+        <tr><td>㉡ 고체 염화 나트륨(소금 알갱이)</td><td class="v">?</td></tr>
+        <tr><td>㉢ 염화 나트륨 수용액(소금물)</td><td class="v">?</td></tr>
+        <tr><td>㉣ 설탕물</td><td class="v">?</td></tr>
+      </table>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>네 가지 가운데 전류가 잘 흐르는 것을 고르고, 그렇게 생각한 까닭을 한 문장으로 써 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>각자 고르게 하고 손을 들어 확인만 합니다. 답은 주지 않습니다.</p>
+    <p>‘물은 전기가 잘 통한다’, ‘소금 알갱이에도 이온이 있으니 전류가 흐른다’는 생각이 나오면 칠판 한쪽에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>물의 전기 분해</b><span>전기 에너지로 물을 수소와 산소로 나눈다</span></div>
+    <div class="card"><b>전기 전도성</b><span>전류가 흐르는 성질</span></div>
+    <div class="card"><b>이온 결합</b><span>양이온과 음이온이 끌어당겨 이룬 결합</span></div>
+    <div class="card"><b>공유 결합</b><span>전자쌍을 함께 써서 이룬 결합</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 물의 전기 분해 -->
+<section class="slide" id="s-elec" data-title="물의 전기 분해" data-part="① 물의 전기 분해">
+  <p class="kicker">① 실험 · 물에 전류를 흘리면</p>
+  <h2>두 전극에서 서로 다른 기체가 모인다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="물 전기 분해 장치에서 음극 쪽 관에 수소가 양극 쪽 관의 산소보다 두 배 많이 모인 그림">
+    <rect x="420" y="250" width="560" height="60" rx="10" fill="#d0ebff"/>
+    <rect x="500" y="20" width="90" height="270" rx="12" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/>
+    <rect x="810" y="20" width="90" height="270" rx="12" fill="#f8f9fa" stroke="#5f6b80" stroke-width="4"/>
+    <rect x="504" y="24" width="82" height="80" fill="#d0ebff"/><rect x="504" y="104" width="82" height="182" fill="#d0ebff"/>
+    <rect x="814" y="24" width="82" height="173" fill="#d0ebff"/><rect x="814" y="197" width="82" height="89" fill="#d0ebff"/>
+    <rect x="504" y="24" width="82" height="160" fill="#fff9db" data-step="2"/>
+    <rect x="814" y="24" width="82" height="80" fill="#ffe3e3" data-step="3"/>
+    <rect x="536" y="250" width="18" height="50" fill="#495057"/><rect x="846" y="250" width="18" height="50" fill="#495057"/>
+    <g font-size="26" font-weight="900" text-anchor="middle"><text x="545" y="324" fill="#1462d8">(−)극</text><text x="855" y="324" fill="#d9302c">(+)극</text></g>
+    <text x="440" y="110" font-size="26" font-weight="900" fill="#e67700" text-anchor="end" data-step="2">수소 2</text>
+    <text x="960" y="70" font-size="26" font-weight="900" fill="#d9302c" data-step="3">산소 1</text>
+    <text x="1100" y="270" font-size="22" font-weight="800" fill="#5f6b80" data-step="1">황산 나트륨을 조금 녹인 물</text>
+    <text x="1390" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 장치 모양은 단순하게 그렸습니다</text>
+  </svg>
+  <p data-step="1">순수한 물은 전류가 거의 흐르지 않아 <b class="blank" data-n="1" data-step="1">전해질</b>(황산 나트륨)을 조금 넣는다.</p>
+  <p data-step="2">(−)극에서 <b class="blank" data-n="2" data-step="2">수소</b>, (+)극에서 <b class="blank" data-n="3" data-step="3">산소</b>가 부피비 <b class="blank" data-n="4" data-step="4">2 : 1</b>로 생긴다 → 2H₂O → 2H₂ + O₂</p>
+  <aside class="script">
+    <p>물 전기 분해 장치입니다. 첫 추리 ㉠의 답이 여기서 나옵니다. 순수한 물은 전류가 거의 흐르지 않아요.</p>
+    <p data-at="1">빈칸 1번, 전해질. 황산 나트륨을 조금 녹여 전류가 잘 흐르게 합니다.</p>
+    <p data-at="2">빈칸 2번, 수소. (−)극 쪽 관에 기체가 더 많이 모입니다.</p>
+    <p data-at="3">빈칸 3번, 산소.</p>
+    <p data-at="4">빈칸 4번, 2 : 1. 반응식의 계수비 2 : 1과 같습니다. 두 기체의 부피비가 계수비와 같은 까닭은 기체 단원에서 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 5 해석 -->
+<section class="slide soft" id="s-mean" data-title="무엇을 알려 주나" data-part="① 물의 전기 분해">
+  <p class="kicker">① 실험이 알려 주는 것</p>
+  <h2>전기 에너지로 결합이 끊어졌다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>관찰</h3>
+      <p>전류를 흘려야만 물 분자가 수소와 산소로 나뉘었다.</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>해석</h3>
+      <p>물 분자 속 원자를 묶고 있는 화학 결합에 <b class="blank" data-n="5" data-step="1">전자</b>가 관여한다 → 화학 결합은 전기적 성질을 띤다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>전기 에너지를 주자 결합이 끊어졌습니다.</p>
+    <p data-at="1">빈칸 5번, 전자. 결합이 전기와 관련 있다는 첫 번째 증거입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 염화 나트륨 전도성 -->
+<section class="slide" id="s-nacl" data-title="염화 나트륨의 전기 전도성" data-part="② 이온 결합의 증거">
+  <p class="kicker">② 실험 · 염화 나트륨은 언제 전류가 흐를까</p>
+  <h2>이온이 움직일 수 있어야 흐른다</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="고체 염화 나트륨은 이온이 고정되어 전구가 꺼지고, 녹인 염화 나트륨과 수용액은 이온이 움직여 전구가 켜지는 비교 그림">
+    <g font-size="26" font-weight="900" text-anchor="middle" fill="#161b28"><text x="230" y="30">고체</text><text x="700" y="30">녹인 것(용융)</text><text x="1170" y="30">수용액</text></g>
+    <g>
+      <rect x="90" y="60" width="280" height="170" rx="16" fill="#f1f3f5"/>
+      <g fill="#748ffc"><circle cx="140" cy="100" r="20"/><circle cx="220" cy="100" r="20"/><circle cx="300" cy="100" r="20"/><circle cx="180" cy="150" r="20"/><circle cx="260" cy="150" r="20"/><circle cx="140" cy="200" r="20"/><circle cx="220" cy="200" r="20"/><circle cx="300" cy="200" r="20"/></g>
+      <g fill="#69db7c"><circle cx="180" cy="100" r="15"/><circle cx="260" cy="100" r="15"/><circle cx="140" cy="150" r="15"/><circle cx="220" cy="150" r="15"/><circle cx="300" cy="150" r="15"/><circle cx="180" cy="200" r="15"/><circle cx="260" cy="200" r="15"/></g>
+      <circle cx="230" cy="272" r="18" fill="#868e96"/><text x="230" y="306" font-size="22" font-weight="800" fill="#5f6b80" text-anchor="middle">전구 꺼짐</text>
+    </g>
+    <g data-step="1">
+      <rect x="560" y="60" width="280" height="170" rx="16" fill="#fff4e6"/>
+      <g fill="#748ffc"><circle cx="610" cy="95" r="20"/><circle cx="730" cy="120" r="20"/><circle cx="790" cy="190" r="20"/><circle cx="640" cy="195" r="20"/></g>
+      <g fill="#69db7c"><circle cx="680" cy="150" r="15"/><circle cx="790" cy="95" r="15"/><circle cx="600" cy="150" r="15"/><circle cx="720" cy="205" r="15"/></g>
+      <circle cx="700" cy="272" r="18" fill="#ffd43b"/><text x="700" y="306" font-size="22" font-weight="800" fill="#e67700" text-anchor="middle">전구 켜짐</text>
+    </g>
+    <g data-step="2">
+      <rect x="1030" y="60" width="280" height="170" rx="16" fill="#e7f5ff"/>
+      <g fill="#748ffc"><circle cx="1080" cy="100" r="20"/><circle cx="1240" cy="130" r="20"/><circle cx="1150" cy="200" r="20"/></g>
+      <g fill="#69db7c"><circle cx="1170" cy="105" r="15"/><circle cx="1090" cy="180" r="15"/><circle cx="1260" cy="200" r="15"/></g>
+      <circle cx="1170" cy="272" r="18" fill="#ffd43b"/><text x="1170" y="306" font-size="22" font-weight="800" fill="#e67700" text-anchor="middle">전구 켜짐</text>
+    </g>
+    <g font-size="20" font-weight="800" fill="#5f6b80"><text x="1330" y="80">● 보라 Cl⁻</text><text x="1330" y="110">● 초록 Na⁺</text></g>
+  </svg>
+  <p data-step="2">고체에서는 이온이 제자리에 묶여 있고, 녹이거나 물에 녹이면 <b class="blank" data-n="6" data-step="2">이온</b>이 움직여 전류가 흐른다.</p>
+  <p data-step="3">고체를 높은 온도로 녹여 액체로 만든 상태 → <b class="blank" data-n="7" data-step="3">용융</b> (염화 나트륨은 약 801 ℃에서 녹는다)</p>
+  <aside class="script">
+    <p>고체 염화 나트륨에 전극을 대면 전구가 켜지지 않습니다. 첫 추리 ㉡의 답이에요. 이온이 있어도 움직이지 못하면 전류가 흐르지 않습니다.</p>
+    <p data-at="1">높은 온도로 녹이면 전구가 켜집니다.</p>
+    <p data-at="2">빈칸 6번, 이온. 물에 녹여도 마찬가지입니다. ㉢ 소금물은 흐르고, ㉣ 설탕물은 이온이 생기지 않아 흐르지 않습니다.</p>
+    <p data-at="3">빈칸 7번, 용융. 물 분자 없이도 전류가 흐르므로, 전하를 띤 입자가 원래 염화 나트륨 안에 있었다는 뜻입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 이온 결합 -->
+<section class="slide soft" id="s-ionic" data-title="이온 결합의 증거" data-part="② 이온 결합의 증거">
+  <p class="kicker">② 실험이 알려 주는 것</p>
+  <h2>염화 나트륨은 이온으로 이루어져 있다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>관찰</h3>
+      <p>고체 ✗ · 용융 ○ · 수용액 ○</p>
+      <p class="mt c-mute">녹인 염화 나트륨을 전기 분해하면 (−)극에서 나트륨, (+)극에서 염소가 생긴다.</p>
+    </div>
+    <div class="card yel" data-step="1">
+      <h3>해석</h3>
+      <p>양이온 Na⁺와 음이온 Cl⁻가 전기적 인력으로 끌어당겨 이룬 결합 → <b class="blank" data-n="8" data-step="1">이온 결합</b></p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>(−)극으로는 양이온이, (+)극으로는 음이온이 끌려갑니다. 나트륨과 염소가 각 극에서 생기는 것도 이온이 있다는 증거예요.</p>
+    <p data-at="1">빈칸 8번, 이온 결합.</p>
+  </aside>
+</section>
+
+<!-- 8 옥텟 규칙 -->
+<section class="slide" id="s-octet" data-title="원자는 왜 결합할까" data-part="③ 결합의 종류">
+  <p class="kicker">③ 원자가 결합하는 까닭</p>
+  <h2>가장 바깥 전자 껍질을 채우려 한다</h2>
+  <svg viewBox="0 0 1400 310" width="1400" height="310" aria-label="네온과 아르곤 원자의 전자 배치 모형: 가장 바깥 껍질에 전자 8개">
+    <g transform="translate(400 140)">
+      <circle r="18" fill="#495057"/><circle r="55" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="100" fill="none" stroke="#adb5bd" stroke-width="3"/>
+      <g fill="#1462d8"><circle cx="55" cy="0" r="9"/><circle cx="-55" cy="0" r="9"/>
+        <circle cx="100" cy="0" r="9"/><circle cx="-100" cy="0" r="9"/><circle cx="0" cy="100" r="9"/><circle cx="0" cy="-100" r="9"/><circle cx="71" cy="71" r="9"/><circle cx="-71" cy="71" r="9"/><circle cx="71" cy="-71" r="9"/><circle cx="-71" cy="-71" r="9"/></g>
+    </g>
+    <text x="400" y="300" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">네온(Ne) 2, 8</text>
+    <g transform="translate(1000 140)">
+      <circle r="18" fill="#495057"/><circle r="40" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="75" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="110" fill="none" stroke="#adb5bd" stroke-width="3"/>
+      <g fill="#1462d8"><circle cx="40" cy="0" r="8"/><circle cx="-40" cy="0" r="8"/>
+        <circle cx="75" cy="0" r="8"/><circle cx="-75" cy="0" r="8"/><circle cx="0" cy="75" r="8"/><circle cx="0" cy="-75" r="8"/><circle cx="53" cy="53" r="8"/><circle cx="-53" cy="53" r="8"/><circle cx="53" cy="-53" r="8"/><circle cx="-53" cy="-53" r="8"/>
+        <circle cx="110" cy="0" r="8"/><circle cx="-110" cy="0" r="8"/><circle cx="0" cy="110" r="8"/><circle cx="0" cy="-110" r="8"/><circle cx="78" cy="78" r="8"/><circle cx="-78" cy="78" r="8"/><circle cx="78" cy="-78" r="8"/><circle cx="-78" cy="-78" r="8"/></g>
+    </g>
+    <text x="1000" y="300" font-size="26" font-weight="900" text-anchor="middle" fill="#161b28">아르곤(Ar) 2, 8, 8</text>
+    <text x="1390" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 껍질 모형은 단순화한 그림 · 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="1">반응성이 거의 없는 <b class="blank" data-n="9" data-step="1">비활성 기체</b>는 가장 바깥 전자 껍질에 전자가 8개(헬륨은 2개)로 안정하다.</p>
+  <p data-step="2">다른 원자들도 전자를 주고받거나 함께 써서 가장 바깥 껍질에 전자 8개를 채우려 한다 → <b class="blank" data-n="10" data-step="2">옥텟 규칙</b></p>
+  <aside class="script">
+    <p>네온과 아르곤의 전자 배치입니다. 가장 바깥 껍질에 전자가 8개씩 있어요.</p>
+    <p data-at="1">빈칸 9번, 비활성 기체. 다른 원소와 거의 반응하지 않습니다.</p>
+    <p data-at="2">빈칸 10번, 옥텟 규칙. 옥텟은 8을 뜻합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 이온 결합 모형 -->
+<section class="slide" id="s-give" data-title="전자를 주고받는다" data-part="③ 결합의 종류">
+  <p class="kicker">③ 이온 결합 · 전자를 주고받는다</p>
+  <h2>나트륨은 주고, 염소는 받는다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="나트륨 원자가 가장 바깥 전자 1개를 염소 원자에게 주어 Na 양이온과 Cl 음이온이 되는 모형">
+    <defs><marker id="gv-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#d9302c"/></marker></defs>
+    <g transform="translate(330 130)"><circle r="16" fill="#69db7c"/><circle r="45" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="80" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="110" fill="none" stroke="#adb5bd" stroke-width="3" stroke-dasharray="6 6"/><circle cx="110" cy="0" r="10" fill="#d9302c"/></g>
+    <text x="330" y="270" font-size="24" font-weight="900" text-anchor="middle">Na (2, 8, 1)</text>
+    <path d="M450 110 C560 60 720 60 820 110" fill="none" stroke="#d9302c" stroke-width="5" marker-end="url(#gv-arr)" data-step="1"/>
+    <text x="635" y="60" font-size="24" font-weight="900" fill="#d9302c" text-anchor="middle" data-step="1">전자 1개</text>
+    <g transform="translate(1000 130)"><circle r="16" fill="#748ffc"/><circle r="45" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="80" fill="none" stroke="#adb5bd" stroke-width="3"/><circle r="110" fill="none" stroke="#adb5bd" stroke-width="3"/>
+      <g fill="#1462d8"><circle cx="110" cy="0" r="9"/><circle cx="0" cy="110" r="9"/><circle cx="0" cy="-110" r="9"/><circle cx="78" cy="78" r="9"/><circle cx="-78" cy="78" r="9"/><circle cx="78" cy="-78" r="9"/><circle cx="-78" cy="-78" r="9"/></g>
+      <circle cx="-110" cy="0" r="10" fill="#d9302c" data-step="1"/></g>
+    <text x="1000" y="270" font-size="24" font-weight="900" text-anchor="middle">Cl (2, 8, 7)</text>
+    <text x="1390" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 안쪽 껍질 전자는 생략 · 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="2">Na는 전자 1개를 잃어 Ne와 같은 배치의 <b class="blank" data-n="11" data-step="2">양이온</b> Na⁺, Cl은 전자 1개를 얻어 Ar와 같은 배치의 <b class="blank" data-n="12" data-step="2">음이온</b> Cl⁻이 된다.</p>
+  <p class="c-mute" data-step="3">두 이온이 정전기적 인력으로 끌어당겨 이온 결합을 이룬다.</p>
+  <aside class="script">
+    <p>나트륨은 가장 바깥 껍질에 전자가 1개, 염소는 7개입니다.</p>
+    <p data-at="1">나트륨의 전자 1개가 염소로 옮겨 갑니다.</p>
+    <p data-at="2">빈칸 11번, 양이온. 빈칸 12번, 음이온. 둘 다 비활성 기체와 같은 전자 배치가 됩니다.</p>
+    <p data-at="3">반대 전하끼리 끌어당기는 힘이 이온 결합입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 공유 결합 모형 -->
+<section class="slide" id="s-share" data-title="전자를 함께 쓴다" data-part="③ 결합의 종류">
+  <p class="kicker">③ 공유 결합 · 전자를 함께 쓴다</p>
+  <h2>물 분자: 산소와 수소가 전자쌍을 나눈다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="산소 원자와 수소 원자 2개의 바깥 껍질이 겹치며 전자쌍 2개를 함께 쓰는 물 분자 모형">
+    <g transform="translate(700 150)">
+      <circle r="95" fill="#ffe3e3" stroke="#d9302c" stroke-width="3"/>
+      <circle cx="-120" cy="70" r="55" fill="#f1f3f5" stroke="#868e96" stroke-width="3" opacity=".9"/>
+      <circle cx="120" cy="70" r="55" fill="#f1f3f5" stroke="#868e96" stroke-width="3" opacity=".9"/>
+      <circle r="16" fill="#d9302c"/><text y="-120" font-size="24" font-weight="900" text-anchor="middle" fill="#d9302c">O</text>
+      <text x="-135" y="98" font-size="28" font-weight="900" text-anchor="middle" fill="#495057">H</text><text x="135" y="98" font-size="28" font-weight="900" text-anchor="middle" fill="#495057">H</text>
+      <g fill="#1462d8"><circle cx="-30" cy="-85" r="9"/><circle cx="30" cy="-85" r="9"/><circle cx="-90" cy="-25" r="9"/><circle cx="90" cy="-25" r="9"/></g>
+      <g fill="#e8590c" data-step="1"><circle cx="-78" cy="52" r="9"/><circle cx="-62" cy="72" r="9"/><circle cx="78" cy="52" r="9"/><circle cx="62" cy="72" r="9"/></g>
+    </g>
+    <g font-size="22" font-weight="800" fill="#5f6b80"><text x="1000" y="110">● 파랑 = 산소의 다른 바깥 전자</text><text x="1000" y="145" fill="#e8590c" data-step="1">● 주황 = 함께 쓰는 전자쌍</text></g>
+    <text x="1390" y="20" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 전자 위치는 개념을 보이기 위한 그림입니다</text>
+  </svg>
+  <p data-step="2">원자들이 전자쌍을 함께 써서 이룬 결합 → <b class="blank" data-n="13" data-step="2">공유 결합</b> (O는 8개, H는 2개를 채운다)</p>
+  <aside class="script">
+    <p>산소는 바깥 전자가 6개라 2개가 더 필요하고, 수소는 1개라 1개가 더 필요합니다.</p>
+    <p data-at="1">겹친 곳의 전자쌍을 양쪽 원자가 함께 씁니다. 산소는 8개, 각 수소는 헬륨처럼 2개가 됩니다.</p>
+    <p data-at="2">빈칸 13번, 공유 결합. 물 분자는 이온이 아니라 공유 결합 분자라서 순수한 물에는 전류가 거의 흐르지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 고체 소금" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>고체 염화 나트륨에 전류가 흐르지 않는 까닭은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 고체 염화 나트륨에는 이온이 없기 때문이다</div>
+      <div class="opt right" data-step="1">㉡ 이온이 있지만 제자리에 묶여 움직이지 못하기 때문이다</div>
+      <div class="opt wrong" data-step="1">㉢ 물이 없으면 어떤 물질도 전류가 흐르지 않기 때문이다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉢은 용융 염화 나트륨에 전류가 흐르는 것으로 반박할 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">물을 전기 분해하면 (−)극에서 수소, (+)극에서 산소가 2 : 1 부피비로 생긴다 → 결합에 전자가 관여한다.</li>
+    <li data-k="2" data-step="1">염화 나트륨은 고체에서는 전류가 흐르지 않고, 용융·수용액에서는 이온이 움직여 흐른다 → 이온 결합의 증거.</li>
+    <li data-k="3" data-step="2">원자는 비활성 기체와 같은 전자 배치(옥텟 규칙)를 이루려고 결합한다.</li>
+    <li data-k="4" data-step="3">전자를 주고받으면 이온 결합, 전자쌍을 함께 쓰면 공유 결합이다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">첫 추리로 돌아가 네 가지의 답을 확인합니다: ㉠ 거의 안 흐름, ㉡ 안 흐름, ㉢ 흐름, ㉣ 안 흐름.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 물을 전기 분해해 (+)극에서 산소 10 mL가 모였다. (−)극의 수소는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">5 mL</div>
+        <div class="opt wrong" data-step="1">10 mL</div>
+        <div class="opt right" data-step="1">20 mL</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 전류가 흐르는 것을 모두 고르면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">용융 염화 나트륨</div>
+        <div class="opt wrong" data-step="2">설탕물</div>
+        <div class="opt right" data-step="2">염화 나트륨 수용액</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 수소 : 산소 = 2 : 1이라 20 mL.</p>
+    <p data-at="2">2번은 용융 염화 나트륨과 수용액. 설탕은 공유 결합 분자라 물에 녹아도 이온이 생기지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 (10분)</h3><p>마그네슘(Mg, 전자 배치 2, 8, 2)과 산소(O, 2, 6)가 이온 결합을 할 때, 각 원자가 전자를 몇 개 주고받아 어떤 이온이 되는지 전자 껍질 그림으로 나타내 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 전기 음성도와 결합의 극성</h3><p>공유 결합에서 전자쌍은 두 원자 사이에 똑같이 나뉠까요? 전자쌍을 끌어당기는 힘의 차이를 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>답: Mg는 전자 2개를 잃어 Mg²⁺(2, 8), O는 전자 2개를 얻어 O²⁻(2, 8)이 되어 둘 다 네온과 같은 배치가 됩니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

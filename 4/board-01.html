@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 몰 농도 (화학 Ⅳ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .fx { font-size: 46px; font-weight: 900; text-align: center; margin: 16px 0 6px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .calc { border-collapse: collapse; margin: 14px auto 0; font-size: 28px; }
+  .calc td, .calc th { border: 3px solid var(--line); padding: 10px 22px; text-align: center; }
+  .calc th { background: var(--soft); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="표선까지 용액을 채운 부피 플라스크와 녹아 있는 용질 입자">
+      <path d="M770 60 L770 230 C640 270 600 330 600 380 C600 450 680 480 800 480 C920 480 1000 450 1000 380 C1000 330 960 270 830 230 L830 60 Z" fill="#74c0fc" fill-opacity=".25" stroke="#ced4da" stroke-width="5"/>
+      <path d="M612 360 C620 430 690 470 800 470 C910 470 980 430 988 360 C960 300 900 268 830 248 L830 150 L770 150 L770 248 C700 268 640 300 612 360 Z" fill="#4dabf7" fill-opacity=".45"/>
+      <line x1="755" y1="150" x2="845" y2="150" stroke="#ffd43b" stroke-width="5"/>
+      <text x="870" y="158" fill="#ffd43b" font-size="24" font-weight="800">표선</text>
+      <g fill="#ffa94d"><circle cx="700" cy="400" r="12"/><circle cx="760" cy="350" r="12"/><circle cx="840" cy="420" r="12"/><circle cx="900" cy="370" r="12"/><circle cx="800" cy="300" r="12"/><circle cx="660" cy="350" r="12"/><circle cx="940" cy="420" r="12"/></g>
+      <rect x="760" y="36" width="80" height="30" rx="6" fill="#868e96"/>
+      <text x="1560" y="510" fill="#7b8598" font-size="17" text-anchor="end">⚠ 입자 크기는 크게 과장했습니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅳ 역동적인 화학 반응 · 01</p>
+    <h1>몰 농도</h1>
+    <p class="sub" data-step="1">‘물 1 L’가 아니라 ‘용액 1 L’</p>
+  </div>
+  <aside class="script">
+    <p>오늘부터 용액 속 반응을 다룹니다. 그 첫걸음은 용액이 얼마나 진한지를 몰로 나타내는 것입니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제의 ‘물’과 ‘용액’ 두 낱말의 차이가 오늘의 핵심입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="물 1 L에 녹이면?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>설탕을 물 1 L에 녹이면, 용액은 몇 L가 될까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>설탕 한 컵을 <b>물 1 L</b>에 넣고 모두 녹였습니다.</p>
+      <p class="mt">이 설탕물(용액)의 부피는 얼마일까요? 그리고 ‘용액 1 L 속 설탕의 양’을 구하려면 어떤 부피로 나눠야 할까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 정확히 1 L이다</div>
+        <div class="opt">㉡ 1 L와 다르다</div>
+        <div class="opt">㉢ 설탕이 녹으면 사라진다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>설탕물 이야기로 시작합니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">㉠을 고른 학생의 까닭을 칠판에 적어 둡니다. 오늘 이 생각을 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>용질·용매·용액</b><span>녹는 물질, 녹이는 물질, 그 둘이 섞인 것</span></div>
+    <div class="card"><b>몰 농도</b><span>용액 1 L 속 용질의 몰수</span></div>
+    <div class="card"><b>부피 플라스크</b><span>정해진 부피의 용액을 정확히 만드는 기구</span></div>
+    <div class="card"><b>묽히기</b><span>용매를 더해 농도를 낮추는 것</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 정의 -->
+<section class="slide" id="s-def" data-title="몰 농도의 뜻" data-part="① 몰 농도의 뜻">
+  <p class="kicker">① 몰 농도의 뜻 · 정의</p>
+  <h2>용액 1 L 속에 녹아 있는 용질의 몰수</h2>
+  <p class="fx" style="font-size:42px;font-weight:900;margin:26px 0 10px" data-step="1"><b class="blank" data-n="1" data-step="1">몰 농도</b>(M) = 용질의 몰수(mol) ÷ <span style="color:var(--red)">용액</span>의 부피(L)</p>
+  <p class="big center" data-step="2">단위: <b class="blank" data-n="2" data-step="2">mol/L</b> (기호 M)</p>
+  <p class="big center mt2" data-step="3">기준은 용매가 아니라 <b class="blank" data-n="3" data-step="3">용액</b>의 부피다</p>
+  <aside class="script">
+    <p>몰 농도의 정의입니다. 분자에 용질의 몰수, 분모에 부피.</p>
+    <p data-at="1">빈칸 1번, 몰 농도.</p>
+    <p data-at="2">빈칸 2번, mol/L. 간단히 M이라 쓰고 ‘몰’이라고 읽습니다.</p>
+    <p data-at="3">빈칸 3번, 용액. 분모의 부피에 빨간 밑줄을 긋게 합니다. 물(용매)의 부피가 아닙니다.</p>
+  </aside>
+</section>
+
+<!-- 5 계산 -->
+<section class="slide soft" id="s-calc" data-title="몰 농도 계산" data-part="① 몰 농도의 뜻">
+  <p class="kicker">① 몰 농도의 뜻 · 계산하기</p>
+  <h2>NaOH 4.0 g을 녹여 500 mL 용액을 만들면?</h2>
+  <table class="calc">
+    <tr><th>단계</th><th>계산</th></tr>
+    <tr data-step="1"><td>① 용질의 몰수</td><td>4.0 g ÷ 40 g/mol = <b class="blank" data-n="4" data-step="1">0.10</b> mol</td></tr>
+    <tr data-step="2"><td>② 부피를 L로</td><td>500 mL = 0.500 L</td></tr>
+    <tr data-step="3"><td>③ 몰 농도</td><td>0.10 mol ÷ 0.500 L = <b class="blank" data-n="5" data-step="3">0.20</b> M</td></tr>
+  </table>
+  <p class="big center" style="margin-top:36px" data-step="3">거꾸로 쓰면 &nbsp; 용질의 몰수 = 몰 농도 × 용액의 부피(L)</p>
+  <aside class="script">
+    <p>NaOH의 화학식량은 40입니다. 세 단계로 풉니다.</p>
+    <p data-at="1">빈칸 4번, 질량을 몰 질량으로 나눠 0.10 mol.</p>
+    <p data-at="2">mL를 L로 바꾸는 것을 빠뜨리지 않게 합니다.</p>
+    <p data-at="3">빈칸 5번, 0.20 M. 식을 거꾸로 쓰면 몰수를 구하는 식이 되고, 다음 시간 중화 반응 계산에 계속 씁니다.</p>
+  </aside>
+</section>
+
+<!-- 6 같은 몰수, 다른 부피 -->
+<section class="slide" id="s-same" data-title="같은 몰수, 다른 부피" data-part="① 몰 농도의 뜻">
+  <p class="kicker">① 몰 농도의 뜻 · 그림으로 보기</p>
+  <h2>용질 0.10 mol을 서로 다른 부피의 용액으로</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="같은 수의 용질 입자가 100 mL 용액에서는 빽빽하고 1 L 용액에서는 듬성듬성하다">
+      <g>
+        <rect x="280" y="140" width="160" height="140" fill="#a5d8ff" stroke="#495057" stroke-width="4"/>
+        <g fill="#e8590c"><circle cx="310" cy="170" r="10"/><circle cx="350" cy="180" r="10"/><circle cx="400" cy="165" r="10"/><circle cx="320" cy="220" r="10"/><circle cx="370" cy="230" r="10"/><circle cx="415" cy="215" r="10"/><circle cx="335" cy="260" r="10"/><circle cx="395" cy="262" r="10"/></g>
+        <text x="360" y="120" font-size="26" font-weight="800" fill="#343a40" text-anchor="middle">용액 100 mL</text>
+      </g>
+      <g data-step="1">
+        <rect x="820" y="40" width="360" height="240" fill="#d0ebff" stroke="#495057" stroke-width="4"/>
+        <g fill="#e8590c"><circle cx="870" cy="80" r="10"/><circle cx="1010" cy="100" r="10"/><circle cx="1130" cy="70" r="10"/><circle cx="900" cy="170" r="10"/><circle cx="1060" cy="180" r="10"/><circle cx="960" cy="240" r="10"/><circle cx="1140" cy="230" r="10"/><circle cx="850" cy="250" r="10"/></g>
+        <text x="1000" y="28" font-size="26" font-weight="800" fill="#343a40" text-anchor="middle">용액 1 L</text>
+      </g>
+      <text x="1390" y="296" font-size="18" fill="#868e96" text-anchor="end">⚠ 입자 하나는 용질 여러 개를 나타낸 상징입니다</text>
+    </svg>
+  </div>
+  <div class="cols">
+    <p class="big center">0.10 mol ÷ 0.100 L = <b class="blank" data-n="6" data-step="0">1.0</b> M</p>
+    <p class="big center" data-step="1">0.10 mol ÷ 1.0 L = 0.10 M</p>
+  </div>
+  <aside class="script">
+    <p>같은 양의 용질이라도 용액의 부피가 다르면 농도가 달라집니다. 빈칸 6번, 100 mL에 녹이면 1.0 M.</p>
+    <p data-at="1">같은 입자를 1 L에 퍼뜨리면 10배 묽은 0.10 M. 부피가 10배가 되면 농도는 10분의 1입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 만드는 법 -->
+<section class="slide" id="s-make" data-title="부피 플라스크로 만들기" data-part="② 용액 만들기와 묽히기">
+  <p class="kicker">② 용액 만들기와 묽히기 · 실험 순서</p>
+  <h2>0.20 M NaOH 수용액 500 mL 만들기</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="저울로 4.0 g 재기, 비커에서 소량의 물에 녹이기, 부피 플라스크로 옮기고 비커를 헹군 물도 넣기, 표선까지 물 채우기, 마개 막고 흔들기">
+      <defs><marker id="mk-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <g font-size="22" font-weight="800" text-anchor="middle" fill="#343a40">
+        <g><rect x="40" y="150" width="180" height="40" rx="6" fill="#ced4da"/><rect x="90" y="120" width="80" height="30" fill="#f8f9fa" stroke="#495057" stroke-width="3"/><text x="130" y="240">① 4.0 g 재기</text></g>
+        <g data-step="1"><path d="M230 160 L290 160" stroke="#495057" stroke-width="5" marker-end="url(#mk-ar)"/><path d="M320 100 L320 200 L420 200 L420 100" fill="#d0ebff" stroke="#495057" stroke-width="4"/><text x="370" y="240">② 소량의 물에</text><text x="370" y="268">녹이기</text></g>
+        <g data-step="2"><path d="M440 160 L500 160" stroke="#495057" stroke-width="5" marker-end="url(#mk-ar)"/>
+          <path d="M600 60 L600 130 C550 145 530 170 530 190 C530 215 560 225 600 225 L620 225 C660 225 690 215 690 190 C690 170 670 145 620 130 L620 60 Z" fill="#d0ebff" stroke="#495057" stroke-width="4"/><text x="610" y="258">③ 옮기고</text><text x="610" y="284">헹군 물도 넣기</text></g>
+        <g data-step="3"><path d="M710 160 L770 160" stroke="#495057" stroke-width="5" marker-end="url(#mk-ar)"/>
+          <path d="M870 60 L870 130 C820 145 800 170 800 190 C800 215 830 225 870 225 L890 225 C930 225 960 215 960 190 C960 170 940 145 890 130 L890 60 Z" fill="#74c0fc" stroke="#495057" stroke-width="4"/>
+          <line x1="860" y1="90" x2="900" y2="90" stroke="#e8590c" stroke-width="5"/><text x="940" y="96" font-size="20" fill="#e8590c" text-anchor="start">표선</text><text x="880" y="258">④ 표선까지</text><text x="880" y="284">물 채우기</text></g>
+        <g data-step="4"><path d="M990 160 L1050 160" stroke="#495057" stroke-width="5" marker-end="url(#mk-ar)"/>
+          <path d="M1150 60 L1150 130 C1100 145 1080 170 1080 190 C1080 215 1110 225 1150 225 L1170 225 C1210 225 1240 215 1240 190 C1240 170 1220 145 1170 130 L1170 60 Z" fill="#74c0fc" stroke="#495057" stroke-width="4"/><rect x="1140" y="44" width="40" height="20" rx="4" fill="#868e96"/>
+          <text x="1160" y="258">⑤ 마개 막고</text><text x="1160" y="284">뒤집어 섞기</text></g>
+      </g>
+    </svg>
+  </div>
+  <p class="center" style="margin-top:26px" data-step="2">정해진 부피의 용액을 정확히 만드는 기구 → <b class="blank" data-n="7" data-step="2">부피 플라스크</b> (500 mL용)</p>
+  <p class="big center" data-step="3">용액의 아랫면이 <b class="blank" data-n="8" data-step="3">표선</b>에 닿을 때까지 물을 채운다</p>
+  <aside class="script">
+    <p>앞에서 계산한 0.20 M 500 mL를 실제로 만드는 순서입니다.</p>
+    <p data-at="1">먼저 비커에서 적은 양의 물에 녹입니다. NaOH는 녹을 때 열이 나니 식힌 뒤 옮기게 합니다.</p>
+    <p data-at="2">빈칸 7번, 부피 플라스크로 옮기고, 비커에 남은 용질까지 헹군 물로 넣어 줍니다.</p>
+    <p data-at="3">빈칸 8번, 표선. 눈높이를 맞춰 용액의 오목한 아랫면이 표선에 닿게 합니다. ‘물 500 mL를 붓는 것’이 아니라 ‘용액이 500 mL가 되게 채우는 것’이에요.</p>
+    <p data-at="4">마개를 막고 여러 번 뒤집어 고르게 섞습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 확인 -->
+<section class="slide" id="s-check1" data-title="어떻게 만들어야 할까" data-part="② 용액 만들기와 묽히기">
+  <p class="kicker">② 용액 만들기와 묽히기 · 확인</p>
+  <h2>1.0 M 포도당 용액 1 L 만들기, 옳은 방법은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 포도당 1 mol을 물 1 L에 녹인다</div>
+    <div class="opt right" data-step="1">② 포도당 1 mol을 녹인 뒤 용액이 1 L가 되도록 물을 채운다</div>
+    <div class="opt wrong" data-step="1">③ 포도당 1 g을 물 1 L에 녹인다</div>
+  </div>
+  <p class="why mt" data-step="2">물 1 L에 녹이면 용액의 부피는 1 L와 달라집니다. 몰 농도는 ‘용액’의 부피가 기준입니다.</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다. 30초 동안 짝과 이야기하게 합니다.</p>
+    <p data-at="1">정답은 ②. ①이 첫 추리 ㉠의 생각입니다. 용질이 녹으면 부피가 변하므로 ‘물 1 L’에 녹인 용액은 1 L가 아닙니다.</p>
+    <p data-at="2">③은 몰과 질량(g)을 혼동한 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 묽히기 -->
+<section class="slide soft" id="s-dilute" data-title="묽혀도 변하지 않는 것" data-part="② 용액 만들기와 묽히기">
+  <p class="kicker">② 용액 만들기와 묽히기 · 묽히기</p>
+  <h2>1.0 M 100 mL를 묽혀 500 mL로 만들면?</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="묽히기 전후 용질 입자 수는 같고 부피만 커진다">
+      <defs><marker id="dl-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <rect x="300" y="110" width="140" height="120" fill="#74c0fc" stroke="#495057" stroke-width="4"/>
+      <g fill="#e8590c"><circle cx="330" cy="140" r="9"/><circle cx="370" cy="150" r="9"/><circle cx="410" cy="135" r="9"/><circle cx="340" cy="190" r="9"/><circle cx="390" cy="200" r="9"/><circle cx="420" cy="180" r="9"/></g>
+      <text x="370" y="96" font-size="24" font-weight="800" fill="#343a40" text-anchor="middle">1.0 M · 100 mL</text>
+      <g data-step="1"><path d="M470 170 L760 170" stroke="#495057" stroke-width="6" marker-end="url(#dl-ar)"/><text x="615" y="155" font-size="24" font-weight="800" fill="#1971c2" text-anchor="middle">물을 더한다</text>
+        <rect x="800" y="30" width="300" height="200" fill="#d0ebff" stroke="#495057" stroke-width="4"/>
+        <g fill="#e8590c"><circle cx="840" cy="70" r="9"/><circle cx="960" cy="90" r="9"/><circle cx="1060" cy="60" r="9"/><circle cx="880" cy="170" r="9"/><circle cx="1000" cy="180" r="9"/><circle cx="1070" cy="140" r="9"/></g>
+        <text x="950" y="22" font-size="24" font-weight="800" fill="#343a40" text-anchor="middle">? M · 500 mL</text></g>
+    </svg>
+  </div>
+  <p class="center" data-step="1">입자 수가 그대로 → 묽혀도 용질의 <b class="blank" data-n="9" data-step="1">몰수</b>는 변하지 않는다</p>
+  <p class="big center" data-step="2"><b class="blank" data-n="10" data-step="2">M₁V₁ = M₂V₂</b> &nbsp; → &nbsp; 1.0 × 100 = M₂ × 500 &nbsp; → &nbsp; M₂ = 0.20 M</p>
+  <aside class="script">
+    <p>진한 용액에 물만 더하는 묽히기입니다. 입자 수를 세어 보게 합니다.</p>
+    <p data-at="1">빈칸 9번, 몰수. 입자는 그대로, 부피만 커졌습니다. 처음 몰수는 1.0 × 0.100 = 0.10 mol입니다.</p>
+    <p data-at="2">빈칸 10번, M₁V₁ = M₂V₂. 묽히기 전후 몰수가 같다는 식이에요. 부피가 5배가 되니 농도는 5분의 1, 0.20 M입니다. 이 식에서는 양쪽 부피 단위만 같으면 mL로 써도 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 10 생리 식염수 -->
+<section class="slide" id="s-saline" data-title="생리 식염수의 몰 농도" data-part="② 용액 만들기와 묽히기">
+  <p class="kicker">② 용액 만들기와 묽히기 · 생활 속 용액</p>
+  <h2>0.9 % 생리 식염수를 몰 농도로 바꾸면</h2>
+  <table class="calc">
+    <tr><th>단계</th><th>계산</th></tr>
+    <tr data-step="1"><td>① 용액 1 L 속 NaCl</td><td>약 <b class="blank" data-n="11" data-step="1">9</b> g (0.9 %, 용액 100 mL에 0.9 g으로 볼 때)</td></tr>
+    <tr data-step="2"><td>② 몰수</td><td>9 g ÷ 58.5 g/mol ≈ 0.154 mol</td></tr>
+    <tr data-step="3"><td>③ 몰 농도</td><td>약 <b class="blank" data-n="12" data-step="3">0.15</b> M</td></tr>
+  </table>
+  <p class="big center" style="margin-top:36px" data-step="3">% 농도는 질량, 몰 농도는 입자의 ‘개수’를 센다</p>
+  <p class="note">NaCl의 화학식량은 약 58.5입니다. % 농도의 기준(질량·부피)은 표시 방법에 따라 다를 수 있습니다.</p>
+  <aside class="script">
+    <p>병원에서 쓰는 생리 식염수의 표시 0.9 %를 몰 농도로 바꿔 봅니다.</p>
+    <p data-at="1">빈칸 11번, 용액 100 mL에 0.9 g이면 1 L에는 약 9 g입니다.</p>
+    <p data-at="2">NaCl의 화학식량 58.5로 나누면 약 0.154 mol.</p>
+    <p data-at="3">빈칸 12번, 약 0.15 M. 반응에서는 입자 수가 중요하므로 화학에서는 몰 농도를 씁니다.</p>
+  </aside>
+</section>
+
+<!-- 11 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>‘물 1 L’가 아니라 ‘용액 1 L’</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">몰 농도(M)는 용액 1 L 속에 녹아 있는 용질의 몰수이다(mol/L).</li>
+    <li data-k="2" data-step="2">용질의 몰수 = 몰 농도 × 용액의 부피(L).</li>
+    <li data-k="3" data-step="3">일정한 몰 농도의 용액은 용질을 녹인 뒤 부피 플라스크의 표선까지 물을 채워 만든다.</li>
+    <li data-k="4" data-step="4">용액을 묽혀도 용질의 몰수는 변하지 않는다(M₁V₁ = M₂V₂).</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">정의, 첫 추리의 답.</p>
+    <p data-at="2">계산의 기본 식.</p>
+    <p data-at="3">만드는 법.</p>
+    <p data-at="4">묽히기.</p>
+  </aside>
+</section>
+
+<!-- 12 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 0.50 M 수용액 200 mL에 녹아 있는 용질의 몰수는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 0.010 mol</div>
+        <div class="opt right" data-step="1">㉡ 0.10 mol</div>
+        <div class="opt wrong" data-step="1">㉢ 100 mol</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 2.0 M 50 mL를 묽혀 200 mL로 만든 용액의 몰 농도는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 0.50 M</div>
+        <div class="opt wrong" data-step="2">㉡ 2.0 M</div>
+        <div class="opt wrong" data-step="2">㉢ 8.0 M</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 0.50 × 0.200 = 0.10 mol. ㉢은 mL를 L로 바꾸지 않은 답입니다.</p>
+    <p data-at="2">2번은 ㉠. 2.0 × 50 = M₂ × 200, M₂ = 0.50 M. ㉢은 거꾸로 곱한 답입니다.</p>
+  </aside>
+</section>
+
+<!-- 13 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 실험 계획서 쓰기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 과제</h3><p>0.10 M 포도당(C₆H₁₂O₆, 180 g/mol) 수용액 250 mL를 만드는 실험 계획을 세워 봅시다. 필요한 포도당의 질량, 쓸 기구, 순서와 주의할 점을 적고 다른 모둠과 바꿔 검토합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 물의 자동 이온화와 pH</h3><p>순수한 물에도 이온이 있을까요? 수소 이온의 몰 농도를 pH로 나타냅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 실험 계획서를 씁니다. 0.10 × 0.250 = 0.025 mol, 0.025 × 180 = 4.5 g이 나와야 합니다. 250 mL 부피 플라스크를 고르는지, ‘물 250 mL에 녹인다’고 쓰지 않는지 서로 검토하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

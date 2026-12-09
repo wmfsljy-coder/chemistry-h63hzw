@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 몰 농도 (화학 Ⅳ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 · Ⅳ 역동적인 화학 반응 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 몰 농도</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~12)</p>
+
+  <h2>① 몰 농도의 뜻</h2>
+  <p><span class="formula"><b class="blank" data-n="1">몰 농도</b>(M) = 용질의 몰수(mol) ÷ 용액의 부피(L)</span> &nbsp; 단위: <b class="blank" data-n="2">mol/L</b></p>
+  <ul>
+    <li>기준은 용매(물)가 아니라 <b class="blank" data-n="3">용액</b>의 부피다. 용질의 몰수 = 몰 농도 × 용액의 부피(L)</li>
+  </ul>
+  <table>
+    <tr><th>NaOH(40 g/mol) 4.0 g → 500 mL 용액</th><th>계산</th></tr>
+    <tr><td>① 용질의 몰수</td><td>4.0 ÷ 40 = <b class="blank" data-n="4">0.10</b> mol</td></tr>
+    <tr><td>② 부피</td><td>500 mL = 0.500 L</td></tr>
+    <tr><td>③ 몰 농도</td><td>0.10 ÷ 0.500 = <b class="blank" data-n="5">0.20</b> M</td></tr>
+  </table>
+  <ul>
+    <li>같은 0.10 mol이라도 용액 100 mL이면 <b class="blank" data-n="6">1.0</b> M, 용액 1 L이면 0.10 M</li>
+  </ul>
+
+  <h2>② 용액 만들기와 묽히기</h2>
+  <ul>
+    <li>만드는 순서: 용질의 질량 재기 → 비커에서 적은 양의 물에 녹이기 → <b class="blank" data-n="7">부피 플라스크</b>로 옮기고 헹군 물도 넣기 → 용액의 아랫면이 <b class="blank" data-n="8">표선</b>에 닿을 때까지 물 채우기 → 마개 막고 뒤집어 섞기</li>
+    <li>‘물 1 L에 녹인다’가 아니라 ‘용액이 1 L가 되게 채운다’.</li>
+    <li>묽혀도 용질의 <b class="blank" data-n="9">몰수</b>는 변하지 않는다 → <b class="blank" data-n="10">M₁V₁ = M₂V₂</b> &nbsp; 예) 1.0 M 100 mL → 500 mL: 0.20 M</li>
+    <li>0.9 % 생리 식염수: 용액 1 L에 NaCl 약 <b class="blank" data-n="11">9</b> g → 9 ÷ 58.5 ≈ 0.154 mol → 약 <b class="blank" data-n="12">0.15</b> M</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 0.50 M 수용액 200 mL에 녹아 있는 용질의 몰수는? <span class="ans">→ ㉡</span> &nbsp; ㉠ 0.010 mol &nbsp; ㉡ 0.10 mol &nbsp; ㉢ 100 mol</p>
+    <p>2. 2.0 M 50 mL를 묽혀 200 mL로 만든 용액의 몰 농도는? <span class="ans">→ ㉠</span> &nbsp; ㉠ 0.50 M &nbsp; ㉡ 2.0 M &nbsp; ㉢ 8.0 M</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“포도당 1 mol을 물 1 L에 녹이면 1.0 M이다”라는 말을 오늘 배운 낱말 두 개 이상을 넣어 바로잡으세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-01.html · 화학 Ⅳ 01 몰 농도</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

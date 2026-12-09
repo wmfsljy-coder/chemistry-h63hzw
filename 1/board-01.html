@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학과 우리 생활 (화학 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
+  .chips span { font-size: 30px; font-weight: 800; padding: 12px 22px; border-radius: 16px; background: #fff; border: 3px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="공기 중 질소 분자가 암모니아가 되어 비료를 거쳐 밀밭으로 이어지는 그림">
+      <defs><marker id="cv-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g transform="translate(230 250)"><circle cx="-26" cy="0" r="34" fill="#4dabf7"/><circle cx="26" cy="0" r="34" fill="#4dabf7"/><text x="0" y="80" fill="#a5d8ff" font-size="26" font-weight="800" text-anchor="middle">공기 속 질소</text></g>
+      <line x1="320" y1="250" x2="500" y2="250" stroke="#ffd43b" stroke-width="8" marker-end="url(#cv-arr)"/>
+      <g transform="translate(640 250)"><circle cx="0" cy="0" r="38" fill="#4dabf7"/><circle cx="-50" cy="34" r="22" fill="#f1f3f5"/><circle cx="50" cy="34" r="22" fill="#f1f3f5"/><circle cx="0" cy="-56" r="22" fill="#f1f3f5"/><text x="0" y="110" fill="#a5d8ff" font-size="26" font-weight="800" text-anchor="middle">암모니아</text></g>
+      <line x1="740" y1="250" x2="920" y2="250" stroke="#ffd43b" stroke-width="8" marker-end="url(#cv-arr)"/>
+      <rect x="950" y="190" width="120" height="140" rx="16" fill="#e9ecef"/><text x="1010" y="272" fill="#343a40" font-size="28" font-weight="900" text-anchor="middle">비료</text>
+      <line x1="1090" y1="250" x2="1210" y2="250" stroke="#ffd43b" stroke-width="8" marker-end="url(#cv-arr)"/>
+      <g stroke="#ffd43b" stroke-width="7" stroke-linecap="round"><line x1="1260" y1="330" x2="1260" y2="190"/><line x1="1320" y1="330" x2="1320" y2="170"/><line x1="1380" y1="330" x2="1380" y2="195"/><line x1="1440" y1="330" x2="1440" y2="180"/></g>
+      <text x="1350" y="380" fill="#ffe066" font-size="26" font-weight="800" text-anchor="middle">식량</text>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 분자와 원자의 크기는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅰ 화학의 언어 · 01</p>
+    <h1>화학과 우리 생활</h1>
+    <p class="sub" data-step="1">공기로 빵을 만들 수 있을까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 화학이 식량·의복·주거·에너지 문제를 어떻게 풀어 왔는지, 그리고 어떤 숙제를 남겼는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 화면에 번호가 열리면 받아 적게 합니다.</p>
+    <p data-at="1">부제가 엉뚱하게 들리지만 실제로 일어난 일이라고만 말하고, 수업 중간에 답합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="화학 물질은 어느 것?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>다음 가운데 ‘화학 물질’은 무엇일까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <div class="chips"><span>🚰 물</span><span>🧂 소금</span><span>🍎 사과</span><span>🧴 플라스틱 병</span><span>🌬️ 공기</span><span>💊 감기약</span></div>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>여섯 가지 가운데 화학 물질을 모두 고르고, 그렇게 고른 까닭을 한 문장으로 써 보세요.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>여섯 가지를 보여 주고 화학 물질을 모두 고르게 합니다. 손을 들어 몇 개를 골랐는지만 확인하고, 답은 주지 않습니다.</p>
+    <p>‘공장에서 만든 것만 화학 물질이다’, ‘천연 물질은 화학 물질이 아니다’ 같은 생각이 나오면 칠판 한쪽에 적어 두고 다음 장면에서 다시 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>화학</b><span>물질의 성질과 변화를 다루는 과학</span></div>
+    <div class="card"><b>하버-보슈 공정</b><span>공기 중 질소로 암모니아를 대량 합성</span></div>
+    <div class="card"><b>금속 제련</b><span>광석에서 금속을 뽑아내는 일</span></div>
+    <div class="card"><b>신소재</b><span>새로운 성질을 갖도록 만든 재료</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 화학과 화학 물질 -->
+<section class="slide" id="s-chem" data-title="모든 물질은 화학 물질" data-part="① 화학이란">
+  <p class="kicker">① 화학이 다루는 것</p>
+  <h2>물도, 사과도, 공기도 화학 물질이다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="물 분자, 소금 결정, 산소 분자를 원자 모형으로 나타낸 그림">
+    <g transform="translate(230 140)"><circle cx="0" cy="0" r="46" fill="#ff6b6b"/><circle cx="-52" cy="38" r="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="52" cy="38" r="28" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g>
+    <text x="230" y="260" font-size="28" font-weight="900" text-anchor="middle" fill="#161b28">물 H₂O</text>
+    <g transform="translate(700 140)">
+      <g fill="#748ffc"><circle cx="-60" cy="-40" r="26"/><circle cx="20" cy="-40" r="26"/><circle cx="-20" cy="20" r="26"/><circle cx="60" cy="20" r="26"/></g>
+      <g fill="#69db7c"><circle cx="-20" cy="-40" r="18"/><circle cx="60" cy="-40" r="18"/><circle cx="-60" cy="20" r="18"/><circle cx="20" cy="20" r="18"/></g>
+    </g>
+    <text x="700" y="260" font-size="28" font-weight="900" text-anchor="middle" fill="#161b28">소금 NaCl</text>
+    <g transform="translate(1170 140)"><circle cx="-30" cy="0" r="42" fill="#ff6b6b"/><circle cx="30" cy="0" r="42" fill="#ff6b6b"/></g>
+    <text x="1170" y="260" font-size="28" font-weight="900" text-anchor="middle" fill="#161b28">산소 O₂</text>
+    <text x="1390" y="296" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원자 모형의 크기와 색은 구별을 위해 정한 것입니다</text>
+  </svg>
+  <p data-step="1">물질의 성질과 변화를 다루는 과학 → <b class="blank" data-n="1" data-step="1">화학</b></p>
+  <p data-step="2">천연이든 인공이든 모든 물질은 원소로 이루어진 <b class="blank" data-n="2" data-step="2">화학 물질</b>이다. 해로운지는 종류와 양에 따라 다르다.</p>
+  <aside class="script">
+    <p>도입의 여섯 가지는 모두 원자로 이루어져 있습니다.</p>
+    <p data-at="1">빈칸 1번, 화학.</p>
+    <p data-at="2">빈칸 2번, 화학 물질. 여섯 가지 모두가 정답이었습니다. ‘화학 물질은 모두 인공이고 해롭다’, ‘천연 물질은 화학 물질이 아니다’를 바로잡습니다. 물도 너무 많이 마시면 해로울 수 있듯이 해로움은 종류와 양의 문제입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 하버-보슈 -->
+<section class="slide" id="s-haber" data-title="공기에서 암모니아를" data-part="② 식량 문제">
+  <p class="kicker">② 식량 문제 · 질소 비료가 모자라던 시대</p>
+  <h2>공기 속 질소로 암모니아를 만들다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="질소 분자 1개와 수소 분자 3개가 반응해 암모니아 분자 2개가 되는 모형">
+    <defs><marker id="hb-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g transform="translate(150 130)"><circle cx="-24" cy="0" r="32" fill="#4dabf7"/><circle cx="24" cy="0" r="32" fill="#4dabf7"/></g>
+    <text x="150" y="230" font-size="28" font-weight="900" text-anchor="middle">N₂</text>
+    <text x="260" y="142" font-size="40" font-weight="900" text-anchor="middle">+</text>
+    <g fill="#f1f3f5" stroke="#adb5bd" stroke-width="3">
+      <circle cx="330" cy="90" r="20"/><circle cx="366" cy="90" r="20"/>
+      <circle cx="430" cy="130" r="20"/><circle cx="466" cy="130" r="20"/>
+      <circle cx="530" cy="170" r="20"/><circle cx="566" cy="170" r="20"/>
+    </g>
+    <text x="450" y="230" font-size="28" font-weight="900" text-anchor="middle">3H₂</text>
+    <line x1="640" y1="122" x2="790" y2="122" stroke="#161b28" stroke-width="5" marker-end="url(#hb-arr)"/>
+    <line x1="790" y1="142" x2="640" y2="142" stroke="#161b28" stroke-width="5" marker-end="url(#hb-arr)"/>
+    <g transform="translate(940 130)"><circle cx="0" cy="0" r="34" fill="#4dabf7"/><circle cx="-44" cy="30" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="44" cy="30" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="0" cy="-50" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g>
+    <g transform="translate(1130 130)"><circle cx="0" cy="0" r="34" fill="#4dabf7"/><circle cx="-44" cy="30" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="44" cy="30" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="0" cy="-50" r="20" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g>
+    <text x="1035" y="230" font-size="28" font-weight="900" text-anchor="middle">2NH₃</text>
+    <g font-size="22" font-weight="800" fill="#5f6b80"><text x="1240" y="80">● 파랑 = N</text><text x="1240" y="115">○ 흰색 = H</text></g>
+    <text x="1390" y="292" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원자 크기는 실제 비율이 아닙니다 · ⇌ 는 양쪽으로 일어나는 반응</text>
+  </svg>
+  <p data-step="1">공기의 대부분을 차지하는 <b class="blank" data-n="3" data-step="1">질소</b>(N₂)와 <b class="blank" data-n="4" data-step="1">수소</b>(H₂)를 반응시켜</p>
+  <p data-step="2"><b class="blank" data-n="5" data-step="2">암모니아</b>(NH₃)를 합성한다 → 하버가 실험실에서 성공(1909년), 보슈가 공업적 대량 생산(1913년): 하버-보슈 공정</p>
+  <aside class="script">
+    <p>작물이 자라는 데 질소가 꼭 필요한데, 공기 속 질소 기체는 식물이 바로 쓰지 못합니다. 20세기 초에는 질소 비료의 원료가 모자라 걱정이 컸어요.</p>
+    <p data-at="1">빈칸 3번, 질소. 빈칸 4번, 수소. 반응식의 원자 수를 양쪽에서 세어 보게 합니다. 왼쪽 N 2개·H 6개, 오른쪽도 N 2개·H 6개입니다.</p>
+    <p data-at="2">빈칸 5번, 암모니아. ‘공기로 빵을 만든다’는 말이 여기서 나왔습니다. 계수를 맞추는 법은 03에서 자세히 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 6 비료와 식량 흐름 -->
+<section class="slide" id="s-food" data-title="암모니아에서 식량까지" data-part="② 식량 문제">
+  <p class="kicker">② 암모니아가 바꾼 것</p>
+  <h2>비료가 늘자 식량이 늘었다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="암모니아 합성, 질소 비료, 작물 생산 증가, 늘어난 인구를 먹여 살림의 흐름">
+    <defs><marker id="fd-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#5f6b80"/></marker></defs>
+    <g font-size="27" font-weight="900" text-anchor="middle">
+      <rect x="20" y="70" width="290" height="110" rx="24" fill="#e7f5ff"/><text x="165" y="134" fill="#1864ab">암모니아 합성</text>
+      <rect x="370" y="70" width="290" height="110" rx="24" fill="#fff4e6" data-step="1"/><text x="515" y="134" fill="#d9480f" data-step="1">질소 비료</text>
+      <rect x="720" y="70" width="290" height="110" rx="24" fill="#ebfbee" data-step="2"/><text x="865" y="134" fill="#2b8a3e" data-step="2">작물 생산 증가</text>
+      <rect x="1070" y="70" width="290" height="110" rx="24" fill="#f3f0ff" data-step="3"/><text x="1215" y="134" fill="#5f3dc4" data-step="3">늘어난 인구를 먹임</text>
+    </g>
+    <g stroke="#5f6b80" stroke-width="5" marker-end="url(#fd-arr)"><line x1="314" y1="125" x2="362" y2="125" data-step="1"/><line x1="664" y1="125" x2="712" y2="125" data-step="2"/><line x1="1014" y1="125" x2="1062" y2="125" data-step="3"/></g>
+  </svg>
+  <p data-step="1">암모니아로 <b class="blank" data-n="6" data-step="1">질소 비료</b>를 대량으로 만들게 되었다.</p>
+  <p data-step="3">작물 생산이 크게 늘어 20세기 인구 증가를 받쳐 준 <b class="blank" data-n="7" data-step="3">식량</b> 문제 해결의 바탕이 되었다.</p>
+  <aside class="script">
+    <p>화살표를 하나씩 엽니다.</p>
+    <p data-at="1">빈칸 6번, 질소 비료.</p>
+    <p data-at="2">비료가 넉넉해지자 같은 땅에서 거두는 곡식이 크게 늘었습니다.</p>
+    <p data-at="3">빈칸 7번, 식량. 오늘날에도 많은 사람이 합성 비료로 기른 곡식을 먹고 있습니다. 정확한 비율은 연구마다 어림이 다르니 숫자는 들지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 연표 -->
+<section class="slide" id="s-time" data-title="화학 기술 연표" data-part="③ 의복·주거·에너지">
+  <p class="kicker">③ 화학이 바꾼 생활 · 연표</p>
+  <h2>에너지에서 신소재까지</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="18세기 후반 증기 기관, 1886년 알루미늄 전기 분해 제련, 1907년 합성수지, 1913년 암모니아 공업 생산, 20세기 후반 이후 신소재의 연표">
+    <line x1="60" y1="170" x2="1340" y2="170" stroke="#161b28" stroke-width="5"/>
+    <g font-size="24" font-weight="900" text-anchor="middle">
+      <circle cx="140" cy="170" r="14" fill="#495057"/><text x="140" y="130" fill="#495057">18세기 후반</text><text x="140" y="220" fill="#161b28">증기 기관</text><text x="140" y="252" font-size="20" font-weight="700" fill="#5f6b80">연료의 연소 → 일</text>
+      <g data-step="1"><circle cx="440" cy="170" r="14" fill="#1462d8"/><text x="440" y="130" fill="#1462d8">1886년</text><text x="440" y="220" fill="#161b28">알루미늄 제련</text><text x="440" y="252" font-size="20" font-weight="700" fill="#5f6b80">전기 분해로 대량 생산</text></g>
+      <g data-step="2"><circle cx="720" cy="170" r="14" fill="#e8590c"/><text x="720" y="130" fill="#e8590c">1907년</text><text x="720" y="220" fill="#161b28">합성수지(플라스틱)</text><text x="720" y="252" font-size="20" font-weight="700" fill="#5f6b80">베이클라이트</text></g>
+      <g data-step="3"><circle cx="980" cy="170" r="14" fill="#2b8a3e"/><text x="980" y="130" fill="#2b8a3e">1913년</text><text x="980" y="220" fill="#161b28">암모니아 공업 생산</text><text x="980" y="252" font-size="20" font-weight="700" fill="#5f6b80">하버-보슈 공정</text></g>
+      <g data-step="4"><circle cx="1250" cy="170" r="14" fill="#5f3dc4"/><text x="1250" y="130" fill="#5f3dc4">20세기 후반~</text><text x="1250" y="220" fill="#161b28">신소재</text><text x="1250" y="252" font-size="20" font-weight="700" fill="#5f6b80">반도체·전지 재료 등</text></g>
+    </g>
+    <text x="1390" y="322" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 간격은 시간 비례가 아닙니다</text>
+  </svg>
+  <aside class="script">
+    <p>화학이 생활을 바꾼 일을 시간 순서로 놓아 봅니다. 증기 기관은 연료가 타는 화학 반응에서 얻은 열을 일로 바꾸었습니다.</p>
+    <p data-at="1">알루미늄은 다음 장면에서 자세히 봅니다.</p>
+    <p data-at="2">합성수지, 곧 플라스틱이 등장해 의복·생활용품이 바뀌었습니다.</p>
+    <p data-at="3">앞에서 본 암모니아 공업 생산입니다.</p>
+    <p data-at="4">지금은 새로운 성질을 갖도록 설계한 재료가 계속 나오고 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 알루미늄과 플라스틱 -->
+<section class="slide" id="s-metal" data-title="알루미늄과 플라스틱" data-part="③ 의복·주거·에너지">
+  <p class="kicker">③ 주거와 생활용품을 바꾼 재료</p>
+  <h2>귀하던 금속, 새로 만든 재료</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>🥫 알루미늄</h3>
+      <p>광석 속에 산소와 단단히 결합해 있어 뽑아내기 어려워 한때 매우 귀했다.</p>
+      <p class="mt" data-step="1"><b class="blank" data-n="8" data-step="1">전기 분해</b>로 대량 제련하게 되면서 값싸고 가벼운 금속 재료가 되었다.</p>
+    </div>
+    <div class="card" data-step="2">
+      <h3>🧴 합성 고분자</h3>
+      <p>작은 분자를 길게 이어 만든 <b class="blank" data-n="9" data-step="2">플라스틱</b>·합성 섬유가 가볍고 질긴 생활용품과 옷감이 되었다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>알루미늄은 지각에 많은 원소지만, 산소와 단단히 결합한 상태로 있어 금속으로 뽑아내기 어려웠습니다.</p>
+    <p data-at="1">빈칸 8번, 전기 분해. 전기 에너지로 결합을 끊어 금속을 얻습니다. 지금은 음료 캔·창틀·비행기 재료로 흔히 씁니다.</p>
+    <p data-at="2">빈칸 9번, 플라스틱. 나일론 같은 합성 섬유도 같은 원리로 만들었습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 신소재 -->
+<section class="slide" id="s-new" data-title="신소재" data-part="③ 의복·주거·에너지">
+  <p class="kicker">③ 오늘의 화학</p>
+  <h2>필요한 성질을 설계해 만든다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="스마트폰, 전지, 태양 전지판 아이콘과 각각에 필요한 재료의 성질">
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <rect x="80" y="30" width="360" height="190" rx="24" fill="#f3f0ff"/><text x="260" y="100" font-size="56">📱</text><text x="260" y="160" fill="#5f3dc4">반도체·디스플레이</text><text x="260" y="196" font-size="21" font-weight="700" fill="#5f6b80">전기를 정밀하게 조절</text>
+      <rect x="520" y="30" width="360" height="190" rx="24" fill="#ebfbee"/><text x="700" y="100" font-size="56">🔋</text><text x="700" y="160" fill="#2b8a3e">이차 전지 재료</text><text x="700" y="196" font-size="21" font-weight="700" fill="#5f6b80">에너지를 저장했다 꺼냄</text>
+      <rect x="960" y="30" width="360" height="190" rx="24" fill="#fff9db"/><text x="1140" y="100" font-size="56">☀️</text><text x="1140" y="160" fill="#e67700">태양 전지 재료</text><text x="1140" y="196" font-size="21" font-weight="700" fill="#5f6b80">빛을 전기로 바꿈</text>
+    </g>
+  </svg>
+  <p data-step="1">필요한 성질을 갖도록 새로 만든 재료 → <b class="blank" data-n="10" data-step="1">신소재</b></p>
+  <aside class="script">
+    <p>오늘날 화학은 쓰임에 맞는 성질을 먼저 정하고 그에 맞는 물질을 설계합니다.</p>
+    <p data-at="1">빈칸 10번, 신소재. 에너지 문제를 풀 열쇠도 이런 재료에서 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 10 빛과 그림자 -->
+<section class="slide soft" id="s-shadow" data-title="화학의 빛과 그림자" data-part="④ 지속가능성">
+  <p class="kicker">④ 성과 뒤의 숙제</p>
+  <h2>편리함에는 대가가 따랐다</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>남은 숙제의 예</h3>
+      <p>쓰고 남은 비료가 하천·호수로 흘러들어 물이 오염된다.</p>
+      <p class="mt">썩지 않는 플라스틱 쓰레기가 바다에 쌓인다.</p>
+      <p class="mt" data-step="1">→ <b class="blank" data-n="11" data-step="1">환경 오염</b></p>
+    </div>
+    <div class="card yel" data-step="2">
+      <h3>앞으로의 화학</h3>
+      <p>지금의 필요를 채우면서 미래 세대의 몫을 해치지 않도록 → <b class="blank" data-n="12" data-step="2">지속가능성</b>을 함께 고려한다.</p>
+      <p class="mt c-mute">예) 썩는 플라스틱, 재활용, 비료를 알맞게 쓰기</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>화학의 성과에는 부작용도 따랐습니다.</p>
+    <p data-at="1">빈칸 11번, 환경 오염.</p>
+    <p data-at="2">빈칸 12번, 지속가능성. 문제를 풀 방법을 찾는 것도 다시 화학의 몫이라는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 천연 물질은?" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>“천연 물질은 화학 물질이 아니다.” 맞을까?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 맞다. 화학 물질은 공장에서 만든 것만 말한다</div>
+      <div class="opt right" data-step="1">㉡ 틀리다. 천연이든 인공이든 모든 물질은 화학 물질이다</div>
+      <div class="opt wrong" data-step="1">㉢ 틀리다. 천연 물질은 모두 해롭지 않으므로 화학 물질과 다르다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. ㉢은 해로움을 출처로 판단하는 오개념입니다. 독버섯도 천연 물질입니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">화학은 물질의 성질과 변화를 다루며, 천연이든 인공이든 모든 물질은 화학 물질이다.</li>
+    <li data-k="2" data-step="1">하버-보슈 공정(N₂ + 3H₂ ⇌ 2NH₃)으로 질소 비료가 늘어 식량 생산이 크게 늘었다.</li>
+    <li data-k="3" data-step="2">전기 분해로 제련한 알루미늄, 플라스틱, 신소재가 의복·주거·에너지를 바꾸었다.</li>
+    <li data-k="4" data-step="3">환경 오염 같은 부작용도 있어 지속가능성을 함께 고려해야 한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">부제 질문 ‘공기로 빵을 만들 수 있을까’에 이제 답할 수 있는지 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 암모니아 합성 반응 N₂ + 3H₂ ⇌ 2NH₃ 에서 반응물을 모두 고르면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">N₂</div>
+        <div class="opt right" data-step="1">H₂</div>
+        <div class="opt wrong" data-step="1">NH₃</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 알루미늄이 값싼 금속이 된 까닭은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">땅속에서 순수한 금속으로 많이 발견되어서</div>
+        <div class="opt right" data-step="2">전기 분해로 대량 제련할 수 있게 되어서</div>
+        <div class="opt wrong" data-step="2">플라스틱으로 바꿔 만들 수 있어서</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 N₂와 H₂. NH₃는 생성물입니다.</p>
+    <p data-at="2">2번은 전기 분해로 대량 제련하게 되었기 때문입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>교실에서 화학 찾기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동 (10분)</h3><p>교실과 가방 속 물건 다섯 가지를 골라, 화학이 없었다면 무엇으로 만들었을지, 그 물건을 만드는 데 쓰인 화학 기술이 남긴 숙제는 무엇인지 표로 정리해 발표해 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 물질 양의 단위, 몰</h3><p>보이지 않을 만큼 작은 입자를 어떻게 셀까요? 달걀을 ‘판’으로 세듯 입자를 묶어 세는 단위를 배웁니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 모둠 활동을 합니다. 발표할 때 ‘천연’, ‘인공’이라는 말 대신 ‘어떤 물질로 이루어졌는가’로 말하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

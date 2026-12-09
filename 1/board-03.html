@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 반응의 양적 관계 (화학 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .bar button[title^="이 소단원 시뮬레이션"] { display: none; } /* 칠판모드 전용 과목: 이야기 화면이 없어 시연 단추를 숨김 */
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="가스레인지 불꽃 위에서 메테인과 산소가 이산화 탄소와 물로 바뀌는 모습">
+      <defs><radialGradient id="cv-flame" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#a5d8ff"/><stop offset=".6" stop-color="#4dabf7"/><stop offset="1" stop-color="#1864ab" stop-opacity="0"/></radialGradient></defs>
+      <rect x="560" y="380" width="480" height="30" rx="10" fill="#495057"/>
+      <g fill="url(#cv-flame)"><path d="M640 380 C620 320 660 300 650 250 C690 290 700 330 680 380 Z"/><path d="M760 380 C735 300 780 280 770 210 C820 270 830 330 800 380 Z"/><path d="M890 380 C870 320 905 300 900 250 C940 290 950 330 930 380 Z"/></g>
+      <g transform="translate(260 230)"><circle cx="0" cy="0" r="36" fill="#495057"/><circle cx="-44" cy="-30" r="20" fill="#f1f3f5"/><circle cx="44" cy="-30" r="20" fill="#f1f3f5"/><circle cx="-44" cy="34" r="20" fill="#f1f3f5"/><circle cx="44" cy="34" r="20" fill="#f1f3f5"/><text x="0" y="100" fill="#ced4da" font-size="26" font-weight="800" text-anchor="middle">CH₄</text></g>
+      <g transform="translate(1300 200)"><circle cx="0" cy="0" r="34" fill="#495057"/><circle cx="-64" cy="0" r="30" fill="#ff6b6b"/><circle cx="64" cy="0" r="30" fill="#ff6b6b"/><text x="0" y="80" fill="#ced4da" font-size="26" font-weight="800" text-anchor="middle">CO₂</text></g>
+      <g transform="translate(1300 340)"><circle cx="0" cy="0" r="30" fill="#ff6b6b"/><circle cx="-36" cy="26" r="18" fill="#f1f3f5"/><circle cx="36" cy="26" r="18" fill="#f1f3f5"/><text x="0" y="80" fill="#ced4da" font-size="26" font-weight="800" text-anchor="middle">H₂O</text></g>
+      <text x="1560" y="40" fill="#7b8598" font-size="17" text-anchor="end">⚠ 원자 크기는 실제 비율이 아닙니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅰ 화학의 언어 · 03</p>
+    <h1>화학 반응의 양적 관계</h1>
+    <p class="sub" data-step="1">반응식 하나로 질량까지 계산할 수 있을까</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 화학 반응식을 쓰고, 그 반응식으로 반응하는 물질의 양을 계산합니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">지난 시간의 몰이 오늘의 열쇠라고만 말합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="산소는 몇 g 필요할까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>메테인 16 g이 모두 타려면 산소는 몇 g?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p class="formula">CH₄ + 2O₂ → CO₂ + 2H₂O</p>
+      <p class="mt">가스레인지 연료인 메테인(CH₄)이 산소와 반응해 이산화 탄소와 물이 된다.</p>
+    </div>
+    <div class="card yel">
+      <h3>첫 추리</h3>
+      <p>반응식에서 O₂ 앞의 숫자가 2이다. 메테인 16 g이 모두 타는 데 필요한 산소는 32 g일까? 그렇게 생각한 까닭은?</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>계수 2를 보고 ‘질량이 2배’라고 생각하는 학생이 많습니다. 손을 들어 ‘맞다’, ‘아니다’만 확인하고 답은 주지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>화학 반응식</b><span>반응을 화학식과 계수로 나타낸 식</span></div>
+    <div class="card"><b>몰수비</b><span>계수가 알려 주는 반응의 비율</span></div>
+    <div class="card"><b>질량 보존</b><span>반응 전후 전체 질량은 같다</span></div>
+    <div class="card"><b>한계 반응물</b><span>먼저 다 써서 생성물의 양을 정하는 물질</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 반응식 읽기 -->
+<section class="slide" id="s-read" data-title="화학 반응식 읽기" data-part="① 반응식">
+  <p class="kicker">① 화학 반응식의 구조</p>
+  <h2>화살표 왼쪽과 오른쪽</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="반응식 CH4 더하기 2O2 화살표 CO2 더하기 2H2O 에서 왼쪽은 반응물, 오른쪽은 생성물로 묶은 그림">
+    <defs><marker id="rd-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g font-size="60" font-weight="900" text-anchor="middle" fill="#161b28"><text x="430" y="120">CH₄ + 2O₂</text><text x="700" y="120">→</text><text x="985" y="120">CO₂ + 2H₂O</text></g>
+    <rect x="235" y="50" width="390" height="100" rx="20" fill="none" stroke="#1462d8" stroke-width="5" data-step="1"/>
+    <rect x="775" y="50" width="420" height="100" rx="20" fill="none" stroke="#2b8a3e" stroke-width="5" data-step="2"/>
+    <text x="430" y="200" font-size="30" font-weight="900" text-anchor="middle" fill="#1462d8" data-step="1">반응 전 물질</text>
+    <text x="985" y="200" font-size="30" font-weight="900" text-anchor="middle" fill="#2b8a3e" data-step="2">반응 후 물질</text>
+  </svg>
+  <p data-step="1">화살표 왼쪽, 반응하는 물질 → <b class="blank" data-n="1" data-step="1">반응물</b></p>
+  <p data-step="2">화살표 오른쪽, 새로 생긴 물질 → <b class="blank" data-n="2" data-step="2">생성물</b></p>
+  <aside class="script">
+    <p>화학 반응식은 반응을 화학식으로 나타낸 식입니다.</p>
+    <p data-at="1">빈칸 1번, 반응물.</p>
+    <p data-at="2">빈칸 2번, 생성물. 화학식 앞의 숫자는 다음 장면에서 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 5 원자 수 맞추기 -->
+<section class="slide" id="s-bal" data-title="원자 수 맞추기" data-part="① 반응식">
+  <p class="kicker">① 원자를 세어 숫자를 맞춘다</p>
+  <h2>반응 전후 원자의 종류와 수는 같다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="메테인 1개와 산소 분자 2개가 이산화 탄소 1개와 물 2개가 되는 원자 모형">
+    <defs><marker id="bl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#161b28"/></marker></defs>
+    <g transform="translate(130 120)"><circle cx="0" cy="0" r="30" fill="#495057"/><circle cx="-36" cy="-24" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="36" cy="-24" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="-36" cy="28" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="36" cy="28" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g>
+    <g data-step="2"><g transform="translate(330 85)"><circle cx="-22" cy="0" r="26" fill="#ff6b6b"/><circle cx="22" cy="0" r="26" fill="#ff6b6b"/></g>
+      <g transform="translate(330 155)"><circle cx="-22" cy="0" r="26" fill="#ff6b6b"/><circle cx="22" cy="0" r="26" fill="#ff6b6b"/></g></g>
+    <line x1="460" y1="120" x2="620" y2="120" stroke="#161b28" stroke-width="5" marker-end="url(#bl-arr)"/>
+    <g transform="translate(760 120)"><circle cx="0" cy="0" r="30" fill="#495057"/><circle cx="-54" cy="0" r="26" fill="#ff6b6b"/><circle cx="54" cy="0" r="26" fill="#ff6b6b"/></g>
+    <g data-step="2"><g transform="translate(1000 85)"><circle cx="0" cy="0" r="26" fill="#ff6b6b"/><circle cx="-32" cy="22" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="32" cy="22" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g>
+      <g transform="translate(1000 170)"><circle cx="0" cy="0" r="26" fill="#ff6b6b"/><circle cx="-32" cy="22" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/><circle cx="32" cy="22" r="17" fill="#f1f3f5" stroke="#adb5bd" stroke-width="3"/></g></g>
+    <g font-size="24" font-weight="800" fill="#5f6b80" text-anchor="middle" data-step="2"><text x="290" y="262">왼쪽: C 1 · H 4 · O 4</text><text x="900" y="262">오른쪽: C 1 · H 4 · O 4</text></g>
+    <g font-size="22" font-weight="800" fill="#5f6b80"><text x="1180" y="90">● 회색 = C</text><text x="1180" y="125">● 빨강 = O</text><text x="1180" y="160">○ 흰색 = H</text></g>
+    <text x="1390" y="296" font-size="18" fill="#8a94a6" text-anchor="end">⚠ 원자 크기는 실제 비율이 아닙니다</text>
+  </svg>
+  <p data-step="1">원자 수가 같도록 화학식 앞에 붙이는 수 → <b class="blank" data-n="3" data-step="1">계수</b> (1은 생략)</p>
+  <p data-step="2">H 4개를 맞추려면 H₂O 2개, 그러면 O가 4개 → O₂ 앞의 계수는 <b class="blank" data-n="4" data-step="2">2</b></p>
+  <aside class="script">
+    <p>처음에는 CH₄ 하나, O₂ 하나, CO₂ 하나, H₂O 하나로 놓고 원자를 셉니다.</p>
+    <p data-at="1">빈칸 3번, 계수. 화학식 안의 작은 숫자는 바꾸면 안 되고, 앞의 계수만 바꿉니다.</p>
+    <p data-at="2">빈칸 4번, 2. 탄소 → 수소 → 산소 순서로 맞춥니다. 양쪽 모두 C 1, H 4, O 4가 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 6 계수비 = 몰수비 -->
+<section class="slide" id="s-ratio" data-title="계수비 = 몰수비" data-part="② 양적 관계">
+  <p class="kicker">② 계수가 알려 주는 것</p>
+  <h2>계수비는 몰수비다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="CH4, O2, CO2, H2O의 몰수를 1, 2, 1, 2 높이의 막대로 나타낸 그림">
+    <line x1="160" y1="220" x2="1240" y2="220" stroke="#161b28" stroke-width="4"/>
+    <g><rect x="230" y="140" width="140" height="80" fill="#495057"/><rect x="480" y="60" width="140" height="160" fill="#ff6b6b"/><rect x="780" y="140" width="140" height="80" fill="#868e96"/><rect x="1030" y="60" width="140" height="160" fill="#4dabf7"/></g>
+    <g font-size="28" font-weight="900" text-anchor="middle" fill="#161b28"><text x="300" y="128">1 mol</text><text x="550" y="48">2 mol</text><text x="850" y="128">1 mol</text><text x="1100" y="48">2 mol</text></g>
+    <g font-size="26" font-weight="800" text-anchor="middle" fill="#5f6b80"><text x="300" y="254">CH₄</text><text x="550" y="254">O₂</text><text x="850" y="254">CO₂</text><text x="1100" y="254">H₂O</text></g>
+  </svg>
+  <p data-step="1">계수비 1 : 2 : 1 : 2 = 반응하고 생성되는 물질의 <b class="blank" data-n="5" data-step="1">몰수비</b></p>
+  <p class="c-mute" data-step="2">분자 1개 : 2개 : 1개 : 2개 → 6.02 × 10²³ 배 해도 1 mol : 2 mol : 1 mol : 2 mol</p>
+  <aside class="script">
+    <p>계수는 분자 개수의 비율입니다.</p>
+    <p data-at="1">빈칸 5번, 몰수비.</p>
+    <p data-at="2">개수의 비율은 묶음으로 세어도 그대로입니다. 그래서 계수비는 몰수비입니다. 질량비는 아닙니다. 다음 장면에서 확인합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 질량 관계 -->
+<section class="slide" id="s-mass" data-title="질량으로 바꾸면" data-part="② 양적 관계">
+  <p class="kicker">② 몰수비를 질량으로 바꾸기 (원자량 H 1, C 12, O 16)</p>
+  <h2>계수비는 질량비가 아니다</h2>
+  <table class="ledger" style="width:1400px">
+    <tr><td></td><td class="v">CH₄</td><td class="v">2O₂</td><td class="v">CO₂</td><td class="v">2H₂O</td></tr>
+    <tr><td>몰수</td><td class="v">1 mol</td><td class="v">2 mol</td><td class="v">1 mol</td><td class="v">2 mol</td></tr>
+    <tr><td>몰질량</td><td class="v">16 g/mol</td><td class="v">32 g/mol</td><td class="v">44 g/mol</td><td class="v">18 g/mol</td></tr>
+    <tr data-step="1"><td>질량</td><td class="v">16 g</td><td class="v">64 g</td><td class="v"><b class="blank" data-n="6" data-step="2">44</b> g</td><td class="v"><b class="blank" data-n="7" data-step="2">36</b> g</td></tr>
+  </table>
+  <p class="mt" data-step="1">메테인 16 g이 다 타는 데 필요한 산소는 32 g이 아니라 <b>64 g</b> (O₂ 2 mol × 32 g/mol)</p>
+  <aside class="script">
+    <p>몰수에 몰질량을 곱하면 질량이 됩니다.</p>
+    <p data-at="1">첫 추리의 답입니다. 산소 2 mol은 64 g입니다. 계수 2는 ‘2 mol’이지 ‘2배의 질량’이 아니에요.</p>
+    <p data-at="2">빈칸 6번, 44. 빈칸 7번, 36. 물은 2 mol이라 18 × 2입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 보존되는 것 -->
+<section class="slide" id="s-cons" data-title="보존되는 것, 아닌 것" data-part="② 양적 관계">
+  <p class="kicker">② 반응 전후 비교</p>
+  <h2>무엇이 그대로이고 무엇이 바뀔까</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>✅ 그대로</h3>
+      <p>질량: 16 + 64 = 80 g → 44 + 36 = 80 g → <b class="blank" data-n="8" data-step="1">질량 보존</b></p>
+      <p class="mt" data-step="2">원자의 종류와 수가 같기 때문 → 반응은 <b class="blank" data-n="9" data-step="2">원자</b>가 다시 짝을 바꾸는 것</p>
+    </div>
+    <div class="card yel" data-step="3">
+      <h3>⚠ 늘 같지는 않음</h3>
+      <p>분자 수: 2H₂ + O₂ → 2H₂O 는 분자 3개 → 2개</p>
+      <p class="mt">N₂ + 3H₂ ⇌ 2NH₃ 는 분자 4개 → 2개</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>반응 전후의 질량을 더해 봅니다.</p>
+    <p data-at="1">빈칸 8번, 질량 보존.</p>
+    <p data-at="2">빈칸 9번, 원자. 원자는 새로 생기거나 사라지지 않고 결합 상대만 바뀝니다.</p>
+    <p data-at="3">메테인 연소는 분자 수도 3개 → 3개로 같지만, 늘 그런 것은 아닙니다. ‘분자 수도 항상 보존된다’는 오개념을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 흐름표 -->
+<section class="slide" id="s-flow" data-title="질량 계산의 길" data-part="③ 질량 계산">
+  <p class="kicker">③ 질량 계산은 언제나 같은 길</p>
+  <h2>질량 → 몰 → 몰 → 질량</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="아는 물질의 질량을 몰로, 계수비로 구하는 물질의 몰로, 다시 질량으로 바꾸는 네 칸 흐름">
+    <defs><marker id="fl-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#5f6b80"/></marker></defs>
+    <g font-size="27" font-weight="900" text-anchor="middle">
+      <rect x="20" y="60" width="290" height="110" rx="24" fill="#fff4e6"/><text x="165" y="104" fill="#d9480f">아는 물질</text><text x="165" y="144" fill="#d9480f">질량</text>
+      <rect x="370" y="60" width="290" height="110" rx="24" fill="#e7f5ff"/><text x="515" y="104" fill="#1864ab">아는 물질</text><text x="515" y="144" fill="#1864ab">몰수</text>
+      <rect x="720" y="60" width="290" height="110" rx="24" fill="#e7f5ff"/><text x="865" y="104" fill="#1864ab">구할 물질</text><text x="865" y="144" fill="#1864ab">몰수</text>
+      <rect x="1070" y="60" width="290" height="110" rx="24" fill="#ebfbee"/><text x="1215" y="104" fill="#2b8a3e">구할 물질</text><text x="1215" y="144" fill="#2b8a3e">질량</text>
+    </g>
+    <g stroke="#5f6b80" stroke-width="5" marker-end="url(#fl-arr)"><line x1="314" y1="115" x2="362" y2="115"/><line x1="664" y1="115" x2="712" y2="115"/><line x1="1014" y1="115" x2="1062" y2="115"/></g>
+    <g font-size="22" font-weight="800" fill="#5f6b80" text-anchor="middle"><text x="340" y="205">÷ 몰질량</text><text x="690" y="205">× 계수비</text><text x="1040" y="205">× 몰질량</text></g>
+  </svg>
+  <p data-step="1">질량끼리 바로 비례식을 세우지 않는다. 먼저 <b class="blank" data-n="10" data-step="1">몰</b>로 바꾼 뒤 계수비를 쓴다.</p>
+  <aside class="script">
+    <p>어떤 질량 문제든 네 칸 길을 따라갑니다.</p>
+    <p data-at="1">빈칸 10번, 몰. 계수비는 몰수의 비라서, 몰로 바꾼 다음에만 쓸 수 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 예제 -->
+<section class="slide" id="s-ex" data-title="예제: 수소 6 g" data-part="③ 질량 계산">
+  <p class="kicker">③ 예제 · 2H₂ + O₂ → 2H₂O</p>
+  <h2>수소 6 g이 모두 반응하면 물은 몇 g?</h2>
+  <p class="formula">① H₂ 몰수 = 6 g ÷ 2 g/mol = 3 mol</p>
+  <p class="formula" data-step="1">② 계수비 H₂ : H₂O = 2 : 2 → H₂O 3 mol</p>
+  <p class="formula" data-step="2">③ H₂O 질량 = 3 mol × 18 g/mol = <b class="blank" data-n="11" data-step="2">54</b> g</p>
+  <p class="mt c-mute" data-step="3">필요한 O₂: 3 mol × (1/2) = 1.5 mol → 48 g · 확인: 6 + 48 = 54 g (질량 보존)</p>
+  <aside class="script">
+    <p>네 칸 길을 그대로 따라갑니다. 수소의 몰질량은 2 g/mol입니다.</p>
+    <p data-at="1">수소와 물의 계수가 모두 2이니 몰수가 같습니다.</p>
+    <p data-at="2">빈칸 11번, 54.</p>
+    <p data-at="3">질량 보존으로 답을 검산하는 습관을 들이게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 한계 반응물 -->
+<section class="slide" id="s-limit" data-title="한계 반응물" data-part="④ 한계 반응물">
+  <p class="kicker">④ 두 반응물을 마음대로 섞으면</p>
+  <h2>먼저 다 떨어지는 쪽이 끝을 정한다</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="수소 2몰과 산소 2몰 중 수소가 먼저 다 쓰이고 산소 1몰이 남는 막대 그림">
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <text x="300" y="34" fill="#161b28">반응 전</text><text x="1050" y="34" fill="#161b28" data-step="2">반응 후</text>
+      <rect x="160" y="60" width="120" height="160" fill="#adb5bd"/><text x="220" y="150" fill="#fff">H₂ 2 mol</text>
+      <rect x="320" y="60" width="120" height="160" fill="#ff6b6b"/><text x="380" y="150" fill="#fff">O₂ 2 mol</text>
+      <g data-step="2"><rect x="840" y="60" width="140" height="160" fill="#4dabf7"/><text x="910" y="150" fill="#fff">H₂O 2 mol</text>
+        <rect x="1020" y="140" width="120" height="80" fill="#ff6b6b"/><text x="1080" y="190" fill="#fff">O₂ 1 mol</text>
+        <text x="1220" y="190" font-size="22" fill="#5f6b80">H₂ 0 mol</text></g>
+    </g>
+    <text x="620" y="150" font-size="60" font-weight="900" fill="#5f6b80" text-anchor="middle">→</text>
+  </svg>
+  <p data-step="1">H₂ 4 g(2 mol) + O₂ 64 g(2 mol): H₂ 2 mol은 O₂ 1 mol만 있으면 된다 → H₂가 먼저 다 쓰인다 → <b class="blank" data-n="12" data-step="1">한계 반응물</b></p>
+  <p data-step="2">물은 2 mol(36 g) 생기고, 남는 O₂ = 1 mol = <b class="blank" data-n="13" data-step="2">32</b> g</p>
+  <aside class="script">
+    <p>두 반응물을 몰수가 같게 넣었습니다. 그대로 다 반응할까요?</p>
+    <p data-at="1">빈칸 12번, 한계 반응물. 계수비 2 : 1이라 수소 2 mol에는 산소 1 mol이면 충분합니다.</p>
+    <p data-at="2">빈칸 13번, 32. 생성물의 양은 한계 반응물인 수소가 정합니다.</p>
+  </aside>
+</section>
+
+<!-- 12 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 계수비와 질량비" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>2H₂ + O₂ → 2H₂O 에 대한 설명으로 옳은 것은?</h2>
+  <div class="card">
+    <div class="opts">
+      <div class="opt wrong" data-step="1">㉠ 수소와 산소는 질량비 2 : 1로 반응한다</div>
+      <div class="opt right" data-step="1">㉡ 수소와 산소는 몰수비 2 : 1로 반응한다</div>
+      <div class="opt wrong" data-step="1">㉢ 반응 전후 분자 수가 같다</div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">㉡입니다. 질량비는 4 g : 32 g = 1 : 8입니다. 분자 수는 3개 → 2개로 줄어듭니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>네 줄로 정리합니다</h2>
+  <ul class="sumlist">
+    <li data-k="1">화학 반응식은 반응물과 생성물을 화학식으로 쓰고, 원자 수가 같도록 계수를 맞춘 식이다.</li>
+    <li data-k="2" data-step="1">계수비는 몰수비이며, 질량비는 아니다.</li>
+    <li data-k="3" data-step="2">질량 계산: 질량 → 몰 → (계수비) → 몰 → 질량. 반응 전후 전체 질량은 보존된다.</li>
+    <li data-k="4" data-step="3">먼저 다 소모되는 한계 반응물이 생성물의 양을 정한다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생들에게 먼저 말하게 합니다. 새 빈칸은 없어요.</p>
+    <p data-at="3">부제 질문 ‘반응식 하나로 질량까지 계산할 수 있을까’에 이제 답할 수 있는지 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. CH₄ + 2O₂ → CO₂ + 2H₂O 에서 메테인 32 g이 모두 타면 생기는 CO₂는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">44 g</div>
+        <div class="opt right" data-step="1">88 g</div>
+        <div class="opt wrong" data-step="1">32 g</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 반응 전후 언제나 보존되는 것을 모두 고르면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">전체 질량</div>
+        <div class="opt right" data-step="2">원자의 종류와 수</div>
+        <div class="opt wrong" data-step="2">분자 수</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번: 32 ÷ 16 = 2 mol → CO₂ 2 mol × 44 = 88 g.</p>
+    <p data-at="2">2번은 전체 질량과 원자의 종류와 수입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="직접 해 보기 · 다음 단원" data-part="정리">
+  <p class="kicker">직접 해 보기</p>
+  <h2>생각해 볼 질문</h2>
+  <div class="cols">
+    <div class="card"><h3>짝 활동 (10분)</h3><p>프로페인(C₃H₈)이 완전히 타는 반응식을 세우고 계수를 맞춰 보세요. 프로페인 44 g이 타면 이산화 탄소는 몇 g 생길까요? 네 칸 길을 그려 가며 풀어 보세요.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 단원 · Ⅱ 물질의 구조와 성질</h3><p>원자와 분자가 어떻게 결합하는지, 그 결합이 물질의 성질을 어떻게 정하는지 알아봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>답: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. 프로페인 몰질량 44 g/mol이라 44 g = 1 mol → CO₂ 3 mol = 132 g. 산소 계수를 맞출 때 오른쪽 O가 6 + 4 = 10개인 점을 짚어 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+</body>
+</html>

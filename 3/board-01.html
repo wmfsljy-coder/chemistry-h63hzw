@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 평형 (화학 Ⅲ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .eq { font-size: 46px; font-weight: 900; text-align: center; letter-spacing: -.01em; margin: 18px 0 6px; }
+  .eq small { font-size: 26px; color: var(--mute); font-weight: 700; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 22px; }
+  .two .card h3 { font-size: 32px; margin-bottom: 10px; }
+  .two .it { font-size: 25px; font-weight: 700; padding: 10px 16px; border-radius: 12px; background: var(--soft); margin-bottom: 9px; line-height: 1.45; }
+  .two .rv { border-top: 12px solid var(--teal); } .two .ir { border-top: 12px solid var(--red); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .curve { fill: none; stroke-width: 6; stroke-linecap: round; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="색이 점점 짙어지다가 더 변하지 않는 닫힌 플라스크 세 개">
+      <g>
+        <path d="M480 140 L480 230 L410 390 Q400 430 440 430 L600 430 Q640 430 630 390 L560 230 L560 140 Z" fill="#f8f9fa" fill-opacity=".15" stroke="#ced4da" stroke-width="5"/>
+        <path d="M800 140 L800 230 L730 390 Q720 430 760 430 L920 430 Q960 430 950 390 L880 230 L880 140 Z" fill="#e8590c" fill-opacity=".35" stroke="#ced4da" stroke-width="5"/>
+        <path d="M1120 140 L1120 230 L1050 390 Q1040 430 1080 430 L1240 430 Q1280 430 1270 390 L1200 230 L1200 140 Z" fill="#c2410c" fill-opacity=".6" stroke="#ced4da" stroke-width="5"/>
+        <g fill="#868e96"><rect x="470" y="120" width="100" height="26" rx="6"/><rect x="790" y="120" width="100" height="26" rx="6"/><rect x="1110" y="120" width="100" height="26" rx="6"/></g>
+      </g>
+      <g font-size="24" font-weight="800" fill="#e7f5ff" text-anchor="middle"><text x="520" y="470">처음</text><text x="840" y="470">조금 뒤</text><text x="1160" y="470">더는 변하지 않음</text></g>
+      <text x="1560" y="510" fill="#7b8598" font-size="17" text-anchor="end">⚠ 색의 짙기는 개념을 보이려고 단순화했습니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅲ 화학 평형 · 01</p>
+    <h1>화학 평형</h1>
+    <p class="sub" data-step="1">멈춘 것처럼 보이지만, 멈추지 않았다</p>
+  </div>
+  <aside class="script">
+    <p>오늘은 반응이 ‘끝난 것처럼 보이는’ 상태를 들여다봅니다. 학습지 빈칸 번호가 화면 번호와 같으니, 번호가 열리면 그대로 받아 적게 합니다.</p>
+    <p data-at="1">부제의 ‘멈춘 것처럼 보인다’와 ‘멈추지 않았다’를 칠판에 적어 두고, 수업 끝에 다시 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="색이 멈춘 플라스크" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>색이 더는 변하지 않는 플라스크 안에서는?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>무색 기체 N₂O₄를 닫힌 플라스크에 넣어 두면 점점 <b>적갈색</b>이 짙어집니다. 그러다 어느 순간부터 색이 <b>더는 변하지 않습니다</b>.</p>
+      <p class="mt">이때 플라스크 안에서는 무슨 일이 일어나고 있을까요?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 반응이 완전히 멈췄다</div>
+        <div class="opt">㉡ 양쪽 반응이 계속된다</div>
+        <div class="opt">㉢ 두 기체의 양이 같아졌다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>N₂O₄는 무색, NO₂는 적갈색이라는 것만 알려 주고 첫 추리를 받습니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">㉠과 ㉢을 고른 학생이 많을 수 있습니다. 둘 다 오늘 바로잡을 생각이니 까닭을 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>가역 반응</b><span>정반응과 역반응이 모두 일어날 수 있는 반응</span></div>
+    <div class="card"><b>정반응·역반응</b><span>오른쪽으로, 왼쪽으로 진행하는 반응</span></div>
+    <div class="card"><b>동적 평형</b><span>양쪽 반응이 같은 속도로 계속되는 상태</span></div>
+    <div class="card"><b>화학 평형 상태</b><span>겉보기 변화가 멈춘 가역 반응의 상태</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 가역과 비가역 -->
+<section class="slide" id="s-rev" data-title="가역 반응과 비가역 반응" data-part="① 가역 반응">
+  <p class="kicker">① 가역 반응 · 되돌아갈 수 있는가</p>
+  <h2>양쪽으로 일어날 수 있는 반응, 한쪽으로만 가는 반응</h2>
+  <div class="two">
+    <div class="card rv" data-step="1"><h3>⇌ <b class="blank" data-n="1" data-step="1">가역 반응</b></h3>
+      <div class="it">염화 코발트 종이: 물에 닿으면 푸른색 → 붉은색, 말리면 다시 푸른색</div>
+      <div class="it">석회 동굴: CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂<br>녹아 동굴이 생기고, 다시 쌓여 종유석이 자람</div></div>
+    <div class="card ir" data-step="2"><h3>→ <b class="blank" data-n="2" data-step="2">비가역 반응</b></h3>
+      <div class="it">연료의 연소: 이산화 탄소와 물이 다시 연료로 돌아가지 않음</div>
+      <div class="it">마그네슘과 묽은 염산: 발생한 수소 기체가 빠져나감</div></div>
+  </div>
+  <aside class="script">
+    <p>반응이 거꾸로도 일어날 수 있는지에 따라 나눕니다.</p>
+    <p data-at="1">빈칸 1번, 가역 반응. 염화 코발트 종이는 물기를 만나면 붉게, 마르면 다시 푸르게 바뀝니다. 석회 동굴은 같은 반응이 오른쪽으로 가면 동굴이, 왼쪽으로 가면 종유석이 생기는 예예요.</p>
+    <p data-at="2">빈칸 2번, 비가역 반응. 타 버린 연료나 날아가 버린 기체는 저절로 되돌아오지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 정반응·역반응 -->
+<section class="slide" id="s-dir" data-title="정반응과 역반응" data-part="① 가역 반응">
+  <p class="kicker">① 가역 반응 · 화살표 두 개</p>
+  <h2>⇌ 는 두 방향의 반응을 함께 나타낸다</h2>
+  <p class="big center" style="font-size:48px;font-weight:900;margin-top:22px">N₂O₄(g) <span style="color:var(--teal)">⇌</span> 2NO₂(g)</p>
+  <p class="center" style="margin-top:0">무색의 N₂O₄ 한 분자 ⇌ 적갈색의 NO₂ 두 분자</p>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>→ 오른쪽으로</h3><p>반응물이 생성물로 바뀌는 반응 → <b class="blank" data-n="3" data-step="1">정반응</b></p><p class="small">N₂O₄ → 2NO₂</p></div>
+    <div class="card" data-step="2"><h3>← 왼쪽으로</h3><p>생성물이 반응물로 되돌아가는 반응 → <b class="blank" data-n="4" data-step="2">역반응</b></p><p class="small">2NO₂ → N₂O₄</p></div>
+  </div>
+  <aside class="script">
+    <p>오늘 계속 쓸 반응입니다. 무색의 N₂O₄ 한 분자가 적갈색 NO₂ 두 분자로 나뉩니다.</p>
+    <p data-at="1">빈칸 3번, 정반응. 오른쪽 화살표 방향이에요.</p>
+    <p data-at="2">빈칸 4번, 역반응. NO₂ 두 분자가 다시 붙어 N₂O₄가 됩니다. 계수 2가 들어간다는 점도 짚어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 6 플라스크 관찰 -->
+<section class="slide" id="s-flask" data-title="색이 짙어지다 멈춘다" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 관찰</p>
+  <h2>N₂O₄를 닫힌 플라스크에 넣으면</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="시간이 지나며 플라스크 색이 짙어지다가 마지막 두 개는 같은 색으로 유지된다">
+      <defs><marker id="fl-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <g stroke="#495057" stroke-width="4">
+        <path d="M150 40 L150 100 L100 210 Q95 240 125 240 L235 240 Q265 240 260 210 L210 100 L210 40 Z" fill="#f8f9fa"/>
+        <path data-step="1" d="M450 40 L450 100 L400 210 Q395 240 425 240 L535 240 Q565 240 560 210 L510 100 L510 40 Z" fill="#ffd8a8"/>
+        <path data-step="2" d="M750 40 L750 100 L700 210 Q695 240 725 240 L835 240 Q865 240 860 210 L810 100 L810 40 Z" fill="#f08c00"/>
+        <path data-step="3" d="M1050 40 L1050 100 L1000 210 Q995 240 1025 240 L1135 240 Q1165 240 1160 210 L1110 100 L1110 40 Z" fill="#f08c00"/>
+      </g>
+      <line x1="80" y1="280" x2="1300" y2="280" stroke="#495057" stroke-width="4" marker-end="url(#fl-ar)"/>
+      <g font-size="24" font-weight="800" fill="#343a40" text-anchor="middle"><text x="180" y="30">처음 (무색)</text><text data-step="1" x="480" y="30">점점 짙어짐</text><text data-step="2" x="780" y="30">더 짙어짐</text><text data-step="3" x="1080" y="30">그대로</text></g>
+      <text x="1300" y="270" font-size="22" font-weight="700" fill="#495057" text-anchor="end">시간</text>
+    </svg>
+  </div>
+  <p class="big center" data-step="2">NO₂가 생기며 <b class="blank" data-n="5" data-step="2">적갈색</b>이 짙어진다</p>
+  <p class="big center" data-step="3">어느 순간부터 색이 더는 변하지 않는다 — 반응이 끝났을까?</p>
+  <aside class="script">
+    <p>닫힌 플라스크 속 N₂O₄를 시간 순서로 봅니다.</p>
+    <p data-at="1">정반응이 일어나 NO₂가 생깁니다.</p>
+    <p data-at="2">빈칸 5번, 적갈색이 점점 짙어집니다.</p>
+    <p data-at="3">그런데 어느 순간부터 색이 그대로입니다. 첫 추리 질문으로 돌아가 묻습니다. 정말 끝났을까요?</p>
+  </aside>
+</section>
+
+<!-- 7 속도와 농도 그래프 -->
+<section class="slide" id="s-graph" data-title="속도가 같아지는 순간" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 그래프로 보기</p>
+  <h2>정반응 속도와 역반응 속도가 만나는 곳</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 330" aria-label="왼쪽: 정반응 속도는 줄고 역반응 속도는 늘어 만난 뒤 같게 유지. 오른쪽: N2O4 농도는 줄고 NO2 농도는 늘어 각각 수평이 된다">
+      <defs><marker id="gr-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <g>
+        <line x1="80" y1="280" x2="640" y2="280" stroke="#495057" stroke-width="4" marker-end="url(#gr-ar)"/>
+        <line x1="80" y1="300" x2="80" y2="20" stroke="#495057" stroke-width="4" marker-end="url(#gr-ar)"/>
+        <text x="96" y="34" font-size="22" fill="#495057">반응 속도</text><text x="640" y="316" font-size="22" fill="#495057" text-anchor="end">시간</text>
+        <path class="curve" data-step="1" d="M82 50 C200 130 280 170 380 168 L620 168" stroke="#1971c2"/>
+        <path class="curve" data-step="1" d="M82 278 C200 210 280 172 380 168 L620 168" stroke="#e8590c" stroke-dasharray="14 8"/>
+        <g data-step="1" font-size="22" font-weight="800"><text x="180" y="80" fill="#1971c2">정반응 속도</text><text x="180" y="262" fill="#e8590c">역반응 속도</text></g>
+        <g data-step="2"><line x1="380" y1="40" x2="380" y2="280" stroke="#2f9e44" stroke-width="4" stroke-dasharray="8 6"/><text x="500" y="140" font-size="24" font-weight="900" fill="#2b8a3e" text-anchor="middle">두 속도가 같다</text></g>
+      </g>
+      <g>
+        <line x1="760" y1="280" x2="1320" y2="280" stroke="#495057" stroke-width="4" marker-end="url(#gr-ar)"/>
+        <line x1="760" y1="300" x2="760" y2="20" stroke="#495057" stroke-width="4" marker-end="url(#gr-ar)"/>
+        <text x="776" y="34" font-size="22" fill="#495057">농도</text><text x="1320" y="316" font-size="22" fill="#495057" text-anchor="end">시간</text>
+        <path class="curve" data-step="3" d="M762 60 C860 120 960 150 1060 152 L1300 152" stroke="#495057"/>
+        <path class="curve" data-step="3" d="M762 278 C860 200 960 120 1060 112 L1300 112" stroke="#e8590c"/>
+        <g data-step="3" font-size="22" font-weight="800"><text x="1180" y="180" fill="#495057">[N₂O₄]</text><text x="1180" y="100" fill="#e8590c">[NO₂]</text></g>
+      </g>
+    </svg>
+  </div>
+  <p class="center" data-step="2">정반응 속도와 역반응 속도가 <b class="blank" data-n="6" data-step="2">같아진다</b></p>
+  <p class="big center" data-step="3">농도가 더는 변하지 않는, 겉보기 변화가 멈춘 상태 → <b class="blank" data-n="7" data-step="3">화학 평형 상태</b></p>
+  <p class="note">그래프는 모양만 보이는 모식도입니다. 평형에서 두 농도의 크기는 조건에 따라 다릅니다.</p>
+  <aside class="script">
+    <p>왼쪽은 속도, 오른쪽은 농도입니다.</p>
+    <p data-at="1">처음에는 N₂O₄가 많으니 정반응이 빠르고, NO₂가 쌓일수록 역반응이 빨라집니다.</p>
+    <p data-at="2">빈칸 6번, 두 속도가 같아집니다. 둘 다 0이 된 것이 아니라는 점을 그래프의 높이로 보여 줍니다.</p>
+    <p data-at="3">그때부터 농도 그래프가 수평이 됩니다. 빈칸 7번, 화학 평형 상태.</p>
+  </aside>
+</section>
+
+<!-- 8 동적 평형 -->
+<section class="slide soft" id="s-dynamic" data-title="두 수조의 비유" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 비유로 보기</p>
+  <h2>물을 옮기는데도 수위가 그대로인 두 수조</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 300" aria-label="두 사람이 두 수조 사이에서 같은 양의 물을 같은 빠르기로 서로 옮겨 수위가 변하지 않는다. 두 수조의 수위는 서로 다르다">
+      <defs><marker id="dy-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker>
+        <marker id="dy-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+      <rect x="200" y="60" width="300" height="210" fill="none" stroke="#495057" stroke-width="5"/>
+      <rect x="203" y="110" width="294" height="157" fill="#a5d8ff"/>
+      <rect x="900" y="60" width="300" height="210" fill="none" stroke="#495057" stroke-width="5"/>
+      <rect x="903" y="180" width="294" height="87" fill="#a5d8ff"/>
+      <g data-step="1"><path d="M520 120 C640 70 760 70 880 120" fill="none" stroke="#1971c2" stroke-width="7" marker-end="url(#dy-ar)"/><text x="700" y="62" font-size="24" font-weight="800" fill="#1971c2" text-anchor="middle">한 바가지씩 →</text>
+        <path d="M880 220 C760 270 640 270 520 220" fill="none" stroke="#e8590c" stroke-width="7" marker-end="url(#dy-ar2)"/><text x="700" y="296" font-size="24" font-weight="800" fill="#e8590c" text-anchor="middle">← 같은 빠르기로</text></g>
+      <g font-size="24" font-weight="800" fill="#343a40" text-anchor="middle"><text x="350" y="40">수조 A (반응물)</text><text x="1050" y="40">수조 B (생성물)</text></g>
+    </svg>
+  </div>
+  <p class="big center" style="margin-top:28px" data-step="1">옮기는 일은 계속되는데 두 수위는 변하지 않는다 → <b class="blank" data-n="8" data-step="1">동적 평형</b></p>
+  <p class="note">비유입니다. 실제 반응에서는 분자들이 끊임없이 정반응과 역반응으로 바뀝니다.</p>
+  <aside class="script">
+    <p>두 사람이 수조 사이에서 물을 옮긴다고 생각해 봅시다.</p>
+    <p data-at="1">같은 빠르기로 서로 옮기면, 일은 쉬지 않는데 수위는 그대로입니다. 빈칸 8번, 동적 평형. ‘동적’은 움직이고 있다는 뜻이에요. 첫 추리 ㉠ ‘반응이 멈췄다’를 여기서 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 9 농도는 일정, 같지 않다 -->
+<section class="slide" id="s-conc" data-title="일정하지만 같지는 않다" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 또 하나의 오해</p>
+  <h2>평형에서 반응물과 생성물의 농도는 같을까?</h2>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>✓ 맞는 말</h3><p>평형에서 반응물과 생성물의 농도는 <b class="blank" data-n="9" data-step="1">일정</b>하게 유지된다</p></div>
+    <div class="card" data-step="2"><h3>✗ 틀린 말</h3><p>“평형이면 반응물과 생성물의 농도가 같다” → 서로 <b class="blank" data-n="10" data-step="2">같을 필요는 없다</b></p></div>
+  </div>
+  <p class="big center" style="margin-top:44px" data-step="3">같은 것은 ‘농도’가 아니라 정반응과 역반응의 ‘속도’다</p>
+  <aside class="script">
+    <p>수조 그림을 다시 보세요. 두 수위가 서로 달랐지요.</p>
+    <p data-at="1">빈칸 9번, 일정. 변하지 않는다는 뜻입니다.</p>
+    <p data-at="2">빈칸 10번, 같을 필요는 없다. 첫 추리 ㉢을 고른 학생에게 ‘일정하다’와 ‘같다’의 차이를 짚어 줍니다.</p>
+    <p data-at="3">같아지는 것은 속도입니다. 이 문장을 학습지에 크게 적게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 확인 -->
+<section class="slide" id="s-check1" data-title="평형에서는 반응이 멈출까" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 확인</p>
+  <h2>화학 평형 상태에 대한 설명으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 정반응과 역반응이 모두 멈춘 상태이다</div>
+    <div class="opt right" data-step="1">② 정반응 속도와 역반응 속도가 같은 상태이다</div>
+    <div class="opt wrong" data-step="1">③ 반응물과 생성물의 농도가 반드시 같다</div>
+    <div class="opt wrong" data-step="1">④ 비가역 반응에서만 나타난다</div>
+  </div>
+  <p class="why mt" data-step="2">평형은 가역 반응에서, 두 방향의 반응이 같은 속도로 계속되어 농도가 일정하게 유지되는 상태입니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 한 뒤 번호를 손가락으로 들게 합니다.</p>
+    <p data-at="1">정답은 ②. ①과 ③은 오늘 바로잡은 두 오해, ④는 거꾸로입니다.</p>
+    <p data-at="2">평형은 가역 반응의 이야기라는 점을 다시 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 평형의 조건 -->
+<section class="slide soft" id="s-cond" data-title="평형에 이르려면" data-part="② 평형에 이르는 과정">
+  <p class="kicker">② 평형에 이르는 과정 · 조건과 확인</p>
+  <h2>평형은 어떤 조건에서, 어떻게 알아볼까</h2>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>🔒 닫힌 용기</h3><p>기체가 빠져나가지 않는 <b class="blank" data-n="11" data-step="1">닫힌</b> 용기에서 가역 반응이 진행될 때 평형에 이른다. 열린 용기에서 기체가 빠져나가면 역반응이 충분히 일어나지 못한다.</p></div>
+    <div class="card" data-step="2"><h3>👀 알아보기</h3><p>N₂O₄ ⇌ 2NO₂에서는 <b class="blank" data-n="12" data-step="2">색</b>이 더는 변하지 않을 때 평형에 이른 것을 알 수 있다.</p></div>
+  </div>
+  <p class="big center" style="margin-top:44px" data-step="3">NO₂로 시작해도 역반응이 일어나 평형 상태에 이른다</p>
+  <aside class="script">
+    <p>평형에 이르는 조건과 확인 방법입니다.</p>
+    <p data-at="1">빈칸 11번, 닫힌 용기. 마그네슘과 염산처럼 기체가 날아가 버리면 되돌아올 수가 없지요.</p>
+    <p data-at="2">빈칸 12번, 색. 눈에 보이는 성질이 더는 변하지 않는 것으로 평형 도달을 알 수 있습니다.</p>
+    <p data-at="3">반대로 적갈색 NO₂만 넣고 시작해도 역반응으로 N₂O₄가 생기며 평형에 이릅니다. 어느 쪽에서 출발하든 평형으로 갑니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>멈춘 것처럼 보이지만, 멈추지 않았다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">정반응과 역반응이 모두 일어날 수 있는 반응을 가역 반응이라 한다.</li>
+    <li data-k="2" data-step="2">닫힌 용기에서 가역 반응이 진행되면 정반응 속도와 역반응 속도가 같아져 겉보기 변화가 멈춘 화학 평형 상태에 이른다.</li>
+    <li data-k="3" data-step="3">평형에서도 반응은 멈추지 않고 양쪽으로 계속 일어난다(동적 평형).</li>
+    <li data-k="4" data-step="4">평형에서 반응물과 생성물의 농도는 일정하지만 서로 같을 필요는 없다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">가역 반응.</p>
+    <p data-at="2">평형에 이르는 과정.</p>
+    <p data-at="3">첫 추리 ㉠의 답.</p>
+    <p data-at="4">첫 추리 ㉢의 답.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. N₂O₄ ⇌ 2NO₂가 평형에 이르렀을 때 옳은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ NO₂가 더는 생기지 않는다</div>
+        <div class="opt right" data-step="1">㉡ 플라스크의 색이 일정하다</div>
+        <div class="opt wrong" data-step="1">㉢ 두 기체의 농도가 같다</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 가역 반응의 예로 알맞은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 메테인의 연소</div>
+        <div class="opt right" data-step="2">㉡ 염화 코발트 종이의 색 변화</div>
+        <div class="opt wrong" data-step="2">㉢ 마그네슘과 묽은 염산</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. NO₂는 계속 생기지만 같은 빠르기로 N₂O₄로 돌아가기도 합니다.</p>
+    <p data-at="2">2번은 ㉡. 물을 만나면 붉게, 마르면 푸르게 되돌아갑니다.</p>
+  </aside>
+</section>
+
+<!-- 14 활동·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 빨대로 물 옮기기</h2>
+  <div class="cols">
+    <div class="card"><h3>직접 해 보세요</h3><p>물이 든 눈금실린더 A와 빈 눈금실린더 B에 굵기가 다른 빨대를 하나씩 꽂고, 바닥까지 담근 뒤 위를 막아 떠낸 물을 서로 맞바꿔 옮겨 봅시다. 몇 번 옮기면 두 물 높이가 더는 변하지 않을까요? 그때 두 높이는 같을까요?</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 평형 상수와 반응의 진행 방향</h3><p>평형에서 농도 사이에 늘 일정한 관계가 있을까요? 평형 상수와 반응 지수로 반응이 어느 쪽으로 갈지 예측합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 빨대 옮기기 활동을 합니다. 빨대로 떠내는 물의 양은 그 실린더의 물 높이에 비례하므로, A의 물이 줄면 A에서 옮기는 양도 줄고 B에서 옮기는 양은 늘어 결국 두 방향의 이동량이 같아지는 곳에서 높이가 멈춥니다. 빨대 굵기가 다르면 멈춘 높이도 서로 다르다는 점을 스스로 발견하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

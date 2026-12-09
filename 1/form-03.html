@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 화학 반응의 양적 관계 (화학 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 Ⅰ 03 화학 반응의 양적 관계. 원자량 H 1, C 12, N 14, O 16. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학", unit: "Ⅰ 화학의 언어", part: "03 화학 반응의 양적 관계",
+  std: ["12화학01-03"], board: "board-03.html", sheet: "sheet-03.html", time: "10분",
+  items: [
+    { lv: "기본", type: "short", ref: 5,
+      q: "a H₂ + O₂ → b H₂O 에서 원자 수가 같도록 계수를 맞출 때 a + b 는? (가장 작은 정수)",
+      a: ["4"], why: "2H₂ + O₂ → 2H₂O 이므로 a = 2, b = 2, a + b = 4입니다." },
+    { lv: "기본", type: "mc", ref: 6,
+      q: "화학 반응식의 계수비가 나타내는 것은?",
+      opts: ["질량비", "부피와 질량의 비", "몰수비(분자 수의 비)", "원자량의 비"],
+      a: 2, why: "계수는 분자 개수의 비이고, 몰로 세어도 비율이 같아 몰수비입니다." },
+    { lv: "기본", type: "mc", ref: 8,
+      q: "화학 반응 전후에 언제나 보존되는 것은?",
+      opts: ["분자 수", "분자의 종류", "전체 질량", "물질의 상태"],
+      a: 2, why: "원자의 종류와 수가 같아 전체 질량이 보존됩니다. 분자 수와 종류는 달라질 수 있습니다." },
+    { lv: "발전", type: "short", ref: 10, unit: "g",
+      q: "CH₄ + 2O₂ → CO₂ + 2H₂O 에서 메테인 8 g이 모두 탈 때 필요한 산소(O₂)는 몇 g일까요?",
+      a: ["32"], why: "8 ÷ 16 = 0.5 mol, O₂는 2배인 1 mol, 1 × 32 = 32 g입니다." },
+    { lv: "발전", type: "mc", ref: 10,
+      q: "N₂ + 3H₂ → 2NH₃ 에서 질소 28 g이 모두 반응할 때 생기는 암모니아의 질량은?",
+      opts: ["17 g", "28 g", "34 g", "56 g"],
+      a: 2, why: "28 ÷ 28 = 1 mol N₂ → NH₃ 2 mol → 2 × 17 = 34 g입니다(수소 6 g과 반응, 28 + 6 = 34 g)." },
+    { lv: "발전", type: "mc", ref: 11,
+      q: "2H₂ + O₂ → 2H₂O 에서 수소 2 g과 산소 32 g을 반응시켰다. 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. 한계 반응물은 수소이다.<br>ㄴ. 생성되는 물은 18 g이다.<br>ㄷ. 산소 16 g이 남는다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 4, why: "수소 1 mol은 산소 0.5 mol(16 g)과 반응하므로 수소가 한계 반응물이고, 물 1 mol(18 g)이 생기며 산소 16 g이 남습니다." },
+    { lv: "심화", type: "essay", ref: 7,
+      q: "한 학생이 ‘CH₄ + 2O₂ 이므로 메테인 16 g에는 산소 32 g이 필요하다’고 했습니다. 잘못된 점을 찾고 바르게 계산하세요.",
+      model: "계수비는 몰수비이지 질량비가 아니다. 메테인 16 g은 16 ÷ 16 = 1 mol이므로 산소는 계수비에 따라 2 mol이 필요하고, 산소의 몰질량이 32 g/mol이므로 2 × 32 = 64 g이 필요하다.",
+      rubric: ["계수비를 질량비로 쓴 것이 잘못이라고 지적했다", "메테인을 1 mol로 바꾸고 산소 2 mol을 구했다", "산소 64 g을 바르게 구했다"],
+      why: "질량은 반드시 몰로 바꾼 뒤 계수비를 씁니다." }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>

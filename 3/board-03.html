@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 화학 평형 이동 (화학 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 29px; white-space: nowrap; }
+  .eqline { font-size: 40px; font-weight: 900; text-align: center; margin: 14px 0 4px; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 16px 24px 16px 84px; margin-bottom: 14px; background: #fff; border-radius: 20px; font-size: 29px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 16px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  .rule { border-collapse: collapse; margin: 16px auto 0; font-size: 27px; }
+  .rule td, .rule th { border: 3px solid var(--line); padding: 10px 22px; text-align: center; }
+  .rule th { background: var(--soft); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="더운물과 찬물에 담근 두 플라스크의 색 차이">
+      <rect x="380" y="260" width="360" height="200" rx="16" fill="#e03131" fill-opacity=".25" stroke="#ff8787" stroke-width="4"/>
+      <rect x="860" y="260" width="360" height="200" rx="16" fill="#1971c2" fill-opacity=".25" stroke="#74c0fc" stroke-width="4"/>
+      <path d="M530 90 L530 170 L470 330 Q460 370 500 370 L620 370 Q660 370 650 330 L590 170 L590 90 Z" fill="#c2410c" fill-opacity=".85" stroke="#ced4da" stroke-width="5"/>
+      <path d="M1010 90 L1010 170 L950 330 Q940 370 980 370 L1100 370 Q1140 370 1130 330 L1070 170 L1070 90 Z" fill="#ffd8a8" fill-opacity=".6" stroke="#ced4da" stroke-width="5"/>
+      <g font-size="26" font-weight="800" text-anchor="middle"><text x="560" y="500" fill="#ffa8a8">더운물</text><text x="1040" y="500" fill="#a5d8ff">찬물</text></g>
+      <text x="1560" y="510" fill="#7b8598" font-size="17" text-anchor="end">⚠ 색의 짙기는 개념을 보이려고 단순화했습니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅲ 화학 평형 · 03</p>
+    <h1>화학 평형 이동</h1>
+    <p class="sub" data-step="1">평형은 바깥의 변화를 줄이는 쪽으로 움직인다</p>
+  </div>
+  <aside class="script">
+    <p>지난 두 시간에 평형의 특징과 평형 상수를 배웠습니다. 오늘은 평형을 흔들면 어떻게 되는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">부제가 오늘의 원리 한 줄입니다. 읽어만 주고 끝에 다시 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="압력을 높이면?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>압력을 높이면 평형은 언제나 정반응 쪽으로?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>두 반응이 각각 평형을 이루고 있습니다. 둘 다 부피를 줄여 <b>압력을 높이면</b>?</p>
+      <p class="mt">(가) N₂O₄(g) ⇌ 2NO₂(g)<br>(나) H₂(g) + I₂(g) ⇌ 2HI(g)</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 둘 다 정반응 쪽으로</div>
+        <div class="opt">㉡ 반응마다 다르다</div>
+        <div class="opt">㉢ 압력은 평형과 관계없다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 수업 중에 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>두 반응식을 써 주고 첫 추리를 받습니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">‘압력을 높이면 반응이 빨라지니 정반응’이라는 생각이 나오면 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>르샤틀리에 원리</b><span>평형은 가해진 변화를 줄이는 쪽으로 이동</span></div>
+    <div class="card"><b>농도·압력·온도</b><span>평형을 움직이는 세 가지 변화</span></div>
+    <div class="card"><b>흡열·발열 반응</b><span>열을 흡수하는 반응과 내놓는 반응</span></div>
+    <div class="card"><b>하버-보슈 공정</b><span>질소와 수소로 암모니아를 만드는 공정</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 원리 -->
+<section class="slide" id="s-rule" data-title="르샤틀리에 원리" data-part="① 평형 이동의 원리">
+  <p class="kicker">① 평형 이동의 원리 · 한 줄 원리</p>
+  <h2>평형을 흔들면 평형이 스스로 움직인다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 240" aria-label="평형 상태에 변화를 주면 그 변화를 줄이는 방향으로 이동해 새 평형에 이르는 흐름">
+      <defs><marker id="ru-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <g font-size="26" font-weight="800" text-anchor="middle">
+        <rect x="40" y="60" width="300" height="120" rx="20" fill="#e7f5ff" stroke="#1971c2" stroke-width="4"/><text x="190" y="128" fill="#1864ab">⚖️ 평형 상태</text>
+        <g data-step="1"><path d="M345 120 L415 120" stroke="#495057" stroke-width="6" marker-end="url(#ru-ar)"/><rect x="420" y="60" width="300" height="120" rx="20" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/><text x="570" y="112" fill="#d9480f">⚡ 변화를 준다</text><text x="570" y="150" fill="#495057" font-size="22" font-weight="700">농도 · 압력 · 온도</text></g>
+        <g data-step="2"><path d="M725 120 L795 120" stroke="#495057" stroke-width="6" marker-end="url(#ru-ar)"/><rect x="800" y="60" width="270" height="120" rx="20" fill="#f3f0ff" stroke="#7048e8" stroke-width="4"/><text x="935" y="112" fill="#5f3dc4">↔ 그 변화를</text><text x="935" y="150" fill="#5f3dc4">줄이는 쪽으로</text></g>
+        <g data-step="3"><path d="M1075 120 L1125 120" stroke="#495057" stroke-width="6" marker-end="url(#ru-ar)"/><rect x="1130" y="60" width="250" height="120" rx="20" fill="#ebfbee" stroke="#2f9e44" stroke-width="4"/><text x="1255" y="128" fill="#2b8a3e">⚖️ 새 평형</text></g>
+      </g>
+    </svg>
+  </div>
+  <p class="big center" data-step="2">가해진 변화를 <b class="blank" data-n="1" data-step="2">줄이는</b> 방향으로 평형이 이동한다</p>
+  <p class="big center" data-step="3">→ <b class="blank" data-n="2" data-step="3">르샤틀리에</b> 원리</p>
+  <aside class="script">
+    <p>오늘 내내 쓸 원리입니다. 평형은 바깥에서 흔들면 그 흔들림을 덜어 내는 쪽으로 움직입니다.</p>
+    <p data-at="1">변화는 농도, 압력, 온도 세 가지를 봅니다.</p>
+    <p data-at="2">빈칸 1번, 줄이는. 늘린 것은 줄이고, 줄인 것은 다시 늘리는 쪽입니다.</p>
+    <p data-at="3">그렇게 새 평형에 이릅니다. 빈칸 2번, 르샤틀리에 원리. 프랑스 화학자의 이름입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 농도 -->
+<section class="slide" id="s-conc" data-title="농도를 바꾸면" data-part="② 농도와 압력">
+  <p class="kicker">② 농도와 압력 · 농도 변화</p>
+  <h2>더한 물질을 써 버리는 쪽으로</h2>
+  <table class="rule">
+    <tr><th>변화</th><th>평형 이동</th></tr>
+    <tr data-step="1"><td>반응물 농도 증가 (또는 생성물 농도 감소)</td><td><b class="blank" data-n="3" data-step="1">정반응</b> 쪽</td></tr>
+    <tr data-step="2"><td>생성물 농도 증가 (또는 반응물 농도 감소)</td><td><b class="blank" data-n="4" data-step="2">역반응</b> 쪽</td></tr>
+  </table>
+  <p class="eqline" style="margin-top:30px" data-step="3">2CrO₄²⁻(노란색) + 2H⁺ ⇌ Cr₂O₇²⁻(주황색) + H₂O</p>
+  <p class="big center" data-step="3">산(H⁺)을 넣으면 정반응 쪽으로 이동해 <b class="blank" data-n="5" data-step="3">주황색</b>이 짙어진다</p>
+  <aside class="script">
+    <p>농도부터 봅니다. 늘어난 물질을 소비하는 쪽으로 움직입니다.</p>
+    <p data-at="1">빈칸 3번, 반응물을 더 넣으면 그것을 써 버리는 정반응 쪽.</p>
+    <p data-at="2">빈칸 4번, 생성물을 더 넣으면 역반응 쪽.</p>
+    <p data-at="3">크로뮴산 이온 용액에 산을 넣으면 H⁺가 늘어 정반응 쪽으로 이동합니다. 빈칸 5번, 주황색. 반대로 염기를 넣어 H⁺를 줄이면 다시 노란색 쪽으로 돌아갑니다.</p>
+  </aside>
+</section>
+
+<!-- 6 압력: 주사기 -->
+<section class="slide" id="s-syringe" data-title="주사기를 누르면" data-part="② 농도와 압력">
+  <p class="kicker">② 농도와 압력 · 압력 변화</p>
+  <h2>N₂O₄(g) ⇌ 2NO₂(g) 를 담은 주사기를 누르면</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 260" aria-label="주사기를 압축하면 직후 색이 진해졌다가 기체 분자 수가 적은 N2O4 쪽으로 이동하며 점점 옅어진다">
+      <g>
+        <rect x="80" y="80" width="360" height="90" rx="10" fill="#f08c00" fill-opacity=".55" stroke="#495057" stroke-width="4"/><rect x="440" y="110" width="60" height="30" fill="#868e96"/>
+        <text x="260" y="60" font-size="24" font-weight="800" fill="#343a40" text-anchor="middle">처음 평형</text>
+      </g>
+      <g data-step="1">
+        <rect x="560" y="80" width="200" height="90" rx="10" fill="#c2410c" fill-opacity=".85" stroke="#495057" stroke-width="4"/><rect x="760" y="110" width="100" height="30" fill="#868e96"/>
+        <text x="660" y="60" font-size="24" font-weight="800" fill="#343a40" text-anchor="middle">누른 직후</text>
+        <text x="660" y="210" font-size="22" font-weight="700" fill="#c2410c" text-anchor="middle">농도가 커져 진해짐</text>
+      </g>
+      <g data-step="2">
+        <rect x="960" y="80" width="200" height="90" rx="10" fill="#e8590c" fill-opacity=".7" stroke="#495057" stroke-width="4"/><rect x="1160" y="110" width="100" height="30" fill="#868e96"/>
+        <text x="1060" y="60" font-size="24" font-weight="800" fill="#343a40" text-anchor="middle">시간이 지나면</text>
+        <text x="1060" y="210" font-size="22" font-weight="700" fill="#e8590c" text-anchor="middle">N₂O₄ 쪽으로 이동</text>
+      </g>
+      <text x="1390" y="252" font-size="18" fill="#868e96" text-anchor="end">⚠ 색의 짙기는 단순화했습니다</text>
+    </svg>
+  </div>
+  <p class="center" data-step="2">압력을 높이면 기체 분자 수(몰수)가 <b class="blank" data-n="6" data-step="2">적은</b> 쪽으로 이동한다 (2 mol → 1 mol)</p>
+  <p class="big center" data-step="3">누른 직후 진해졌다가 점점 <b class="blank" data-n="7" data-step="3">옅어진다</b> (처음보다는 진함)</p>
+  <aside class="script">
+    <p>주사기 안에 무색 N₂O₄와 적갈색 NO₂가 평형을 이루고 있습니다.</p>
+    <p data-at="1">눌러서 부피를 줄이면 같은 양이 좁은 곳에 모이니 농도가 커져 바로 진해집니다. 아직 평형 이동은 아니에요.</p>
+    <p data-at="2">그다음 평형이 움직입니다. 압력이 높아진 것을 줄이려면 분자 수가 줄어야 하지요. 빈칸 6번, 적은 쪽, 곧 N₂O₄ 쪽입니다.</p>
+    <p data-at="3">빈칸 7번, 그래서 점점 옅어집니다. 다만 변화를 ‘줄일’ 뿐 없애지는 못해 처음보다는 진합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 압력: 예외 -->
+<section class="slide soft" id="s-same" data-title="분자 수가 같다면" data-part="② 농도와 압력">
+  <p class="kicker">② 농도와 압력 · 첫 추리 확인</p>
+  <h2>압력을 높여도 움직이지 않는 평형</h2>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>(가) N₂O₄(g) ⇌ 2NO₂(g)</h3><p>기체 1 mol ⇌ 2 mol → 압력을 높이면 분자 수가 적은 <b>역반응</b> 쪽으로</p></div>
+    <div class="card" data-step="2"><h3>(나) H₂(g) + I₂(g) ⇌ 2HI(g)</h3><p>기체 2 mol ⇌ 2 mol → 양쪽 분자 수가 같아 압력을 바꿔도 평형이 <b class="blank" data-n="8" data-step="2">이동하지 않는다</b></p></div>
+  </div>
+  <p class="big center" style="margin-top:44px" data-step="3">압력을 높이면 ‘언제나 정반응’이 아니라 ‘분자 수가 줄어드는 쪽’</p>
+  <aside class="script">
+    <p>첫 추리로 돌아갑니다.</p>
+    <p data-at="1">(가)는 정반응이 아니라 역반응 쪽으로 갔지요. 이것만으로도 ㉠은 틀렸습니다.</p>
+    <p data-at="2">빈칸 8번, (나)는 양쪽 기체 분자 수가 같아 이동하지 않습니다.</p>
+    <p data-at="3">첫 추리의 답은 ㉡, 반응마다 다릅니다. 기준은 기체 분자 수입니다.</p>
+  </aside>
+</section>
+
+<!-- 8 온도 -->
+<section class="slide" id="s-temp" data-title="온도를 바꾸면" data-part="③ 온도와 촉매">
+  <p class="kicker">③ 온도와 촉매 · 온도 변화</p>
+  <h2>온도를 높이면 열을 흡수하는 쪽으로</h2>
+  <p class="eqline">N₂O₄(g) ⇌ 2NO₂(g) &nbsp; <span style="font-size:28px;color:var(--mute)">정반응: 흡열 반응</span></p>
+  <div class="art">
+    <svg viewBox="0 0 1400 210" aria-label="더운물에 넣은 플라스크는 적갈색이 진해지고 찬물에 넣은 플라스크는 옅어진다">
+      <g data-step="2"><rect x="230" y="110" width="320" height="90" rx="14" fill="#ffc9c9"/>
+        <path d="M360 10 L360 60 L320 160 Q315 185 345 185 L415 185 Q445 185 440 160 L400 60 L400 10 Z" fill="#c2410c" fill-opacity=".85" stroke="#495057" stroke-width="4"/>
+        <text x="600" y="110" font-size="26" font-weight="800" fill="#c92a2a">더운물: NO₂ 쪽 → 진해짐</text></g>
+      <g data-step="3"><rect x="850" y="110" width="320" height="90" rx="14" fill="#d0ebff"/>
+        <path d="M980 10 L980 60 L940 160 Q935 185 965 185 L1035 185 Q1065 185 1060 160 L1020 60 L1020 10 Z" fill="#ffd8a8" fill-opacity=".7" stroke="#495057" stroke-width="4"/>
+        <text x="1210" y="110" font-size="26" font-weight="800" fill="#1864ab">찬물: 옅어짐</text></g>
+    </svg>
+  </div>
+  <p class="center" data-step="1">온도를 높이면 <b class="blank" data-n="9" data-step="1">흡열</b> 반응 쪽으로, 낮추면 발열 반응 쪽으로 이동한다</p>
+  <p class="big center" data-step="2">더운물에 넣으면 정반응(흡열) 쪽으로 이동해 적갈색이 <b class="blank" data-n="10" data-step="2">진해진다</b></p>
+  <p class="center" data-step="3">농도·압력과 달리 온도가 바뀌면 평형 상수 K도 달라진다</p>
+  <aside class="script">
+    <p>N₂O₄가 NO₂로 나뉘는 정반응은 열을 흡수합니다.</p>
+    <p data-at="1">빈칸 9번, 흡열. 온도를 높이면 그 열을 써 버리는 흡열 쪽으로 갑니다.</p>
+    <p data-at="2">빈칸 10번, 진해진다. 더운물 속 플라스크는 NO₂가 늘어요.</p>
+    <p data-at="3">찬물에서는 발열인 역반응 쪽으로 가 옅어집니다. 그리고 중요한 차이 하나, 온도가 바뀌면 K 자체가 바뀝니다.</p>
+  </aside>
+</section>
+
+<!-- 9 촉매 -->
+<section class="slide soft" id="s-cat" data-title="촉매를 넣으면" data-part="③ 온도와 촉매">
+  <p class="kicker">③ 온도와 촉매 · 또 하나의 오해</p>
+  <h2>촉매는 평형을 생성물 쪽으로 옮길까?</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 260" aria-label="촉매가 없을 때와 있을 때 생성물 농도 곡선: 촉매가 있으면 더 빨리 평형에 이르지만 평형 농도는 같다">
+      <defs><marker id="ct-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+      <line x1="200" y1="220" x2="1100" y2="220" stroke="#495057" stroke-width="4" marker-end="url(#ct-ar)"/>
+      <line x1="200" y1="240" x2="200" y2="20" stroke="#495057" stroke-width="4" marker-end="url(#ct-ar)"/>
+      <text x="216" y="34" font-size="22" fill="#495057">생성물 농도</text><text x="1100" y="250" font-size="22" fill="#495057" text-anchor="end">시간</text>
+      <path d="M202 218 C420 180 600 90 900 80 L1080 80" fill="none" stroke="#868e96" stroke-width="6"/>
+      <path data-step="1" d="M202 218 C280 120 360 84 480 80 L1080 80" fill="none" stroke="#e8590c" stroke-width="6" stroke-dasharray="14 8"/>
+      <g font-size="22" font-weight="800"><text x="700" y="150" fill="#868e96">촉매 없음</text><text data-step="1" x="300" y="70" fill="#e8590c">촉매 있음</text></g>
+      <text data-step="2" x="1100" y="70" font-size="22" font-weight="900" fill="#2b8a3e" text-anchor="end">평형 농도는 같다</text>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">촉매는 평형에 더 <b class="blank" data-n="11" data-step="1">빨리</b> 이르게 할 뿐</p>
+  <p class="center" data-step="2">정반응과 역반응을 똑같이 빠르게 하므로 평형의 위치(평형 농도)는 바꾸지 않는다</p>
+  <aside class="script">
+    <p>촉매를 넣으면 생성물이 더 많이 생길까요?</p>
+    <p data-at="1">빈칸 11번, 빨리. 주황 점선이 더 빨리 올라가 평형에 닿습니다.</p>
+    <p data-at="2">하지만 도착하는 높이는 같습니다. 촉매는 양쪽 반응을 함께 빠르게 하니까요. 평형 이동의 요인은 농도, 압력, 온도 세 가지뿐입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 하버-보슈 -->
+<section class="slide" id="s-haber" data-title="하버-보슈 공정" data-part="③ 온도와 촉매">
+  <p class="kicker">③ 온도와 촉매 · 생활 속 적용</p>
+  <h2>암모니아를 많이, 빨리 얻으려면</h2>
+  <p class="eqline">N₂(g) + 3H₂(g) ⇌ 2NH₃(g) &nbsp; <span style="font-size:28px;color:var(--mute)">정반응: 발열 · 기체 4 mol → 2 mol</span></p>
+  <table class="rule">
+    <tr><th>조건</th><th>평형 이동</th><th>공정에서의 선택</th></tr>
+    <tr data-step="1"><td>압력</td><td>높이면 분자 수가 적은 NH₃ 쪽</td><td><b class="blank" data-n="12" data-step="1">높은</b> 압력</td></tr>
+    <tr data-step="2"><td>온도</td><td>낮출수록 발열인 NH₃ 쪽 (그러나 반응이 느려짐)</td><td>너무 낮지 않은 적당한 온도</td></tr>
+    <tr data-step="3"><td>촉매</td><td>평형 위치는 그대로</td><td>철 촉매로 빨리 평형에 이르게</td></tr>
+  </table>
+  <p class="center" style="margin-top:30px" data-step="3">생긴 암모니아를 식혀 빼내면 생성물 농도가 줄어 정반응 쪽으로 더 이동한다</p>
+  <p class="note">하버-보슈 공정은 질소 비료를 대량으로 만드는 데 쓰입니다. 실제 조건은 공장마다 다릅니다.</p>
+  <aside class="script">
+    <p>오늘 원리를 모두 쓰는 공업 공정입니다.</p>
+    <p data-at="1">빈칸 12번, 높은 압력. 기체 4 mol이 2 mol로 줄어드는 쪽이 NH₃입니다.</p>
+    <p data-at="2">발열 반응이라 온도를 낮추면 수득률은 오르지만, 너무 낮으면 반응이 느려 시간이 오래 걸립니다. 그래서 타협한 온도를 씁니다.</p>
+    <p data-at="3">촉매는 수득률이 아니라 속도를 위한 것입니다. 생긴 NH₃를 계속 빼내는 것은 농도 변화의 적용이에요.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check1" data-title="평형을 옮기지 않는 것" data-part="③ 온도와 촉매">
+  <p class="kicker">③ 온도와 촉매 · 확인</p>
+  <h2>NH₃ 쪽으로 평형을 옮기지 <u>않는</u> 것은?</h2>
+  <p class="center" style="margin-top:0">N₂ + 3H₂ ⇌ 2NH₃ (정반응 발열)</p>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 압력을 높인다</div>
+    <div class="opt wrong" data-step="1">② 온도를 낮춘다</div>
+    <div class="opt right" data-step="1">③ 촉매를 넣는다</div>
+    <div class="opt wrong" data-step="1">④ 생긴 NH₃를 빼낸다</div>
+  </div>
+  <p class="why mt" data-step="2">촉매는 평형에 빨리 이르게 할 뿐 평형의 위치를 바꾸지 않습니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 한 뒤 번호를 손가락으로 들게 합니다.</p>
+    <p data-at="1">정답은 ③. ①은 압력, ②는 온도, ④는 농도 변화로 모두 NH₃ 쪽입니다.</p>
+    <p data-at="2">‘촉매 = 생성물 증가’ 오해를 다시 한 번 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 생활 -->
+<section class="slide soft" id="s-life" data-title="탄산음료의 거품" data-part="③ 온도와 촉매">
+  <p class="kicker">③ 온도와 촉매 · 일상 속 평형 이동</p>
+  <h2>탄산음료 뚜껑을 열면 왜 거품이 솟을까</h2>
+  <p class="eqline">CO₂(g) ⇌ CO₂(aq)</p>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>🔓 뚜껑을 열면</h3><p>병 속 기체의 압력이 낮아져, 그 변화를 줄이는 쪽(기체가 늘어나는 쪽)으로 이동 → 녹아 있던 CO₂가 기체로 빠져나온다</p></div>
+    <div class="card" data-step="2"><h3>🌡️ 따뜻해지면</h3><p>기체가 녹는 과정은 발열이라, 온도가 오르면 기체가 빠져나오는 쪽으로 이동 → 미지근한 음료는 김이 더 빨리 빠진다</p></div>
+  </div>
+  <aside class="script">
+    <p>르샤틀리에 원리를 생활에 적용해 봅니다.</p>
+    <p data-at="1">뚜껑을 열면 병 위쪽의 압력이 떨어집니다. 줄어든 압력을 되돌리려면 기체가 늘어야 하지요. 그래서 거품이 솟습니다.</p>
+    <p data-at="2">기체가 물에 녹을 때는 열이 나옵니다. 온도가 오르면 그 반대 방향, 기체가 빠져나오는 쪽으로 갑니다. 그래서 차갑게 보관합니다.</p>
+  </aside>
+</section>
+
+<!-- 13 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>평형은 바깥의 변화를 줄이는 쪽으로 움직인다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">평형 상태에 농도·압력·온도 변화를 주면 그 변화를 줄이는 방향으로 평형이 이동한다(르샤틀리에 원리).</li>
+    <li data-k="2" data-step="2">반응물 농도를 늘리면 정반응 쪽, 생성물 농도를 늘리면 역반응 쪽으로 이동한다.</li>
+    <li data-k="3" data-step="3">기체 반응에서 압력을 높이면 기체 분자 수가 줄어드는 쪽으로 이동하며, 분자 수가 같으면 이동하지 않는다.</li>
+    <li data-k="4" data-step="4">온도를 높이면 흡열 반응 쪽으로 이동하고 K도 달라진다. 촉매는 평형의 위치를 바꾸지 않는다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">원리.</p>
+    <p data-at="2">농도.</p>
+    <p data-at="3">압력, 첫 추리의 답.</p>
+    <p data-at="4">온도와 촉매.</p>
+  </aside>
+</section>
+
+<!-- 14 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. N₂O₄ ⇌ 2NO₂ (정반응 흡열) 플라스크를 찬물에 넣으면?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 적갈색이 진해진다</div>
+        <div class="opt right" data-step="1">㉡ 적갈색이 옅어진다</div>
+        <div class="opt wrong" data-step="1">㉢ 색이 변하지 않는다</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 압력을 높여도 평형이 이동하지 않는 반응은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ N₂ + 3H₂ ⇌ 2NH₃</div>
+        <div class="opt right" data-step="2">㉡ H₂ + I₂ ⇌ 2HI</div>
+        <div class="opt wrong" data-step="2">㉢ N₂O₄ ⇌ 2NO₂</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 온도를 낮추면 발열인 역반응 쪽으로 가 NO₂가 줄어듭니다.</p>
+    <p data-at="2">2번은 ㉡. 양쪽 기체가 모두 2 mol입니다.</p>
+  </aside>
+</section>
+
+<!-- 15 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 평형 이동 예측 카드</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 활동</h3><p>‘반응물 추가’, ‘압력 증가’, ‘온도 상승’, ‘촉매 추가’ 카드를 뽑아 N₂ + 3H₂ ⇌ 2NH₃(발열)의 평형이 어느 쪽으로 이동하는지, K가 바뀌는지 모둠별로 판정해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 단원 · Ⅳ 역동적인 화학 반응</h3><p>몰 농도, 물의 자동 이온화와 pH, 중화 반응과 중화 적정을 다룹니다. 오늘의 평형 생각이 그대로 이어집니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 예측 카드 활동을 합니다. 카드마다 ‘평형 이동 방향’과 ‘K 변화 여부’ 두 칸을 채우게 하면 온도만 K를 바꾼다는 점이 저절로 드러납니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

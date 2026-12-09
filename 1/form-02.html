@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 물질 양의 단위, 몰 (화학 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 화학 Ⅰ 02 물질 양의 단위, 몰. 원자량 H 1, C 12, O 16, Fe 56, 아보가드로수 6.02 × 10²³. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "화학", unit: "Ⅰ 화학의 언어", part: "02 물질 양의 단위, 몰",
+  std: ["12화학01-02"], board: "board-02.html", sheet: "sheet-02.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 4,
+      q: "몰(mol)에 대한 설명으로 옳은 것은?",
+      opts: ["질량을 나타내는 단위이다", "부피를 나타내는 단위이다", "입자 6.02 × 10²³ 개를 한 묶음으로 세는 물질의 양 단위이다", "원자 1개의 질량이다"],
+      a: 2, why: "몰은 물질의 양(입자 수 묶음)을 나타내는 SI 기본 단위입니다." },
+    { lv: "기본", type: "short", ref: 7, unit: "g/mol",
+      q: "이산화 탄소(CO₂)의 몰질량은 몇 g/mol일까요? (원자량 C 12, O 16)",
+      a: ["44"], why: "12 + 16 × 2 = 44 이므로 44 g/mol입니다." },
+    { lv: "기본", type: "mc", ref: 6,
+      q: "탄소 1 mol, 물 1 mol, 철 1 mol에 대한 설명으로 옳은 것은?",
+      opts: ["질량이 모두 같다", "입자 수가 모두 같다", "부피가 모두 같다", "철 1 mol의 입자 수가 가장 많다"],
+      a: 1, why: "1 mol에는 어떤 물질이든 입자가 6.02 × 10²³ 개 들어 있습니다. 질량은 12 g, 18 g, 56 g으로 다릅니다." },
+    { lv: "발전", type: "short", ref: 9, unit: "mol",
+      q: "물(H₂O) 54 g은 몇 mol일까요?",
+      a: ["3"], why: "54 ÷ 18 = 3 mol입니다." },
+    { lv: "발전", type: "mc", ref: 9,
+      q: "철(Fe) 112 g에 들어 있는 철 원자의 수는? (아보가드로수 6.02 × 10²³)",
+      opts: ["6.02 × 10²³ 개", "1.20 × 10²⁴ 개", "3.01 × 10²³ 개", "6.74 × 10²⁵ 개"],
+      a: 1, why: "112 ÷ 56 = 2 mol, 2 × 6.02 × 10²³ = 1.204 × 10²⁴ ≈ 1.20 × 10²⁴ 개입니다." },
+    { lv: "발전", type: "mc", ref: 10,
+      q: "이산화 탄소(CO₂) 44 g에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+      box: "ㄱ. CO₂ 분자는 1 mol이다.<br>ㄴ. 산소 원자는 2 mol이다.<br>ㄷ. 전체 원자는 6.02 × 10²³ 개이다.",
+      opts: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      a: 2, why: "44 g은 1 mol이고 분자 하나에 원자 3개(C 1, O 2)이므로 산소 원자 2 mol, 전체 원자 3 mol(1.81 × 10²⁴ 개)입니다." },
+    { lv: "심화", type: "essay", ref: 8,
+      q: "물 9 g과 이산화 탄소 22 g의 분자 수를 비교하고, 몰질량과 몰수를 써서 그 까닭을 설명하세요.",
+      model: "물의 몰질량은 18 g/mol이므로 9 g은 9 ÷ 18 = 0.5 mol이고, 이산화 탄소의 몰질량은 44 g/mol이므로 22 g은 22 ÷ 44 = 0.5 mol이다. 몰수가 같으므로 분자 수는 둘 다 3.01 × 10²³ 개로 같다. 질량이 더 크다고 분자 수가 더 많은 것은 아니다.",
+      rubric: ["두 물질의 몰질량(18, 44)을 바르게 썼다", "몰수를 각각 0.5 mol로 구했다", "몰수가 같아 분자 수가 같다는 결론을 썼다"],
+      why: "분자 수는 질량이 아니라 몰수로 비교합니다." }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>

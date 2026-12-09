@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 화학 평형 이동 (화학 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .formula { font-weight: 800; background: #f8fafc; border: 1px dashed #c9d1dd; border-radius: 6px; padding: 2px 10px; display: inline-block; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-03.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">화학 · Ⅲ 화학 평형 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 화학 평형 이동</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~12)</p>
+
+  <h2>① 평형 이동의 원리</h2>
+  <ul>
+    <li>평형 상태에 농도·압력·온도 변화를 주면 그 변화를 <b class="blank" data-n="1">줄이는</b> 방향으로 평형이 이동하여 새 평형에 이른다 → <b class="blank" data-n="2">르샤틀리에</b> 원리</li>
+  </ul>
+
+  <h2>② 농도와 압력</h2>
+  <table>
+    <tr><th>변화</th><th>평형 이동</th></tr>
+    <tr><td>반응물 농도 증가(생성물 농도 감소)</td><td><b class="blank" data-n="3">정반응</b> 쪽</td></tr>
+    <tr><td>생성물 농도 증가(반응물 농도 감소)</td><td><b class="blank" data-n="4">역반응</b> 쪽</td></tr>
+  </table>
+  <ul>
+    <li>2CrO₄²⁻(노란색) + 2H⁺ ⇌ Cr₂O₇²⁻(주황색) + H₂O : 산(H⁺)을 넣으면 정반응 쪽으로 이동해 <b class="blank" data-n="5">주황색</b>이 짙어진다.</li>
+    <li>기체 반응에서 압력을 높이면 기체 분자 수(몰수)가 <b class="blank" data-n="6">적은</b> 쪽으로 이동한다.</li>
+    <li>N₂O₄ ⇌ 2NO₂ 주사기를 누르면: 직후 농도가 커져 진해졌다가 N₂O₄ 쪽으로 이동하며 점점 <b class="blank" data-n="7">옅어진다</b>(처음보다는 진함).</li>
+    <li>H₂ + I₂ ⇌ 2HI 처럼 양쪽 기체 분자 수가 같으면 압력을 바꿔도 평형이 <b class="blank" data-n="8">이동하지 않는다</b>.</li>
+  </ul>
+
+  <h2>③ 온도와 촉매</h2>
+  <ul>
+    <li>온도를 높이면 <b class="blank" data-n="9">흡열</b> 반응 쪽, 낮추면 발열 반응 쪽으로 이동한다. 온도가 바뀌면 평형 상수 K도 달라진다.</li>
+    <li>N₂O₄ ⇌ 2NO₂(정반응 흡열)를 더운물에 넣으면 적갈색이 <b class="blank" data-n="10">진해진다</b>. 찬물에서는 옅어진다.</li>
+    <li>촉매는 평형에 더 <b class="blank" data-n="11">빨리</b> 이르게 할 뿐 평형의 위치는 바꾸지 않는다.</li>
+  </ul>
+  <table>
+    <tr><th colspan="3">하버-보슈 공정 N₂ + 3H₂ ⇌ 2NH₃ (발열, 기체 4 mol → 2 mol)</th></tr>
+    <tr><td>압력: <b class="blank" data-n="12">높은</b> 압력</td><td>온도: 너무 낮지 않은 적당한 온도(낮으면 느림)</td><td>철 촉매, 생긴 NH₃를 식혀 빼냄</td></tr>
+  </table>
+  <ul><li>생활: 탄산음료 뚜껑을 열면 압력이 낮아져 CO₂가 기체로 빠져나오고, 따뜻해지면 더 빨리 빠진다.</li></ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. N₂O₄ ⇌ 2NO₂(정반응 흡열) 플라스크를 찬물에 넣으면? <span class="ans">→ ㉡</span> &nbsp; ㉠ 적갈색이 진해진다 &nbsp; ㉡ 적갈색이 옅어진다 &nbsp; ㉢ 색이 변하지 않는다</p>
+    <p>2. 압력을 높여도 평형이 이동하지 않는 반응은? <span class="ans">→ ㉡</span> &nbsp; ㉠ N₂ + 3H₂ ⇌ 2NH₃ &nbsp; ㉡ H₂ + I₂ ⇌ 2HI &nbsp; ㉢ N₂O₄ ⇌ 2NO₂</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>“촉매를 넣으면 암모니아가 더 많이 생긴다”는 말을 오늘 배운 낱말 두 개 이상을 넣어 한 문장으로 바로잡으세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 화학 Ⅲ 03 화학 평형 이동</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

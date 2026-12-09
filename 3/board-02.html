@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 평형 상수와 반응의 진행 방향 (화학 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  #s-kw .kw b { font-size: 30px; white-space: nowrap; }
+  .kexp { font-size: 50px; font-weight: 900; text-align: center; margin: 20px 0 8px; }
+  .kexp .fr { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin-left: 14px; }
+  .kexp .fr span { padding: 0 12px; }
+  .kexp .fr span:first-child { border-bottom: 5px solid var(--ink); }
+  .ktab { border-collapse: collapse; margin: 14px auto 0; font-size: 27px; }
+  .ktab td, .ktab th { border: 3px solid var(--line); padding: 9px 20px; text-align: center; }
+  .ktab th { background: var(--soft); }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="반응 지수 Q와 평형 상수 K를 저울에 올려 비교하는 그림">
+      <rect x="780" y="140" width="40" height="290" fill="#adb5bd"/>
+      <rect x="680" y="420" width="240" height="30" rx="8" fill="#868e96"/>
+      <rect x="460" y="150" width="680" height="16" rx="8" fill="#ced4da" transform="rotate(-6 800 158)"/>
+      <circle cx="800" cy="158" r="18" fill="#ffd43b"/>
+      <g transform="rotate(-6 800 158)">
+        <rect x="470" y="190" width="200" height="110" rx="18" fill="#1971c2"/><text x="570" y="262" fill="#fff" font-size="64" font-weight="900" text-anchor="middle">Q</text>
+        <rect x="930" y="190" width="200" height="110" rx="18" fill="#e8590c"/><text x="1030" y="262" fill="#fff" font-size="64" font-weight="900" text-anchor="middle">K</text>
+      </g>
+      <text x="1560" y="510" fill="#7b8598" font-size="17" text-anchor="end">⚠ 저울은 Q와 K의 비교를 나타낸 상징입니다</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">화학 · Ⅲ 화학 평형 · 02</p>
+    <h1>평형 상수와 반응의 진행 방향</h1>
+    <p class="sub" data-step="1">평형의 ‘숫자’와 지금의 ‘숫자’를 견준다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에는 평형 상태의 특징을 봤습니다. 오늘은 평형을 숫자 하나로 나타내고, 그 숫자로 반응이 어느 쪽으로 갈지 예측합니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">Q와 K, 두 글자를 칠판에 써 두고 수업 끝에 다시 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="처음 양이 다르면?" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>처음 넣은 양이 다르면 평형의 ‘숫자’도 달라질까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>같은 온도에서 H₂와 I₂를 서로 다른 양으로 넣고 세 번 실험해 평형에 이르게 했습니다. 평형 농도로 <b>[HI]² ÷ ([H₂][I₂])</b>를 계산하면?</p>
+      <p class="mt">H₂(g) + I₂(g) ⇌ 2HI(g)</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 첫 추리</h3>
+      <div class="opts">
+        <div class="opt">㉠ 실험마다 다르다</div>
+        <div class="opt">㉡ 세 번 모두 같다</div>
+        <div class="opt">㉢ 평형이면 늘 1이다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 골라 손을 들고, 까닭을 한 문장으로 말해 보세요. 답은 표로 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>반응식을 써 주고 첫 추리를 받습니다. 답은 말하지 않습니다.</p>
+    <p data-at="1">㉠을 고른 학생은 ‘처음 농도가 다르니 결과도 다르다’고 생각한 것입니다. 까닭을 칠판에 적어 둡니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>평형 상수 K</b><span>평형 농도로 계산한 일정한 값</span></div>
+    <div class="card"><b>반응 지수 Q</b><span>지금 농도로 같은 식을 계산한 값</span></div>
+    <div class="card"><b>진행 방향</b><span>Q와 K를 견주어 정해지는 반응의 방향</span></div>
+    <div class="card"><b>평형 농도</b><span>평형에 이르렀을 때의 농도</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~12번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 4 평형 상수식 -->
+<section class="slide" id="s-kdef" data-title="평형 상수식" data-part="① 평형 상수">
+  <p class="kicker">① 평형 상수 · 식 세우기</p>
+  <h2>aA + bB ⇌ cC + dD 의 평형에서</h2>
+  <div class="kexp" data-step="1">K = <span class="fr"><span>[C]<sup>c</sup>[D]<sup>d</sup></span><span>[A]<sup>a</sup>[B]<sup>b</sup></span></span></div>
+  <p class="center" data-step="1">생성물 농도의 곱 ÷ 반응물 농도의 곱 · 각 농도에 반응식의 계수만큼 거듭제곱</p>
+  <p class="big center mt2" data-step="2">이 값을 <b class="blank" data-n="1" data-step="2">평형 상수</b>라 하고, <b class="blank" data-n="2" data-step="3">온도</b>가 같으면 일정하다</p>
+  <p class="center mt" data-step="3">예) H₂ + I₂ ⇌ 2HI &nbsp; → &nbsp; K = [HI]² / [H₂][I₂]</p>
+  <aside class="script">
+    <p>반응식이 aA + bB ⇌ cC + dD 꼴일 때의 약속입니다. 대괄호는 평형에서의 몰 농도예요.</p>
+    <p data-at="1">분자에 생성물, 분모에 반응물. 계수는 지수로 올라갑니다.</p>
+    <p data-at="2">빈칸 1번, 평형 상수.</p>
+    <p data-at="3">빈칸 2번, 온도. 온도만 같으면 일정합니다. 오늘 쓸 HI 반응에서는 HI의 계수 2가 제곱이 됩니다.</p>
+  </aside>
+</section>
+
+<!-- 5 세 번의 실험 -->
+<section class="slide" id="s-table" data-title="세 번의 실험" data-part="① 평형 상수">
+  <p class="kicker">① 평형 상수 · 농도 자료로 확인</p>
+  <h2>처음 양을 달리한 세 실험 (가상 자료, M)</h2>
+  <table class="ktab">
+    <tr><th>실험</th><th>[H₂]</th><th>[I₂]</th><th>[HI]</th><th>[HI] / [H₂][I₂]</th><th>[HI]² / [H₂][I₂]</th></tr>
+    <tr data-step="1"><td>1</td><td>0.10</td><td>0.10</td><td>0.70</td><td>70</td><td><b class="blank" data-n="3" data-step="2">49</b></td></tr>
+    <tr data-step="1"><td>2</td><td>0.20</td><td>0.05</td><td>0.70</td><td>70</td><td data-step="2">49</td></tr>
+    <tr data-step="1"><td>3</td><td>0.05</td><td>0.05</td><td>0.35</td><td>140</td><td data-step="2">49</td></tr>
+  </table>
+  <p class="big center" style="margin-top:34px" data-step="3">계수를 지수로 쓴 값만 늘 같다 → K는 <b class="blank" data-n="4" data-step="3">처음 농도</b>와 관계없이 일정하다</p>
+  <p class="note">자료는 평형 상수의 뜻을 보이려고 만든 가상 값입니다.</p>
+  <aside class="script">
+    <p>첫 추리를 표로 확인합니다. 세 실험의 평형 농도가 모두 다르지요.</p>
+    <p data-at="1">계수를 무시한 값은 70, 70, 140으로 일정하지 않습니다.</p>
+    <p data-at="2">빈칸 3번, [HI]를 제곱하면 0.49 ÷ 0.01 = 49. 세 실험 모두 49입니다. 실험 3도 0.1225 ÷ 0.0025 = 49로 검산해 보입니다.</p>
+    <p data-at="3">빈칸 4번, 처음 농도. 첫 추리 ㉠을 바로잡습니다. 평형 농도는 달라도 K는 같습니다.</p>
+  </aside>
+</section>
+
+<!-- 6 K의 크기 -->
+<section class="slide" id="s-ksize" data-title="K가 크면, 작으면" data-part="① 평형 상수">
+  <p class="kicker">① 평형 상수 · 크기의 뜻</p>
+  <h2>K의 크기는 평형이 어느 쪽에 치우쳤는지 알려 준다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 260" aria-label="K가 크면 평형에서 생성물이 많고, K가 작으면 반응물이 많은 막대 그림">
+      <g data-step="1">
+        <text x="330" y="36" font-size="28" font-weight="900" fill="#e8590c" text-anchor="middle">K가 클 때</text>
+        <rect x="180" y="150" width="120" height="60" fill="#868e96"/><rect x="360" y="60" width="120" height="150" fill="#e8590c"/>
+        <text x="240" y="245" font-size="24" font-weight="800" fill="#495057" text-anchor="middle">반응물</text><text x="420" y="245" font-size="24" font-weight="800" fill="#e8590c" text-anchor="middle">생성물</text>
+      </g>
+      <g data-step="2">
+        <text x="1070" y="36" font-size="28" font-weight="900" fill="#1971c2" text-anchor="middle">K가 작을 때</text>
+        <rect x="920" y="60" width="120" height="150" fill="#1971c2"/><rect x="1100" y="160" width="120" height="50" fill="#868e96"/>
+        <text x="980" y="245" font-size="24" font-weight="800" fill="#1971c2" text-anchor="middle">반응물</text><text x="1160" y="245" font-size="24" font-weight="800" fill="#495057" text-anchor="middle">생성물</text>
+      </g>
+      <line x1="700" y1="20" x2="700" y2="250" stroke="#dee2e6" stroke-width="4"/>
+    </svg>
+  </div>
+  <p class="big center" data-step="1">K가 크면 평형에서 <b class="blank" data-n="5" data-step="1">생성물</b> 쪽이 많다</p>
+  <p class="big center" data-step="2">K가 작으면 평형에서 <b class="blank" data-n="6" data-step="2">반응물</b> 쪽이 많다</p>
+  <p class="note">막대는 모양만 보이는 모식도입니다.</p>
+  <aside class="script">
+    <p>K는 분수의 값입니다. 분자가 클수록 커지지요.</p>
+    <p data-at="1">빈칸 5번, 생성물. K가 크면 정반응이 거의 끝까지 간 평형입니다.</p>
+    <p data-at="2">빈칸 6번, 반응물. K가 작으면 반응이 조금만 진행된 평형입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 확인 -->
+<section class="slide" id="s-check1" data-title="K는 무엇에 따라 달라질까" data-part="① 평형 상수">
+  <p class="kicker">① 평형 상수 · 확인</p>
+  <h2>같은 반응의 평형 상수 K에 대한 설명으로 옳은 것은?</h2>
+  <div class="opts" style="max-width:1200px">
+    <div class="opt wrong" data-step="1">① 처음에 넣은 반응물의 양이 많을수록 커진다</div>
+    <div class="opt right" data-step="1">② 온도가 같으면 처음 농도와 관계없이 일정하다</div>
+    <div class="opt wrong" data-step="1">③ 평형에서는 늘 1이다</div>
+    <div class="opt wrong" data-step="1">④ 반응물과 생성물의 농도가 같을 때만 구할 수 있다</div>
+  </div>
+  <p class="why mt" data-step="2">평형 농도는 처음 양에 따라 달라지지만, 그 농도로 계산한 K는 온도가 같으면 일정합니다.</p>
+  <aside class="script">
+    <p>30초 동안 짝과 이야기하게 한 뒤 번호를 손가락으로 들게 합니다.</p>
+    <p data-at="1">정답은 ②. ③과 ④는 지난 시간의 ‘평형이면 농도가 같다’는 오해와 이어져 있습니다.</p>
+    <p data-at="2">‘평형 농도는 달라도 K는 같다’를 한 번 더 말하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 반응 지수 -->
+<section class="slide soft" id="s-q" data-title="지금의 숫자 Q" data-part="② 반응의 진행 방향">
+  <p class="kicker">② 반응의 진행 방향 · 반응 지수</p>
+  <h2>‘지금’의 농도로도 같은 식을 계산할 수 있다</h2>
+  <div class="cols mt2">
+    <div class="card" data-step="1"><h3>K</h3><p>평형 농도를 넣어 계산한 값 · 온도가 같으면 일정</p></div>
+    <div class="card" data-step="2"><h3>Q</h3><p>어느 순간의 농도를 넣어 계산한 값 · 반응이 진행되면 변한다</p></div>
+  </div>
+  <p class="big center" style="margin-top:44px" data-step="2">어느 순간의 농도로 같은 식을 계산한 값 → <b class="blank" data-n="7" data-step="2">반응 지수</b> Q</p>
+  <aside class="script">
+    <p>식은 같은데 넣는 농도가 다릅니다.</p>
+    <p data-at="1">K에는 평형 농도만 넣습니다.</p>
+    <p data-at="2">빈칸 7번, 반응 지수 Q. 지금 이 순간의 농도를 넣어요. Q와 K는 같은 것이 아니라는 점을 분명히 합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 Q와 K 비교 -->
+<section class="slide" id="s-dir" data-title="Q와 K를 견주면" data-part="② 반응의 진행 방향">
+  <p class="kicker">② 반응의 진행 방향 · 수직선으로 보기</p>
+  <h2>Q가 K를 향해 움직이는 쪽으로 반응이 진행된다</h2>
+  <div class="art">
+    <svg viewBox="0 0 1400 250" aria-label="수직선 위 K를 기준으로 Q가 작으면 정반응으로 Q가 커지고, Q가 크면 역반응으로 Q가 작아진다">
+      <defs><marker id="dr-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1971c2"/></marker>
+        <marker id="dr-ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+      <line x1="100" y1="130" x2="1300" y2="130" stroke="#495057" stroke-width="6"/>
+      <line x1="700" y1="90" x2="700" y2="170" stroke="#e8590c" stroke-width="8"/>
+      <text x="700" y="70" font-size="32" font-weight="900" fill="#e8590c" text-anchor="middle">K</text>
+      <g data-step="1"><circle cx="300" cy="130" r="16" fill="#1971c2"/><text x="300" y="200" font-size="26" font-weight="800" fill="#1971c2" text-anchor="middle">Q &lt; K</text>
+        <path d="M330 100 L660 100" stroke="#1971c2" stroke-width="6" marker-end="url(#dr-ar)"/><text x="495" y="85" font-size="24" font-weight="800" fill="#1971c2" text-anchor="middle">생성물이 늘며 Q 증가</text></g>
+      <g data-step="2"><circle cx="1100" cy="130" r="16" fill="#e03131"/><text x="1100" y="200" font-size="26" font-weight="800" fill="#e03131" text-anchor="middle">Q &gt; K</text>
+        <path d="M1070 100 L740 100" stroke="#e03131" stroke-width="6" marker-end="url(#dr-ar2)"/><text x="905" y="85" font-size="24" font-weight="800" fill="#e03131" text-anchor="middle">반응물이 늘며 Q 감소</text></g>
+    </svg>
+  </div>
+  <div class="cols" style="grid-template-columns:repeat(3,1fr)">
+    <p class="center" data-step="1">Q &lt; K → <b class="blank" data-n="8" data-step="1">정반응</b> 쪽으로 진행</p>
+    <p class="center" data-step="2">Q &gt; K → <b class="blank" data-n="9" data-step="2">역반응</b> 쪽으로 진행</p>
+    <p class="center" data-step="3">Q = K → <b class="blank" data-n="10" data-step="3">평형 상태</b></p>
+  </div>
+  <aside class="script">
+    <p>수직선 가운데에 K를 놓습니다. 반응은 늘 Q가 K와 같아지는 쪽으로 갑니다.</p>
+    <p data-at="1">Q가 K보다 작으면 생성물이 부족한 상태입니다. 빈칸 8번, 정반응이 일어나 Q가 커집니다.</p>
+    <p data-at="2">Q가 K보다 크면 생성물이 넘치는 상태입니다. 빈칸 9번, 역반응.</p>
+    <p data-at="3">빈칸 10번, 같으면 이미 평형 상태입니다.</p>
+  </aside>
+</section>
+
+<!-- 10 계산 예 -->
+<section class="slide soft" id="s-calc" data-title="Q를 계산해 보자" data-part="② 반응의 진행 방향">
+  <p class="kicker">② 반응의 진행 방향 · 계산 예</p>
+  <h2>K = 49일 때, 지금 농도로 Q 구하기</h2>
+  <p class="center">지금 [H₂] = [I₂] = 0.10 M, [HI] = 0.20 M</p>
+  <p class="big center mt2" data-step="1">Q = (0.20)² ÷ (0.10 × 0.10) = 0.04 ÷ 0.01 = <b class="blank" data-n="11" data-step="1">4</b></p>
+  <p class="big center" data-step="2">Q(4) &lt; K(49) → 정반응 쪽으로 진행해 HI가 더 생긴다</p>
+  <p class="center mt2" data-step="3">만약 [HI] = 1.0 M이었다면 Q = 1.0 ÷ 0.01 = 100 &gt; 49 → 역반응 쪽으로 진행</p>
+  <aside class="script">
+    <p>표의 반응과 같은 온도, K = 49입니다.</p>
+    <p data-at="1">빈칸 11번, 4. 분자는 0.20의 제곱 0.04, 분모는 0.01입니다.</p>
+    <p data-at="2">4는 49보다 작으니 정반응. HI가 더 생기며 Q가 49까지 커집니다.</p>
+    <p data-at="3">HI가 1.0 M이면 Q는 100으로 K보다 커서 역반응이 일어납니다. 학생에게 직접 계산하게 해도 좋습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 고체와 액체 -->
+<section class="slide" id="s-solid" data-title="식에 쓰지 않는 것" data-part="② 반응의 진행 방향">
+  <p class="kicker">② 반응의 진행 방향 · 평형 상수식의 약속</p>
+  <h2>고체와 순수한 액체는 식에 쓰지 않는다</h2>
+  <p class="big center mt2" style="font-size:44px;font-weight:900">CaCO₃(s) ⇌ CaO(s) + CO₂(g)</p>
+  <p class="big center" data-step="1">K = <b class="blank" data-n="12" data-step="1">[CO₂]</b></p>
+  <p class="center mt2" data-step="2">고체와 순수한 액체는 농도가 일정해 평형 상수 값에 이미 포함된 것으로 본다</p>
+  <aside class="script">
+    <p>석회석을 가열하는 반응입니다. 상태 기호를 먼저 보게 합니다.</p>
+    <p data-at="1">빈칸 12번, 이산화 탄소 농도만 남습니다.</p>
+    <p data-at="2">고체인 CaCO₃와 CaO는 양이 변해도 농도가 일정하기 때문입니다. 순수한 액체의 물도 마찬가지예요.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>평형의 숫자 K, 지금의 숫자 Q</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">aA + bB ⇌ cC + dD에서 K = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ는 온도가 같으면 처음 농도와 관계없이 일정하다.</li>
+    <li data-k="2" data-step="2">K가 크면 평형에서 생성물 쪽이, 작으면 반응물 쪽이 많다.</li>
+    <li data-k="3" data-step="3">어느 순간의 농도로 계산한 반응 지수 Q를 K와 견주어, Q &lt; K면 정반응, Q &gt; K면 역반응, Q = K면 평형이다.</li>
+    <li data-k="4" data-step="4">고체와 순수한 액체는 평형 상수식에 쓰지 않는다.</li>
+  </ul>
+  <aside class="script">
+    <p>한 줄씩 열며 학생이 먼저 말하게 합니다.</p>
+    <p data-at="1">첫 추리의 답.</p>
+    <p data-at="2">K의 크기.</p>
+    <p data-at="3">Q와 K 비교.</p>
+    <p data-at="4">식의 약속.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. K = 49인 온도에서 [H₂] = [I₂] = 0.10 M, [HI] = 0.70 M일 때는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 정반응 쪽으로 진행</div>
+        <div class="opt wrong" data-step="1">㉡ 역반응 쪽으로 진행</div>
+        <div class="opt right" data-step="1">㉢ 평형 상태</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. N₂ + 3H₂ ⇌ 2NH₃의 평형 상수식은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ [NH₃] / [N₂][H₂]</div>
+        <div class="opt right" data-step="2">㉡ [NH₃]² / [N₂][H₂]³</div>
+        <div class="opt wrong" data-step="2">㉢ [N₂][H₂]³ / [NH₃]²</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢. Q = 0.49 ÷ 0.01 = 49 = K입니다.</p>
+    <p data-at="2">2번은 ㉡. 계수가 지수로, 생성물이 분자로 갑니다. ㉢은 거꾸로 쓴 것입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기·다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 진행 방향 맞히기</h2>
+  <div class="cols">
+    <div class="card"><h3>모둠 문제</h3><p>K = 49인 온도에서 모둠마다 [H₂], [I₂], [HI]를 하나씩 정해 다른 모둠에 내 봅시다. 받은 모둠은 Q를 계산해 정반응·역반응·평형 가운데 무엇인지 말하고, 낸 모둠이 검산합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 화학 평형 이동</h3><p>평형 상태에 농도·압력·온도 변화를 주면 평형은 어느 쪽으로 움직일까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 모둠끼리 농도를 내고 Q를 계산하는 활동을 합니다. 분자에 제곱을 빠뜨리는 실수를 서로 찾아 주게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  /* 칠판모드 전용 과목: 이야기 화면이 없으니 '🧪 시연' 단추를 뺀다 */
+  Array.prototype.forEach.call(document.querySelectorAll("button"), function (b) { if (/🧪\s*시연/.test(b.textContent)) b.remove(); });
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
